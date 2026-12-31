@@ -1,0 +1,12 @@
+# Products outside the catalogue. Their names must be copied as the customer wrote them.
+muesli,granola,olives,olive oil,peanut butter,tofu,lettuce,zucchini,beetroot,radish,turnip,sweet potato,pumpkin,bitter gourd,ridge gourd,drumstick,
+spring onion,mint leaves,curry leaves,parsley,celery,asparagus,avocado,strawberry,blueberry,pineapple,watermelon,muskmelon,guava,litchi,plum,peach,pear,
+cherry,fig,apricot,walnut,pistachio,sunflower seeds,flax seeds,chia seeds,pumpkin seeds,sesame,poppy seeds,fennel,fenugreek,bay leaf,cinnamon,nutmeg,saffron,star anise,
+dry mango powder,chaat masala,pav bhaji masala,sambar powder,rasam powder,tandoori masala,pani puri,papdi,khakhra,thepla,dhokla mix,idli mix,dosa batter,upma mix,
+instant soup,sweet corn,baby corn,kidney beans,black eyed peas,horse gram,soy sauce,chilli sauce,schezwan sauce,mayonnaise,mustard sauce,pizza base,pizza sauce,
+burger buns,tortilla,brown bread,rusk,khari,toast,cake,muffin,donut,cookies,cream roll,custard powder,corn flour,baking powder,baking soda,yeast,vanilla essence,cocoa powder,
+condensed milk,milk powder,fresh cream,whipped cream,yogurt drink,lassi,badam milk,energy drink,soda water,tonic water,coconut water,lemonade,iced tea,herbal tea,black tea,
+boost,horlicks,bournvita,glucose,electrolyte powder,protein bar,cat food,dog food,bird seed,fish food,face wash,hand cream,body lotion,talcum powder,hair oil,conditioner,
+shaving cream,razor,aftershave,deodorant,perfume,cotton buds,sanitary pads,baby powder,baby oil,baby wipes,mosquito coil,mosquito repellent,insect spray,floor cleaner,toilet cleaner,
+glass cleaner,dish soap,scrubber,sponge,dustbin bags,aluminium foil,cling film,paper plates,paper cups,plastic spoons,batteries,bulb,extension cord,lighter,pen,notebook,glue stick,
+tape,stapler,envelope,rubber bands,scissors,safety pins,sewing thread,shoe polish,camphor,cotton wicks,rangoli powder,ghungroo,balloons,birthday candles,gift wrap

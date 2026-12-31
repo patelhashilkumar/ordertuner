@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OrderTuner: mixed-language shop orders into a clean list</title>
+<meta name="description" content="A small AI model that turns shop orders in mixed Hindi, Gujarati and English into a clean list. It runs inside your browser.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='3' y='5' width='26' height='22' rx='2' fill='%23a01f1f'/><path d='M7 9h18M7 14h18M7 19h12' stroke='%23fff' stroke-width='2'/></svg>">
+</head>
+<body>
+<main>
+	<header>
+		<h1>Write the order any way you like</h1>
+		<p>Hindi, Gujarati and English mixed together, in any letters. A small AI model turns it into a clean list. It runs in this browser, so your text is not sent anywhere.</p>
+	</header>
+	<section class="book" aria-label="Order">
+		<div class="cover"></div>
+		<div class="page left">
+			<label for="text">The customer's message</label>
+			<textarea id="text" rows="5" maxlength="400" spellcheck="false">bhaiya 5 kilo atta, aadha kilo પનીર aur दूध 2 packet nahi 3 packet bhej do</textarea>
+			<div id="tries" class="tries" aria-label="Examples"></div>
+			<div id="get">
+				<button id="load" class="main">Download the model</button>
+				<p id="warning">It is <b><span id="size">357</span> MB</b>, so use Wi-Fi. Your browser keeps it for next time.</p>
+			</div>
+			<div id="loading" hidden><progress id="bar" max="1" value="0"></progress><p id="loaded"></p></div>
+			<button id="go" class="main" hidden>Make the list</button>
+			<p id="note" role="status"></p>
+		</div>
+		<div class="page right">
+			<h2 id="title">The list</h2>
+			<div id="list" aria-live="polite"></div>
+			<div id="unclear" hidden><h3>Ask the customer</h3><ul></ul></div>
+			<details><summary>The model's answer</summary><pre id="json"></pre></details>
+			<p id="speed"></p>
+		</div>
+	</section>
+	<footer>
+		<p>The model is Qwen3 0.6B, tuned on 16,000 made-up orders. It knows about 110 shop products. It makes mistakes, so check the list before you pack.</p>
+		<p><a href="https://github.com/patelhashilkumar/ordertuner">Code, scores and what fails</a></p>
+	</footer>
+</main>
+<script type="module" src="/web/src/main.ts"></script>
+</body>
+</html>

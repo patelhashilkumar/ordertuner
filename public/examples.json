@@ -1,0 +1,26 @@
+[
+ {
+  "text": "bhaiya 5 kilo atta, aadha kilo પનીર aur दूध 2 packet nahi 3 packet bhej do",
+  "answer": "{\"items\":[{\"name\":\"atta\",\"qty\":5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"paneer\",\"qty\":0.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"milk\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}"
+ },
+ {
+  "text": "2-3 kilo tamatar aur ek dozen kela",
+  "answer": "{\"items\":[{\"name\":\"banana\",\"qty\":1,\"unit\":\"dozen\",\"action\":\"add\"}],\"unclear\":[\"2-3 kilo tamatar\"]}"
+ },
+ {
+  "text": "मुझे दो किलो आलू चाहिए, ब्रेड मत भेजना",
+  "answer": "{\"items\":[{\"name\":\"potato\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"bread\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}"
+ },
+ {
+  "text": "દોઢ કિલો ડુંગળી અને 250 ગ્રામ ચા",
+  "answer": "{\"items\":[{\"name\":\"onion\",\"qty\":1.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"tea\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}"
+ },
+ {
+  "text": "1 packet peanut butter and half kg paneer please",
+  "answer": "{\"items\":[{\"name\":\"peanut butter\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"paneer\",\"qty\":0.5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}"
+ },
+ {
+  "text": "dukan kitne baje khulegi?",
+  "answer": "{\"items\":[],\"unclear\":[]}"
+ }
+]

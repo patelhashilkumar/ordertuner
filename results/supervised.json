@@ -1,0 +1,1911 @@
+{
+ "model": "supervised",
+ "note": "Qwen/Qwen3-0.6B after tuning, no instructions in the prompt",
+ "test": {
+  "exact_orders": 0.5133,
+  "item_f1": 0.8178,
+  "valid_json": 1.0,
+  "messages": 600,
+  "ms_per_message": 204.3,
+  "first_100_exact": 0.5,
+  "latin": 0.5298,
+  "hindi": 0.5039,
+  "gujarati": 0.487,
+  "with_new_products": 0.4459,
+  "answers": [
+   "{\"items\":[{\"name\":\"pickle\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"bottle gourd\",\"qty\":1.5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"lentil soup\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"green chilli\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"cheese\",\"qty\":2,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"tea\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"moong dal\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"tea\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"maida\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"cauliflower\",\"qty\":10,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"brinjal\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"mustard oil\",\"qty\":250,\"unit\":\"ml\",\"action\":\"add\"},{\"name\":\"jaggery\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"toothpaste\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"vinegar\",\"qty\":500,\"unit\":\"ml\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"maida\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"hand soap\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"bottle gourd\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"soya chunks\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"curd\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"chocolate\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"soya chunks\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"lentil soup\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"salt\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":1.5,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"lemon\",\"qty\":6,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"peas\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"papad\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"toothbrush\",\"qty\":4,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"chilli powder\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"hand soap\",\"qty\":10,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"poha\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":0.5,\"unit\":\"l\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"hand soap\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"coriander powder\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sooji\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"cashew\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"peas\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"tomato\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"cheese\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"chilli powder\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"lemon\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cumin\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"moong dal\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"butter\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"soya chunks\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"soap\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"coconut\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"green chilli\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"peanuts\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"salt\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"moong dal\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"apple\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"groundnut oil\",\"qty\":500,\"unit\":\"ml\",\"action\":\"add\"},{\"name\":\"namkeen\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"garam masala\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"rajma\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"orange\",\"qty\":3,\"unit\":\"dozen\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"egg\",\"qty\":2,\"unit\":null,\"action\":\"add\"},{\"name\":\"chips\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"hing\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[\"2 to 4 kilo aaloo\"]}",
+   "{\"items\":[{\"name\":\"candle\",\"qty\":4,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[\"2 ke 4 k.g. baadaam\"]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"cauliflower\",\"qty\":1,\"unit\":null,\"action\":\"add\"},{\"name\":\"ketchup\",\"qty\":2,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"tea\",\"qty\":6,\"unit\":null,\"action\":\"add\"}],\"unclear\":[\"1-2 કિલો શિમલા મરચા\"]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"biscuit\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"sabudana\",\"qty\":1.5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"incense sticks\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"turmeric\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"shampoo\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[\"4 to 5 kilo panir\"]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[\"3-4 પેકેટ નૂડલ્સ\"]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"besan\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"hing\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"onion\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"soap\",\"qty\":5,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"coriander leaves\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"almonds\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"rice\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"chana dal\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"milk\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"coconut\",\"qty\":6,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"toothbrush\",\"qty\":5,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"ice cream\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"honey\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"milk\",\"qty\":1,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"ginger\",\"qty\":1,\"unit\":null,\"action\":\"add\"}],\"unclear\":[\"2 to 3 k.g. paalak\"]}",
+   "{\"items\":[{\"name\":\"shampoo\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"pasta\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"soap\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"buttermilk\",\"qty\":250,\"unit\":\"ml\",\"action\":\"add\"},{\"name\":\"spinach\",\"qty\":3.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"lentil soup\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"cold drink\",\"qty\":2,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"water bottle\",\"qty\":12,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"parle g\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"ginger\",\"qty\":2,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sabudana\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"peas\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"clove\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"double roti\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sooji\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"namkeen\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"candle\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"masoor dal\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"turmeric\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"moong dal\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sooji\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"mustard seeds\",\"qty\":5,\"unit\":null,\"action\":\"add\"},{\"name\":\"cheese\",\"qty\":2,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"salt\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":2,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"quinoa\",\"qty\":10,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[\"1 ya 2 pkt hing\"]}",
+   "{\"items\":[{\"name\":\"clove\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"namkeen\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"diaper\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"pickle\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":1.5,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"cheese\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"cornflakes\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"moong dal\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[\"3 ke 4 kilo quinoa\"]}",
+   "{\"items\":[{\"name\":\"maida\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"carrot\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"sooji\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"hing\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"onion\",\"qty\":3,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"papad\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"garlic\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"rajma\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"egg\",\"qty\":3,\"unit\":\"dozen\",\"action\":\"add\"}],\"unclear\":[\"3-4 લીટર દૂધ\"]}",
+   "{\"items\":[{\"name\":\"clove\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"spinach\",\"qty\":3,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"oats\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"maida\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[\"2 કે 3 કિલો મેંદો\"]}",
+   "{\"items\":[{\"name\":\"urad dal\",\"qty\":1.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"peas\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"okra\",\"qty\":1.25,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"mustard seeds\",\"qty\":10,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"tea\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"candle\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"egg\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"lentil soup\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":2.5,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"masoor dal\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"ice cream\",\"qty\":6,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"candle\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"coriander leaves\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"toothpaste\",\"qty\":4,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"grapes\",\"qty\":2,\"unit\":null,\"action\":\"remove\"},{\"name\":\"peanuts\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"jaggery\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"broom\",\"qty\":3,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"pickle\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"masoor dal\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":10,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"milk\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"mustard oil\",\"qty\":250,\"unit\":\"ml\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"namkeen\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"garam masala\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"soap\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"diaper\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"mustard seeds\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"paneer\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"moong dal\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"ketchup\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sunflower\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sabudana\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"green tea\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"toor dal\",\"qty\":6,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sunflower\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sooji\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"potato\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"chocolate\",\"qty\":1,\"unit\":null,\"action\":\"add\"},{\"name\":\"noodles\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"urad dal\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":3,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"spinach\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"turmeric\",\"qty\":1.25,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"papaya\",\"qty\":5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"asparagus\",\"qty\":6,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"capsicum\",\"qty\":0.25,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"milk\",\"qty\":250,\"unit\":\"ml\",\"action\":\"add\"},{\"name\":\"tomato\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cumin\",\"qty\":3,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"bread\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"kabuli chana\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"cucumber\",\"qty\":0.25,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"cucumber\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"chocolate\",\"qty\":12,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"oats\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"maida\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"peanuts\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sooji\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"bottle gourd\",\"qty\":6,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"water bottle\",\"qty\":2,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"moong dal\",\"qty\":1.25,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"chocolate\",\"qty\":10,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"curd\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"potato\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[\"4 ya 6 kgs kaali mirch\"]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"noodles\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"biscuit\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"toor dal\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"sugar\",\"qty\":5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"chilli powder\",\"qty\":1.25,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[\"2 ya 4 k.g. adu\"]}",
+   "{\"items\":[{\"name\":\"dates\",\"qty\":10,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"coriander powder\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"maida\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"juice\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"green chilli\",\"qty\":2,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"banana\",\"qty\":3,\"unit\":\"dozen\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"almonds\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"ginger\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"dates\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"almonds\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"cornflakes\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":12,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"potato\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"butter\",\"qty\":1,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cheese\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"peas\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"peanuts\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"salt\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"soap\",\"qty\":5,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sooji\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"biscuit\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"broccoli\",\"qty\":12,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"salt\",\"qty\":3,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"okra\",\"qty\":2.5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"vinegar\",\"qty\":250,\"unit\":\"ml\",\"action\":\"add\"},{\"name\":\"cashew\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"black pepper\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"egg\",\"qty\":1.5,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"coffee\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"tomato\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"rice\",\"qty\":1,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sabudana\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"mustard oil\",\"qty\":0.5,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"hand soap\",\"qty\":12,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"biscuit\",\"qty\":5,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"ginger\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"peas\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"kiwi\",\"qty\":0.5,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"rajma\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"grapes\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"diaper\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":1.5,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"capsicum\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"brinjal\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"cardamom\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cabbage\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"green chilli\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"soap\",\"qty\":1,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"mustard seeds\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"brinjal\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"vermicelli\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"peas\",\"qty\":3.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"rajma\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"kiwi\",\"qty\":1,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"brinjal\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"carrot\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"green chilli\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"chocolate\",\"qty\":5,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[\"3 કે 4 પેકેટ ડાયપર\"]}",
+   "{\"items\":[{\"name\":\"okra\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"cabbage\",\"qty\":2,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"vermicelli\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"coconut\",\"qty\":4,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"candle\",\"qty\":250,\"unit\":\"ml\",\"action\":\"add\"},{\"name\":\"pomegranate\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"hand soap\",\"qty\":3,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"soya chunks\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cornflakes\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"mushroom\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"cardamom\",\"qty\":0.5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"soap\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"vinegar\",\"qty\":500,\"unit\":\"ml\",\"action\":\"add\"},{\"name\":\"popcorn\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"hing\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[\"2 या 3 किलो संतरा\",\"4-5 पैकेट कॉफी\"]}",
+   "{\"items\":[{\"name\":\"sooji\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"green tea\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"honey\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"ginger\",\"qty\":0.25,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"pasta\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"hand soap\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"okra\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"mango\",\"qty\":1.5,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"soya chunks\",\"qty\":5,\"unit\":null,\"action\":\"add\"},{\"name\":\"matchbox\",\"qty\":4,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"egg\",\"qty\":1,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"oats\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"potato\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"mustard seeds\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"chilli powder\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"hing\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"tissue\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"oats\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[],\"unclear\":[\"4 ya 5 k.g. tamater\"]}",
+   "{\"items\":[{\"name\":\"green chilli\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"asafetida\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"detergent\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"egg\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"curd\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"buttermilk\",\"qty\":250,\"unit\":\"ml\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"spinach\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"matchbox\",\"qty\":0.5,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"sooji\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"toor dal\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"cardamom\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"green tea\",\"qty\":4,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"jam\",\"qty\":4,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"chips\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"mushroom\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"ginger\",\"qty\":5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cashew\",\"qty\":1.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"cashew\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"milk\",\"qty\":2.5,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"garam masala\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"toothbrush\",\"qty\":3,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"bottle gourd\",\"qty\":2,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"oats\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"green tea\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"onion\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"jaggery\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"egg\",\"qty\":0.5,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"peas\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"pomegranate\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"tea\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"dates\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sabudana\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"coriander leaves\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"detergent\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"almonds\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"chips\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"spinach\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"broom\",\"qty\":1,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"ginger\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"lentil soup\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"turmeric\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"carrot\",\"qty\":1.25,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"cucumber\",\"qty\":0.25,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"popcorn\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"grapes\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"lemon\",\"qty\":6,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"moong dal\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"soap\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"cold drink\",\"qty\":2,\"unit\":null,\"action\":\"add\"},{\"name\":\"toothbrush\",\"qty\":10,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"cardamom\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"matchbox\",\"qty\":1,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"cumin\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"ice cream\",\"qty\":1,\"unit\":null,\"action\":\"add\"},{\"name\":\"black pepper\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"salt\",\"qty\":1.25,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"bread\",\"qty\":1.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"mustard oil\",\"qty\":3,\"unit\":\"l\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"garlic\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"egg\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"coriander powder\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cornflakes\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"soya chunks\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"pattagobi\",\"qty\":3,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"broccoli\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"ginger\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"milk\",\"qty\":1,\"unit\":\"l\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"bottle gourd\",\"qty\":1,\"unit\":null,\"action\":\"add\"},{\"name\":\"cauliflower\",\"qty\":12,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"atta\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"atta\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[\"4-5 k.g. raisins\"]}",
+   "{\"items\":[{\"name\":\"egg\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"groundnut oil\",\"qty\":500,\"unit\":\"ml\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"peas\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"ice cream\",\"qty\":3,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"matchbox\",\"qty\":3,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"soap\",\"qty\":2,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"orange\",\"qty\":3,\"unit\":\"dozen\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"okra\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"cabbage\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"tomato\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"banana\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"pav\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"grapes\",\"qty\":5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"dates\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"shampoo\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"mushroom\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cauliflower\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"ghee\",\"qty\":1.25,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"parle g\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"matchbox\",\"qty\":12,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"water bottle\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"clove\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"coffee\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"parle g\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"urad dal\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"cabbage\",\"qty\":2,\"unit\":\"dozen\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"green tea\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"lemon\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"apple\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"rajma\",\"qty\":1.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"toothpaste\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"quinoa\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"oats\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"shampoo\",\"qty\":6,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"incense sticks\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"cucumber\",\"qty\":5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"spinach\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"clove\",\"qty\":4,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"juice\",\"qty\":250,\"unit\":\"ml\",\"action\":\"add\"},{\"name\":\"egg\",\"qty\":6,\"unit\":null,\"action\":\"add\"},{\"name\":\"honey\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"broom\",\"qty\":5,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"clove\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"okra\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"oats\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"mustard seeds\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"orange\",\"qty\":1.5,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"biscuit\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sooji\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"cabbage\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"parle g\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"cardamom\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"cold drink\",\"qty\":5,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"carrot\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"popcorn\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"cardamom\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":4,\"unit\":null,\"action\":\"add\"},{\"name\":\"noodles\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"pickle\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[\"2 કે 4 કિલો ભીંડા\"]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":3.5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[\"2 કે 3 લીટર જ્યુસ\"]}",
+   "{\"items\":[{\"name\":\"coconut\",\"qty\":2,\"unit\":\"dozen\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cornflakes\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"vermicelli\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"parle g\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"spinach\",\"qty\":1.25,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"pasta\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"candle\",\"qty\":2,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"mushroom\",\"qty\":4,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"cardamom\",\"qty\":10,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"vermicelli\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"bottle gourd\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"rice\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"masoor dal\",\"qty\":5,\"unit\":null,\"action\":\"add\"},{\"name\":\"coffee\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"mango\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"mustard seeds\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"garam masala\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"almonds\",\"qty\":5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"grapes\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"parle g\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"chilli powder\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"grapes\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"oats\",\"qty\":1.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"broom\",\"qty\":6,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"incense sticks\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"buttermilk\",\"qty\":750,\"unit\":\"ml\",\"action\":\"add\"},{\"name\":\"dates\",\"qty\":1.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"brinjal\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"maida\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"spinach\",\"qty\":2,\"unit\":null,\"action\":\"remove\"},{\"name\":\"tomato\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"pomegranate\",\"qty\":5,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"toor dal\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"bread\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"soap\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"cold drink\",\"qty\":750,\"unit\":\"ml\",\"action\":\"add\"},{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"moong dal\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"rajma\",\"qty\":10,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"carrot\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"carrot\",\"qty\":5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"brinjal\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"green chilli\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[\"3 ya 4 packet pasta\"]}",
+   "{\"items\":[{\"name\":\"ketchup\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"tea\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"toothbrush\",\"qty\":5,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"chhole\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"water bottle\",\"qty\":1,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"buttermilk\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"ginger\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"bottle gourd\",\"qty\":10,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sooji\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"buttermilk\",\"qty\":2.5,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"papad\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"besan\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"ketchup\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"grapes\",\"qty\":3,\"unit\":null,\"action\":\"add\"},{\"name\":\"coriander powder\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"cornflakes\",\"qty\":4,\"unit\":null,\"action\":\"add\"},{\"name\":\"moong dal\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"kabuli chana\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"cardamom\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"mustard seeds\",\"qty\":3,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"coconut\",\"qty\":1,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"mustard oil\",\"qty\":250,\"unit\":\"ml\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"vinegar\",\"qty\":750,\"unit\":\"ml\",\"action\":\"add\"},{\"name\":\"sugar\",\"qty\":0.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"pasta\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"ginger\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"mango\",\"qty\":1,\"unit\":\"dozen\",\"action\":\"add\"}],\"unclear\":[\"4-5 किलो जीरा\"]}",
+   "{\"items\":[{\"name\":\"bottle gourd\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"chocolate\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"vinegar\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"garam masala\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[\"4-5 kilo masoor daal\"]}",
+   "{\"items\":[{\"name\":\"chips\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"coffee\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"sabudana\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"green chilli\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"peas\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"ice cream\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"kabuli chana\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"cucumber\",\"qty\":1.25,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"coffee\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":6,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"incense sticks\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"orange\",\"qty\":1.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"moong dal\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"moong\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"rajma\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"lemon\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"clove\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"potato\",\"qty\":3.5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"brinjal\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[\"1 to 2 pkt cornflakes\"]}",
+   "{\"items\":[{\"name\":\"sooji\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"maida\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"detergent\",\"qty\":1.25,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[\"2 ya 4 kgs sev fal\"]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"chips\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"grapes\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"tea\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"soya chunks\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"paneer\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[\"3 या 5 किलो खीरा\"]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"detergent\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"cheese\",\"qty\":3,\"unit\":null,\"action\":\"add\"}],\"unclear\":[\"1 કે 3 કિલો વટાણા\"]}",
+   "{\"items\":[{\"name\":\"detergent\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"soap\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"maida\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[\"1-2 કિલો લસણ\",\"4 ke 5 kg adrakh\"]}",
+   "{\"items\":[{\"name\":\"moong dal\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"diaper\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"honey\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"lemon\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"coriander leaves\",\"qty\":1.25,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"coconut\",\"qty\":2,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"jaggery\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[\"1 ke 3 kilo peas\"]}",
+   "{\"items\":[{\"name\":\"pomegranate\",\"qty\":4,\"unit\":null,\"action\":\"add\"},{\"name\":\"besan\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"pomegranate\",\"qty\":5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"almonds\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"buttermilk\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"turmeric\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"cheese\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"kabuli chana\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"diaper\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[\"3 કે 4 પીસ કોલગેટ\"]}",
+   "{\"items\":[{\"name\":\"matchbox\",\"qty\":2,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"peas\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"quinoa\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"vinegar\",\"qty\":1,\"unit\":\"l\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"lentil soup\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"coffee\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"diaper\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"coffee\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[\"2 ke 3 kilo ghi\"]}",
+   "{\"items\":[{\"name\":\"quinoa\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"honey\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"buttermilk\",\"qty\":2.5,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"almonds\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"urad dal\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"peanuts\",\"qty\":3,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"peas\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"parle g\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"mango\",\"qty\":1,\"unit\":\"dozen\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"apple\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"pav\",\"qty\":1.5,\"unit\":\"dozen\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"kiwi\",\"qty\":1,\"unit\":\"dozen\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sunflower\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"vinegar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"mushroom\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"cucumber\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"raisins\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[\"1 या 2 किलो इलायची\"]}",
+   "{\"items\":[{\"name\":\"spinach\",\"qty\":1.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"ghee\",\"qty\":3,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"hand soap\",\"qty\":1,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"almonds\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"jaggery\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"hand soap\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"potato\",\"qty\":2,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"egg\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"diaper\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"mustard oil\",\"qty\":6,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"lemon\",\"qty\":10,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"cauliflower\",\"qty\":5,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"salt\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"quinoa\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"green chilli\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"urad dal\",\"qty\":3.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"okra\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"broom\",\"qty\":2,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"bottle gourd\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"pasta\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"broccoli\",\"qty\":1,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"sugar\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"tomato\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"cardamom\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"potato\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"chilli powder\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"egg\",\"qty\":4,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"chocolate\",\"qty\":6,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"bottle gourd\",\"qty\":12,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"rajma\",\"qty\":2,\"unit\":null,\"action\":\"add\"},{\"name\":\"hing\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"coriander powder\",\"qty\":1.25,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"quinoa\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sunflower\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cornflakes\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"ginger\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"mustard seeds\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"turmeric\",\"qty\":1.25,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sooji\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"butter\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"cauliflower\",\"qty\":2,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"egg\",\"qty\":3.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"lemon\",\"qty\":3,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"pasta\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"grapes\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"bottle gourd\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"chocolate\",\"qty\":2,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"hing\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sabudana\",\"qty\":6,\"unit\":null,\"action\":\"add\"},{\"name\":\"water bottle\",\"qty\":10,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"tomato\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"cheese\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"clove\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"cold drink\",\"qty\":5,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"cauliflower\",\"qty\":6,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"kabuli chana\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"jaggery\",\"qty\":2.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"candle\",\"qty\":1,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"mango\",\"qty\":1,\"unit\":\"dozen\",\"action\":\"add\"}],\"unclear\":[\"3-5 કિલો મરી પેક\"]}",
+   "{\"items\":[{\"name\":\"raisins\",\"qty\":2,\"unit\":null,\"action\":\"add\"},{\"name\":\"detergent\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"papad\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"water bottle\",\"qty\":2,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"shampoo\",\"qty\":1,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"green tea\",\"qty\":1,\"unit\":null,\"action\":\"add\"},{\"name\":\"mango\",\"qty\":1,\"unit\":\"dozen\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"oil\",\"qty\":200,\"unit\":\"ml\",\"action\":\"add\"},{\"name\":\"soya chunks\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"mustard oil\",\"qty\":500,\"unit\":\"ml\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"rajma\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"oil\",\"qty\":750,\"unit\":\"ml\",\"action\":\"add\"},{\"name\":\"orange\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sooji\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"coriander powder\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"atta\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"egg\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"hand soap\",\"qty\":3,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"soap\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"green chilli\",\"qty\":5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"groundnut oil\",\"qty\":2,\"unit\":\"l\",\"action\":\"add\"}],\"unclear\":[\"2 या 3 किलो जीरा\"]}",
+   "{\"items\":[{\"name\":\"noodles\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"clove\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"candle\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"toothpaste\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"cauliflower\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"candle\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"toothbrush\",\"qty\":4,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"chocolate\",\"qty\":2,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"green chilli\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[\"1-2 पैकेट पारले जी\"]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"kiwi\",\"qty\":10,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"pav\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"butter\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"besan\",\"qty\":1,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"mustard oil\",\"qty\":500,\"unit\":\"ml\",\"action\":\"add\"},{\"name\":\"toor dal\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"egg\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"cashew\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"sabut\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"almonds\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"turmeric\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"peanuts\",\"qty\":3.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"apple\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"mustard oil\",\"qty\":0.5,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"mango\",\"qty\":5,\"unit\":null,\"action\":\"add\"},{\"name\":\"banana\",\"qty\":1,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"curd\",\"qty\":1.5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"tissue\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[],\"unclear\":[\"4 કે 5 કિલો પપૈયું\"]}",
+   "{\"items\":[{\"name\":\"soya chunks\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"peanuts\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"banana\",\"qty\":1,\"unit\":null,\"action\":\"add\"},{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"carrot\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"clove\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"clove\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"banana\",\"qty\":2,\"unit\":\"dozen\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"onion\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"vinegar\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"grapes\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"mustard seeds\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"parle g\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"cucumber\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"cauliflower\",\"qty\":0.25,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"toothbrush\",\"qty\":2,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":1.5,\"unit\":\"dozen\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"matchbox\",\"qty\":1,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"detergent\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"peas\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"papad\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"besan\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"capsicum\",\"qty\":3,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"garlic\",\"qty\":0.25,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"atta\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"clove\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"chana dal\",\"qty\":1.5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sabut moong\",\"qty\":3,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"atta\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"toothpaste\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"pomegranate\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"candle\",\"qty\":12,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"bread\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"water bottle\",\"qty\":6,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"chana dal\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"masoor dal\",\"qty\":3.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"egg\",\"qty\":1,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"paneer\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"mustard oil\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"capsicum\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"capsicum\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"soap\",\"qty\":12,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"soya chunks\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"moong\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"hand soap\",\"qty\":12,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"tea\",\"qty\":3,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"peas\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"soap\",\"qty\":12,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"mushroom\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"coriander powder\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"garam masala\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sunflower\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[],\"unclear\":[\"2 ke 3 kilo cucumber\"]}",
+   "{\"items\":[{\"name\":\"quinoa\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"biscuit\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"quinoa\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"dates\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":5,\"unit\":null,\"action\":\"add\"},{\"name\":\"okra\",\"qty\":3.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"capsicum\",\"qty\":5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"pickle\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"almonds\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"shampoo\",\"qty\":2,\"unit\":null,\"action\":\"add\"},{\"name\":\"matchbox\",\"qty\":3,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"mustard oil\",\"qty\":2.5,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"mustard oil\",\"qty\":750,\"unit\":\"ml\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"chocolate\",\"qty\":12,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"chocolate\",\"qty\":6,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"mango\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"atta\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[\"2 ya 4 pkt lentil soup\"]}",
+   "{\"items\":[{\"name\":\"cabbage\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"tomato\",\"qty\":2,\"unit\":null,\"action\":\"remove\"},{\"name\":\"coffee\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"soya chunks\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"garam masala\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"maida\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"oil\",\"qty\":0.5,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"chocolate\",\"qty\":2,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"cabbage\",\"qty\":3,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"namkeen\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"honey\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"urad dal\",\"qty\":0.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"urad dal\",\"qty\":10,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"onion\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"garlic\",\"qty\":2.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"brinjal\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"mushroom\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"oats\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"bottle gourd\",\"qty\":3,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"coconut\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"egg\",\"qty\":6,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"egg\",\"qty\":3,\"unit\":\"dozen\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"lemon\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"broccoli\",\"qty\":0.25,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"candle\",\"qty\":3,\"unit\":null,\"action\":\"add\"},{\"name\":\"shampoo\",\"qty\":4,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[\"2 ke 4 pkt cornflakes\"]}",
+   "{\"items\":[{\"name\":\"onion\",\"qty\":10,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"soya chunks\",\"qty\":2,\"unit\":null,\"action\":\"add\"},{\"name\":\"banana\",\"qty\":0.5,\"unit\":\"dozen\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"detergent\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"bottle gourd\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":3,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"tea\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"ginger\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"coffee\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"pattergbio\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"soya chunks\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"rajma\",\"qty\":2.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"popcorn\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":10,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"chips\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"mustard seeds\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"okra\",\"qty\":6,\"unit\":null,\"action\":\"add\"},{\"name\":\"turmeric\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[\"1 ke 3 kilo oats\"]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"jam\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"raisins\",\"qty\":4,\"unit\":null,\"action\":\"add\"},{\"name\":\"dates\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"sooji\",\"qty\":1.25,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"pav\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"honey\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"pasta\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cornflakes\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"cumin\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[\"2 ya 3 pkt mombati\"]}",
+   "{\"items\":[{\"name\":\"soap\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"mustard seeds\",\"qty\":5,\"unit\":null,\"action\":\"add\"},{\"name\":\"vermicelli\",\"qty\":1.25,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"coldrink\",\"qty\":5,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"cardamom\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"peanuts\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"ginger\",\"qty\":1,\"unit\":null,\"action\":\"add\"},{\"name\":\"chilli powder\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":1,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"mustard oil\",\"qty\":5,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"quinoa\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"incense sticks\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"quinoa\",\"qty\":3,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cashew\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"shampoo\",\"qty\":2,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"turmeric\",\"qty\":0.25,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"buttermilk\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"tissue\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"vinegar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"pav\",\"qty\":1.5,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"coriander leaves\",\"qty\":0.25,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"namkeen\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"mustard oil\",\"qty\":4,\"unit\":null,\"action\":\"add\"},{\"name\":\"orange\",\"qty\":1,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"groundnut oil\",\"qty\":3,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"jam\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sooji\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"coriander leaves\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"ginger\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"honey\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"shampoo\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"apple\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"pomegranate\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"shampoo\",\"qty\":12,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"onion\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"sooji\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"ketchup\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"rajma\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"shampoo\",\"qty\":2,\"unit\":null,\"action\":\"add\"},{\"name\":\"biscuit\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[\"1 ya 2 k.g. dungari\"]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"hand soap\",\"qty\":4,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"masoor dal\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"biscuit\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"bottle gourd\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"mango\",\"qty\":5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"okra\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"diaper\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"soap\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"milk\",\"qty\":500,\"unit\":\"ml\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"peas\",\"qty\":5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"milk\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"peas\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"milk\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"clove\",\"qty\":1.25,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"peanuts\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"ketchup\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"okra\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[\"3 ke 4 kg mushroom\"]}",
+   "{\"items\":[{\"name\":\"dates\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"popcorn\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"cucumber\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"popcorn\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"mushroom\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"pomegranate\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"water bottle\",\"qty\":1,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"chilli powder\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"hand soap\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[\"3 ke 5 kgs seb\"]}",
+   "{\"items\":[{\"name\":\"popcorn\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"buttermilk\",\"qty\":250,\"unit\":\"ml\",\"action\":\"add\"},{\"name\":\"turmeric\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"namkeen\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"lemon\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"capsicum\",\"qty\":10,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"ghee\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"mushroom\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"jam\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"almonds\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"oil\",\"qty\":2,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"namkeen\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[\"2 ya 3 kg farsan\"]}",
+   "{\"items\":[{\"name\":\"tea\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"mustard seeds\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"lemon\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"namkeen\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"orange\",\"qty\":0.25,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"peanuts\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"ghee\",\"qty\":2.5,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"black pepper\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"banana\",\"qty\":1.5,\"unit\":\"dozen\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[],\"unclear\":[\"3 ya 4 kilo dhaniya powder\"]}",
+   "{\"items\":[{\"name\":\"mustard seeds\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"water bottle\",\"qty\":2,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"garam masala\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"tomatoes\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"mushroom\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"parle g\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"popcorn\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"coconut\",\"qty\":12,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"namkeen\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[\"4 કે 6 કિલો લોટ\"]}",
+   "{\"items\":[{\"name\":\"pomegranate\",\"qty\":3,\"unit\":null,\"action\":\"add\"},{\"name\":\"lentil soup\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"coconut\",\"qty\":6,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"toothbrush\",\"qty\":6,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"pav\",\"qty\":3,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"sugar\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"papaya\",\"qty\":6,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"garam masala\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"quinoa\",\"qty\":1,\"unit\":null,\"action\":\"add\"},{\"name\":\"incense sticks\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"sooji\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[\"2 to 3 kgs aaloo\"]}",
+   "{\"items\":[{\"name\":\"matchbox\",\"qty\":1,\"unit\":\"dozen\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"popcorn\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[\"2-3 किलो गाजर\"]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"poha\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"raisins\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"honey\",\"qty\":1,\"unit\":null,\"action\":\"add\"},{\"name\":\"besan\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"egg\",\"qty\":1,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"incense sticks\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"candle\",\"qty\":3,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"bread\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"milk\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"ginger\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"pickle\",\"qty\":3,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[\"1 या 2 किलो नींबू\"]}",
+   "{\"items\":[{\"name\":\"egg\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"ghee\",\"qty\":5,\"unit\":null,\"action\":\"add\"},{\"name\":\"cauliflower\",\"qty\":3,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"chana dal\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"paneer\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"paneer\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"hand soap\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"peanuts\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"mustard seeds\",\"qty\":6,\"unit\":null,\"action\":\"add\"},{\"name\":\"brinjal\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"diaper\",\"qty\":1,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"water bottle\",\"qty\":1.5,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"ice cream\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"toor dal\",\"qty\":3,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"peanuts\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"mushroom\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"kiwi\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"rajma\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"salt\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"bottle gourd\",\"qty\":10,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"vinegar\",\"qty\":200,\"unit\":\"ml\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"broccoli\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[\"4-6 pkt pav\"]}",
+   "{\"items\":[{\"name\":\"chana dal\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"soap\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"cauliflower\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"cauliflower\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"black pepper\",\"qty\":1,\"unit\":null,\"action\":\"add\"},{\"name\":\"turmeric\",\"qty\":2,\"unit\":null,\"action\":\"add\"},{\"name\":\"groundnut oil\",\"qty\":2.5,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"water bottle\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"matchbox\",\"qty\":0.5,\"unit\":\"dozen\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"lemon\",\"qty\":12,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"coffee\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"pav\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"lemon\",\"qty\":4,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[\"2 ke 3 kgs chaawal\"]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"detergent\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"capsicum\",\"qty\":0.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"cornflakes\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"almonds\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"broccoli\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"capsicum\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"coconut\",\"qty\":6,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"banana\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"pasta\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"chilli powder\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[\"1 to 2 pkt shempoo\",\"3 ke 4 nang chocolate pack\"]}",
+   "{\"items\":[{\"name\":\"toothbrush\",\"qty\":3,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"clove\",\"qty\":6,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"diaper\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"garlic\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"soap\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"rajma\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"tomato\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"cauliflower\",\"qty\":0.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"jam\",\"qty\":6,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"clove\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"pav\",\"qty\":3,\"unit\":\"dozen\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"biscuit\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"urad dal\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"tea\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"water bottle\",\"qty\":3,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"chana dal\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"soya chunks\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"onion\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"milk\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"juice\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"mustard oil\",\"qty\":3,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"vinegar\",\"qty\":1,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"potato\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"okra\",\"qty\":3,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"coconut\",\"qty\":2,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"tea\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"black pepper\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"chocolate\",\"qty\":10,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"kiwi\",\"qty\":3,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"incense sticks\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":3,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"juice\",\"qty\":1,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"diaper\",\"qty\":3,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sooji\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"candle\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"toor dal\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sooji\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"cashew\",\"qty\":0.25,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"capsicum\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"paneer\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"urad dal\",\"qty\":10,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"broom\",\"qty\":6,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"atta\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[\"1-3 किलो मूंग दाल\"]}",
+   "{\"items\":[{\"name\":\"hing\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"cheese\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"egg\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[\"4-6 नग अंडा\",\"4 या 5 पैकेट ब्रेड\"]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"maida\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"soap\",\"qty\":5,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"cornflakes\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"lemon\",\"qty\":12,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"namkeen\",\"qty\":2.5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"rice\",\"qty\":2.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"mushroom\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"grapes\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"peanuts\",\"qty\":2,\"unit\":\"l\",\"action\":\"add\"}],\"unclear\":[\"2-4 किलो घी\"]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"vermicelli\",\"qty\":3,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sooji\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"cashew\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"coconut\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"butter\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"masoor dal\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"cold drink\",\"qty\":10,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"moong dal\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"mustard oil\",\"qty\":2,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"atta\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"banana\",\"qty\":1,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"gourd\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"coriander leaves\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"clove\",\"qty\":6,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"roni\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"bread\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"almonds\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"biscuit\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[],\"unclear\":[\"2 या 4 पैकेट ब्रेड\"]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"soap\",\"qty\":6,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"hand soap\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"quinoa\",\"qty\":5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"matchbox\",\"qty\":5,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"toor dal\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"curd\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"black pepper\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"mushroom\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"coriander leaves\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[\"1 to 2 kg mango\"]}",
+   "{\"items\":[{\"name\":\"ketchup\",\"qty\":2,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"cold drink\",\"qty\":6,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"gur\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"mushroom\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"popcorn\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"brinjal\",\"qty\":3,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"jam\",\"qty\":5,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sunflower\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"rice\",\"qty\":3,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"coriander leaves\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"incense sticks\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"broom\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[\"1-2 નંગ ઇંડા\"]}",
+   "{\"items\":[{\"name\":\"egg\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"oil\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[\"1 या 2 किलो फूल गोभी\"]}",
+   "{\"items\":[{\"name\":\"broccoli\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"vermicelli\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"spinach\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"dates\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"matchbox\",\"qty\":6,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"chocolate\",\"qty\":1,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"ketchup\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"lemon\",\"qty\":3,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"oil\",\"qty\":1,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"salt\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"black pepper\",\"qty\":0.25,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"oats\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"ice cream\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"water bottle\",\"qty\":1.5,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"tomato\",\"qty\":3.5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"tea\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"shampoo\",\"qty\":5,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"pomegranate\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"sooji\",\"qty\":1.5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"broccoli\",\"qty\":1,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"soya chunks\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"parle g\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sooji\",\"qty\":1.25,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"ginger\",\"qty\":3,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"coffee\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"soap\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"pasta\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"ginger\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[\"1 ke 2 paket green tea\"]}",
+   "{\"items\":[{\"name\":\"noodles\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"grapes\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"noodles\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"urad dal\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"vermicelli\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"pav\",\"qty\":3,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"groundnut oil\",\"qty\":5,\"unit\":\"l\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"curd\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"pav\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"candle\",\"qty\":5,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"moong\",\"qty\":10,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"broom\",\"qty\":1.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"moong dal\",\"qty\":5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cabbage\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"orange\",\"qty\":0.5,\"unit\":\"dozen\",\"action\":\"add\"}],\"unclear\":[\"1 કે 3 પેકેટ બ્રેડ\"]}",
+   "{\"items\":[{\"name\":\"sooji\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"milk\",\"qty\":2.5,\"unit\":\"l\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"jam\",\"qty\":4,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"bottle gourd\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"bottle gourd\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"turmeric\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"sabut\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"noodles\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"chips\",\"qty\":5,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"coconut\",\"qty\":3,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"water bottle\",\"qty\":1,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"egg\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"broccoli\",\"qty\":5,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"nahi\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"bottle gourd\",\"qty\":1,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"turmeric\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"dates\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"rice\",\"qty\":2,\"unit\":null,\"action\":\"remove\"},{\"name\":\"ghee\",\"qty\":1.25,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"chocolate\",\"qty\":6,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"besan\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"cashew\",\"qty\":100,\"unit\":\"g\",\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"tissue\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"buttermilk\",\"qty\":1,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"dates\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"toor dal\",\"qty\":0.5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"namkeen\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"onion\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"brinjal\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"hand soap\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[\"4 या 5 पैकेट अगरबत्ती\"]}",
+   "{\"items\":[{\"name\":\"garam masala\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"green chilli\",\"qty\":0.25,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"raisins\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"chips\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"diaper\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"grapes\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"papaya\",\"qty\":3,\"unit\":null,\"action\":\"add\"},{\"name\":\"vermicelli\",\"qty\":5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"mango\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"moong dal\",\"qty\":10,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"bottle gourd\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"egg\",\"qty\":1,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"cheese\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"soap\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"kiwi\",\"qty\":5,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"coldrink\",\"qty\":5,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"sugar\",\"qty\":0.5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"green tea\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"chips\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[],\"unclear\":[\"2-3 packet incense sticks\"]}",
+   "{\"items\":[{\"name\":\"mustard seeds\",\"qty\":5,\"unit\":null,\"action\":\"add\"},{\"name\":\"clove\",\"qty\":6,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"ketchup\",\"qty\":10,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"cucumber\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"namkeen\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"atta\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"rice\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"apple\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"oats\",\"qty\":10,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"rice\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"almonds\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"papad\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"peanuts\",\"qty\":4,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"clove\",\"qty\":3,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"broom\",\"qty\":1,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"milk\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"sabut\",\"qty\":1.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"butter\",\"qty\":10,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"vermicelli\",\"qty\":0.25,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[\"4 या 5 किलो पनीर\"]}",
+   "{\"items\":[{\"name\":\"butter\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"mustard oil\",\"qty\":2.5,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"jam\",\"qty\":6,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"dates\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"parle g\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"candle\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"ketchup\",\"qty\":5,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cabbage\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"cauliflower\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sooji\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"cornflakes\",\"qty\":4,\"unit\":null,\"action\":\"add\"},{\"name\":\"cold drink\",\"qty\":500,\"unit\":\"ml\",\"action\":\"add\"},{\"name\":\"cardamom\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"mustard seeds\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"oil\",\"qty\":0.25,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"cashew\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"almonds\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"bottle gourd\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"coffee\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"carrot\",\"qty\":0.25,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"sabudana\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"tea\",\"qty\":0.25,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"potato\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"grapes\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[\"1 ya 3 pkt papadd\"]}",
+   "{\"items\":[{\"name\":\"rajma\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"lentil soup\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"biscuit\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"pasta\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"curd\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":4,\"unit\":null,\"action\":\"add\"},{\"name\":\"matchbox\",\"qty\":1,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"ice cream\",\"qty\":12,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"mustard seeds\",\"qty\":5,\"unit\":null,\"action\":\"add\"},{\"name\":\"green tea\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"groundnut oil\",\"qty\":200,\"unit\":\"ml\",\"action\":\"add\"},{\"name\":\"sabudana\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"onion\",\"qty\":3,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"tomato\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"spinach\",\"qty\":1.25,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"onion\",\"qty\":1.25,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"chilli powder\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"masoor dal\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"honey\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"pickle\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"broom\",\"qty\":1,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"besan\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cabbage\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"sugar\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"papad\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"quinoa\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"coriander powder\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"carrot\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"tomato\",\"qty\":1.25,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"maida\",\"qty\":2.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"pickle\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"water bottle\",\"qty\":10,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"noodles\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"paneer\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"tissue\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"pomegranate\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":2,\"unit\":null,\"action\":\"add\"},{\"name\":\"toor dal\",\"qty\":4,\"unit\":null,\"action\":\"add\"}],\"unclear\":[\"2 to 3 k.g. zeera\",\"2-3 nang machis\",\"4 ke 6 k.g. lavang\"]}",
+   "{\"items\":[{\"name\":\"matchbox\",\"qty\":1,\"unit\":\"dozen\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"tomato\",\"qty\":3,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"egg\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"spinach\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"soap\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"soap\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"bottle gourd\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"diaper\",\"qty\":6,\"unit\":null,\"action\":\"add\"}],\"unclear\":[\"2 या 4 किग्रा घी\"]}",
+   "{\"items\":[{\"name\":\"mustard oil\",\"qty\":250,\"unit\":\"ml\",\"action\":\"add\"},{\"name\":\"garlic\",\"qty\":1.25,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"black pepper\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"moong dal\",\"qty\":3,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"bottle gourd\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[\"3 या 4 पीस चॉकलेट\"]}",
+   "{\"items\":[{\"name\":\"ghee\",\"qty\":2.5,\"unit\":\"l\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"atta\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"broccoli\",\"qty\":10,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"atta\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sunflower\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"papad\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"detergent\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"popcorn\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"oats\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"green tea\",\"qty\":5,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"coriander powder\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"moong\",\"qty\":0.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"coffee\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"salt\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"cashew\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"bottle gourd\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"popcorn\",\"qty\":10,\"unit\":\"ml\",\"action\":\"add\"},{\"name\":\"coriander leaves\",\"qty\":1.25,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sooji\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"ice cream\",\"qty\":6,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"pav\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"broom\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sooji\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"noodles\",\"qty\":2,\"unit\":null,\"action\":\"add\"},{\"name\":\"green tea\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"paneer\",\"qty\":1.25,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"ghee\",\"qty\":250,\"unit\":\"ml\",\"action\":\"add\"},{\"name\":\"chana dal\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"green tea\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"rice\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"tea\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"coriander leaves\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"coriander powder\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"carrot\",\"qty\":6,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sunflower\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"hand soap\",\"qty\":10,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"curd\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"oats\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"candle\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"peanuts\",\"qty\":3.5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[],\"unclear\":[\"2 ke 4 pcs anda kadhi\"]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"hand soap\",\"qty\":1,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"ice cream\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"pickle\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"soya chunks\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"green chilli\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"kabuli chana\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"rajma\",\"qty\":5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":6,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"poha\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"black pepper\",\"qty\":2.5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"toothbrush\",\"qty\":12,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"groundnut oil\",\"qty\":1,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"capsicum\",\"qty\":0.25,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"cardamom\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"sooji\",\"qty\":0.25,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"groundnut oil\",\"qty\":5,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"toothbrush\",\"qty\":12,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"toothpaste\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"paneer\",\"qty\":2,\"unit\":null,\"action\":\"add\"},{\"name\":\"popcorn\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"papaya\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"candle\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"coriander powder\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"ghee\",\"qty\":750,\"unit\":\"ml\",\"action\":\"add\"},{\"name\":\"quinoa\",\"qty\":0.25,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"dates\",\"qty\":2.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"cardamom\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"incense sticks\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"onion\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"paneer\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"dates\",\"qty\":3.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"spinach\",\"qty\":10,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"oil\",\"qty\":1.5,\"unit\":\"l\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"ginger\",\"qty\":3.5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"turmeric\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"green tea\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"tomato\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"egg\",\"qty\":1,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cauliflower\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"cornflakes\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"grapes\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"toothbrush\",\"qty\":10,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"okra\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"besan\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"pav\",\"qty\":2,\"unit\":\"dozen\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cumin\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"noodles\",\"qty\":1,\"unit\":null,\"action\":\"add\"},{\"name\":\"toor dal\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"egg\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"brinjal\",\"qty\":0.25,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"parle g\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"coffee\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[\"4 કે 5 કિલો ધાણાજીરું\"]}",
+   "{\"items\":[{\"name\":\"curd\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"garlic\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"cheese\",\"qty\":1,\"unit\":null,\"action\":\"add\"},{\"name\":\"moong dal\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"mushroom\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"clove\",\"qty\":6,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"vermicelli\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"shampoo\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"cardamom\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"oats\",\"qty\":3.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"maida\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"butter\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"bread\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"curd\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"salt\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"coriander leaves\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"chilli powder\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"jaggery\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sooji\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"potato\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"pomegranate\",\"qty\":3,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"moong dal\",\"qty\":5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"chilli powder\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[\"1-3 kilo tamatar\"]}",
+   "{\"items\":[{\"name\":\"coriander leaves\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"clove\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"toor dal\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"water bottle\",\"qty\":0.5,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"moong dal\",\"qty\":0.25,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"cabbage\",\"qty\":0.5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"okra\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"chana dal\",\"qty\":3,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"chana dal\",\"qty\":0.25,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"shampoo\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"tomato\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"oats\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"papaya\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"chocolate\",\"qty\":2,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"ajwaka\",\"qty\":5,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"oil\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"rajma\",\"qty\":10,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"turmeric\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"rajma\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"sooji\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sunflower\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"peas\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"chips\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"pickle\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"parle g\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"almonds\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"double roti\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"kiwi\",\"qty\":1.5,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"mustard seeds\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cheese\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"diaper\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"chana dal\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"chocolate\",\"qty\":1,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"egg\",\"qty\":5,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"hand soap\",\"qty\":2,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[\"3 to 4 paket shempoo\"]}",
+   "{\"items\":[{\"name\":\"cold drink\",\"qty\":750,\"unit\":\"ml\",\"action\":\"add\"},{\"name\":\"hing\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"urad dal\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"double roti\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"almonds\",\"qty\":1.25,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"dates\",\"qty\":2,\"unit\":null,\"action\":\"add\"},{\"name\":\"cold drink\",\"qty\":10,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"sugar\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"pickle\",\"qty\":3.5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"maida\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"brinjal\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sooji\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"moong dal\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"grapes\",\"qty\":3,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"clove\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[\"3 या 4 पैकेट पापड़\"]}",
+   "{\"items\":[{\"name\":\"cashew\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"orange\",\"qty\":1.5,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"coriander powder\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"hand soap\",\"qty\":5,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"vermicelli\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"potato\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"poha\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"bottle gourd\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"toothpaste\",\"qty\":4,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"peanuts\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"cauliflower\",\"qty\":12,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"besan\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"banana\",\"qty\":1,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"besan\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"clove\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[\"4 કે 6 પેકેટ પાપડ\"]}",
+   "{\"items\":[{\"name\":\"bread\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"vinegar\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"urad dal\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"dates\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"honey\",\"qty\":10,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"besan\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"grapes\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"oats\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"toothbrush\",\"qty\":12,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[],\"unclear\":[\"3 to 4 kilo haldee\"]}",
+   "{\"items\":[{\"name\":\"grapes\",\"qty\":2,\"unit\":null,\"action\":\"remove\"},{\"name\":\"peanuts\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"mango\",\"qty\":0.5,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"bottle gourd\",\"qty\":12,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"mango\",\"qty\":10,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"quinoa\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"mango\",\"qty\":2.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"vinegar\",\"qty\":1.5,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"chana dal\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"onion\",\"qty\":5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"sugar\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"coriander leaves\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"salt\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"water bottle\",\"qty\":1,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"raisins\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"turmeric\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"cheese\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[\"3 કે 5 કિલો લસણ\"]}",
+   "{\"items\":[{\"name\":\"soap\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"masoor dal\",\"qty\":0.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"incense sticks\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[\"1 ya 3 kg quinoa\"]}",
+   "{\"items\":[{\"name\":\"pickle\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"coffee\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[\"2-4 કિલો દૂધી\"]}",
+   "{\"items\":[{\"name\":\"egg\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"soya chunks\",\"qty\":5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"moong\",\"qty\":2.5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"rice\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"cornflakes\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sooji\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"vinegar\",\"qty\":500,\"unit\":\"ml\",\"action\":\"add\"},{\"name\":\"tea\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"shampoo\",\"qty\":12,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"onion\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"tomato\",\"qty\":2.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"poha\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"mango\",\"qty\":0.25,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"vermicelli\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"besan\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"rice\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"black pepper\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"toor dal\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"lemon\",\"qty\":0.5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"diaper\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"parle g\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"masoor dal\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"grapes\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"ghee\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"diaper\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"besan\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"gur\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"bottle gourd\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"poha\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"chocolate\",\"qty\":12,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"dates\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"clove\",\"qty\":6,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"ice cream\",\"qty\":12,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"kabuli chana\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"chilli powder\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"masoor dal\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"moong dal\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"clove\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"mango\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"papaya\",\"qty\":6,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"rice\",\"qty\":4,\"unit\":null,\"action\":\"add\"},{\"name\":\"potato\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"cucumber\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"biscuit\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[\"1 to 2 pkt tisu\",\"1-3 पैकेट पारले जी\"]}",
+   "{\"items\":[{\"name\":\"rajma\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"tomato\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"milk\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cucumber\",\"qty\":2,\"unit\":null,\"action\":\"add\"},{\"name\":\"peanuts\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"banana\",\"qty\":10,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"lentil soup\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"atta\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"jam\",\"qty\":4,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"soap\",\"qty\":6,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"jaggery\",\"qty\":0.25,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"sooji\",\"qty\":3.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"moong dal\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"bottle gourd\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"biscuit\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"mango\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"quinoa\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"candle\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[\"2 या 3 पीस साबुन\",\"4 ke 5 packet lentil soup\"]}",
+   "{\"items\":[{\"name\":\"water bottle\",\"qty\":1,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"tissue\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"double roti\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"juice\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"jaggery\",\"qty\":0.5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}"
+  ],
+  "wrong": [
+   {
+    "text": "list likho aachar 750 grams ane one kg badle dodh k.g. simla mirch",
+    "want": {
+     "items": [
+      {
+       "name": "pickle",
+       "qty": 750,
+       "unit": "g",
+       "action": "add"
+      },
+      {
+       "name": "capsicum",
+       "qty": 1.5,
+       "unit": "kg",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"pickle\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"bottle gourd\",\"qty\":1.5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "suno, 250 g rehne do 200 g kar do adrakh, sarson tel 250 ml and gud kadhi nakho lagega",
+    "want": {
+     "items": [
+      {
+       "name": "ginger",
+       "qty": 200,
+       "unit": "g",
+       "action": "add"
+      },
+      {
+       "name": "mustard oil",
+       "qty": 250,
+       "unit": "ml",
+       "action": "add"
+      },
+      {
+       "name": "jaggery",
+       "qty": null,
+       "unit": null,
+       "action": "remove"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"brinjal\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"mustard oil\",\"qty\":250,\"unit\":\"ml\",\"action\":\"add\"},{\"name\":\"jaggery\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "Can you get me do packet tisu + 500 ml vinegar",
+    "want": {
+     "items": [
+      {
+       "name": "tissue",
+       "qty": 2,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "vinegar",
+       "qty": 500,
+       "unit": "ml",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"toothpaste\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"vinegar\",\"qty\":500,\"unit\":\"ml\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "uncle મેંદો aur hand wash kadhi nakho aur 200g rehne do 50 grams kar do lauki de dena shaam ko",
+    "want": {
+     "items": [
+      {
+       "name": "maida",
+       "qty": null,
+       "unit": null,
+       "action": "add"
+      },
+      {
+       "name": "hand wash",
+       "qty": null,
+       "unit": null,
+       "action": "remove"
+      },
+      {
+       "name": "bottle gourd",
+       "qty": 50,
+       "unit": "g",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"maida\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"hand soap\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"bottle gourd\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "ben ne kidhu dedh l vinegar levana chhe",
+    "want": {
+     "items": [
+      {
+       "name": "vinegar",
+       "qty": 1.5,
+       "unit": "l",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"cucumber\",\"qty\":1.5,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"lemon\",\"qty\":6,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "આજે મરચું 200ગ્રામ, 10 pcs hand wash, પૌંઆ 200 ગ્રામ મળી જશે",
+    "want": {
+     "items": [
+      {
+       "name": "chilli powder",
+       "qty": 200,
+       "unit": "g",
+       "action": "add"
+      },
+      {
+       "name": "hand wash",
+       "qty": 10,
+       "unit": "piece",
+       "action": "add"
+      },
+      {
+       "name": "poha",
+       "qty": 200,
+       "unit": "g",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"chilli powder\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"hand soap\",\"qty\":10,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"poha\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "ben ne kidhu gheee adho liter levana chhe",
+    "want": {
+     "items": [
+      {
+       "name": "ghee",
+       "qty": 0.5,
+       "unit": "l",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"cucumber\",\"qty\":0.5,\"unit\":\"l\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "aaj five pack hand wash\ndas packet coriander powder mil jayega kya",
+    "want": {
+     "items": [
+      {
+       "name": "hand wash",
+       "qty": 5,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "coriander powder",
+       "qty": 10,
+       "unit": "packet",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"hand soap\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"coriander powder\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "सुनो, काजू\nदस पैकेट मटर लगेगा",
+    "want": {
+     "items": [
+      {
+       "name": "cashew",
+       "qty": null,
+       "unit": null,
+       "action": "add"
+      },
+      {
+       "name": "peas",
+       "qty": 10,
+       "unit": "packet",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"sooji\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"cashew\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"peas\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "सुनो, नारियल हटा दो\nहरी मिर्च लगेगा",
+    "want": {
+     "items": [
+      {
+       "name": "coconut",
+       "qty": null,
+       "unit": null,
+       "action": "remove"
+      },
+      {
+       "name": "green chilli",
+       "qty": null,
+       "unit": null,
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"soap\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"coconut\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"green chilli\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "કાકા ગરમ મસાલો 6 પેકેટ અને સફરજન કાઢી નાખો અને 500 મિલી સિંગતેલ અને 200 ग्राम नमकीन અને ગરમ મસાલો બાર પેકેટ આપી દેજો સાંજે",
+    "want": {
+     "items": [
+      {
+       "name": "garam masala",
+       "qty": 6,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "apple",
+       "qty": null,
+       "unit": null,
+       "action": "remove"
+      },
+      {
+       "name": "groundnut oil",
+       "qty": 500,
+       "unit": "ml",
+       "action": "add"
+      },
+      {
+       "name": "namkeen",
+       "qty": 200,
+       "unit": "g",
+       "action": "add"
+      },
+      {
+       "name": "garam masala",
+       "qty": 12,
+       "unit": "packet",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"cucumber\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"apple\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"groundnut oil\",\"qty\":500,\"unit\":\"ml\",\"action\":\"add\"},{\"name\":\"namkeen\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"garam masala\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "સાંભળો, ફુલાવર ૧\n1-2 કિલો શિમલા મરચા\nબે પીસ કેચઅપ\nછ ચા પત્તી લાગશે",
+    "want": {
+     "items": [
+      {
+       "name": "cauliflower",
+       "qty": 1,
+       "unit": null,
+       "action": "add"
+      },
+      {
+       "name": "ketchup",
+       "qty": 2,
+       "unit": "piece",
+       "action": "add"
+      },
+      {
+       "name": "tea",
+       "qty": 6,
+       "unit": null,
+       "action": "add"
+      }
+     ],
+     "unclear": [
+      "1-2 કિલો શિમલા મરચા"
+     ]
+    },
+    "got": "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"cauliflower\",\"qty\":1,\"unit\":null,\"action\":\"add\"},{\"name\":\"ketchup\",\"qty\":2,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"tea\",\"qty\":6,\"unit\":null,\"action\":\"add\"}],\"unclear\":[\"1-2 કિલો શિમલા મરચા\"]}"
+   },
+   {
+    "text": "suno, 12pkt no wait 1paket biskit dodh kilo saboodana lagega",
+    "want": {
+     "items": [
+      {
+       "name": "biscuit",
+       "qty": 1,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "sabudana",
+       "qty": 1.5,
+       "unit": "kg",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"biscuit\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"sabudana\",\"qty\":1.5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "કાકા 3-4 પેકેટ નૂડલ્સ આપી દેજો સાંજે",
+    "want": {
+     "items": [],
+     "unclear": [
+      "3-4 પેકેટ નૂડલ્સ"
+     ]
+    },
+    "got": "{\"items\":[{\"name\":\"cucumber\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[\"3-4 પેકેટ નૂડલ્સ\"]}"
+   },
+   {
+    "text": "સાંભળો, બેસન 200 ગ્રામ, 6 પેકેટ રહેવા દો ૧ પેકેટ કરો હિંગ, કાંદા 250 ગ્રામ લાગશે",
+    "want": {
+     "items": [
+      {
+       "name": "besan",
+       "qty": 200,
+       "unit": "g",
+       "action": "add"
+      },
+      {
+       "name": "hing",
+       "qty": 1,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "onion",
+       "qty": 250,
+       "unit": "g",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"besan\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"hing\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"onion\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "સાંભળો, છ પીસ નાળિયેર અને ટૂથબ્રશ પાંચ નંગ અને આઈસ્ક્રીમ છ પેકેટ લાગશે",
+    "want": {
+     "items": [
+      {
+       "name": "coconut",
+       "qty": 6,
+       "unit": "piece",
+       "action": "add"
+      },
+      {
+       "name": "toothbrush",
+       "qty": 5,
+       "unit": "piece",
+       "action": "add"
+      },
+      {
+       "name": "ice cream",
+       "qty": 6,
+       "unit": "packet",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"coconut\",\"qty\":6,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"toothbrush\",\"qty\":5,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"ice cream\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "सुनो, chhas 750 ml no wait 250ml, साढ़े तीन किलो पालक, lentil soup five pkt, कोल्ड ड्रिंक डेढ़ लीटर रहने दो २लीटर कर दो\nपानी की बोतल 12 नग लगेगा",
+    "want": {
+     "items": [
+      {
+       "name": "buttermilk",
+       "qty": 250,
+       "unit": "ml",
+       "action": "add"
+      },
+      {
+       "name": "spinach",
+       "qty": 3.5,
+       "unit": "kg",
+       "action": "add"
+      },
+      {
+       "name": "lentil soup",
+       "qty": 5,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "cold drink",
+       "qty": 2,
+       "unit": "l",
+       "action": "add"
+      },
+      {
+       "name": "water bottle",
+       "qty": 12,
+       "unit": "piece",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"soap\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"buttermilk\",\"qty\":250,\"unit\":\"ml\",\"action\":\"add\"},{\"name\":\"spinach\",\"qty\":3.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"lentil soup\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"cold drink\",\"qty\":2,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"water bottle\",\"qty\":12,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "suno, ek pack parle-g lagega",
+    "want": {
+     "items": [
+      {
+       "name": "parle g",
+       "qty": 1,
+       "unit": "packet",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"parle g\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "sabudano aur matar aur chaar pack laung aur double roti hata do home delivery",
+    "want": {
+     "items": [
+      {
+       "name": "sabudana",
+       "qty": null,
+       "unit": null,
+       "action": "add"
+      },
+      {
+       "name": "peas",
+       "qty": null,
+       "unit": null,
+       "action": "add"
+      },
+      {
+       "name": "clove",
+       "qty": 4,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "bread",
+       "qty": null,
+       "unit": null,
+       "action": "remove"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"sabudana\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"peas\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"clove\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"double roti\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "सुनो, नमकीन 1 किग्रा लगेगा",
+    "want": {
+     "items": [
+      {
+       "name": "namkeen",
+       "qty": 1,
+       "unit": "kg",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"sooji\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"namkeen\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "सुनो, पांच राई और चीज़ 2 पीस और नमक 4पैकेट लगेगा",
+    "want": {
+     "items": [
+      {
+       "name": "mustard seeds",
+       "qty": 5,
+       "unit": null,
+       "action": "add"
+      },
+      {
+       "name": "cheese",
+       "qty": 2,
+       "unit": "piece",
+       "action": "add"
+      },
+      {
+       "name": "salt",
+       "qty": 4,
+       "unit": "packet",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"sooji\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"mustard seeds\",\"qty\":5,\"unit\":null,\"action\":\"add\"},{\"name\":\"cheese\",\"qty\":2,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"salt\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "आज शक्कर हटा दो मिल जाएगा क्या",
+    "want": {
+     "items": [
+      {
+       "name": "sugar",
+       "qty": null,
+       "unit": null,
+       "action": "remove"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"sugar\",\"qty\":2,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "suno, 1 ya 2 pkt hing das k.g. quinoa lagega",
+    "want": {
+     "items": [
+      {
+       "name": "quinoa",
+       "qty": 10,
+       "unit": "kg",
+       "action": "add"
+      }
+     ],
+     "unclear": [
+      "1 ya 2 pkt hing"
+     ]
+    },
+    "got": "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"quinoa\",\"qty\":10,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[\"1 ya 2 pkt hing\"]}"
+   },
+   {
+    "text": "કાકા 3 ke 4 kilo quinoa અને બાકસ દોઢ ડઝન અને 4पैकेट रहने दो पाँच पैकेट कर दो चीज़ અને teen pack cornflakes અને 200 ग्राम मूंग दाल આપી દેજો સાંજે",
+    "want": {
+     "items": [
+      {
+       "name": "matchbox",
+       "qty": 1.5,
+       "unit": "dozen",
+       "action": "add"
+      },
+      {
+       "name": "cheese",
+       "qty": 5,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "cornflakes",
+       "qty": 3,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "moong dal",
+       "qty": 200,
+       "unit": "g",
+       "action": "add"
+      }
+     ],
+     "unclear": [
+      "3 ke 4 kilo quinoa"
+     ]
+    },
+    "got": "{\"items\":[{\"name\":\"cucumber\",\"qty\":1.5,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"cheese\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"cornflakes\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"moong dal\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[\"3 ke 4 kilo quinoa\"]}"
+   },
+   {
+    "text": "das nang rehne do char piece kar do jhaadu barah pkt aata kadhi rakhjo",
+    "want": {
+     "items": [
+      {
+       "name": "broom",
+       "qty": 4,
+       "unit": "piece",
+       "action": "add"
+      },
+      {
+       "name": "atta",
+       "qty": 12,
+       "unit": "packet",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"mustard seeds\",\"qty\":10,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"tea\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "अंकल do pack lentil soup दे देना शाम को",
+    "want": {
+     "items": [
+      {
+       "name": "lentil soup",
+       "qty": 2,
+       "unit": "packet",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"egg\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"lentil soup\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "કાકા અઢી લીટર તેલ\n500 ગ્રામ મસૂર દાળ આપી દેજો સાંજે",
+    "want": {
+     "items": [
+      {
+       "name": "oil",
+       "qty": 2.5,
+       "unit": "l",
+       "action": "add"
+      },
+      {
+       "name": "masoor dal",
+       "qty": 500,
+       "unit": "g",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"cucumber\",\"qty\":2.5,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"masoor dal\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "સાંભળો, છ નંગ આઈસ્ક્રીમ\nમીણબત્તી કાઢી નાખો લાગશે",
+    "want": {
+     "items": [
+      {
+       "name": "ice cream",
+       "qty": 6,
+       "unit": "piece",
+       "action": "add"
+      },
+      {
+       "name": "candle",
+       "qty": null,
+       "unit": null,
+       "action": "remove"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"ice cream\",\"qty\":6,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"candle\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "સાંભળો, ટૂથપેસ્ટ ચાર પીસ લાગશે",
+    "want": {
+     "items": [
+      {
+       "name": "toothpaste",
+       "qty": 4,
+       "unit": "piece",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"toothpaste\",\"qty\":4,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "अंकल छाछ हटा दो और मूंगफली बारह पैकेट दे देना शाम को",
+    "want": {
+     "items": [
+      {
+       "name": "buttermilk",
+       "qty": null,
+       "unit": null,
+       "action": "remove"
+      },
+      {
+       "name": "peanuts",
+       "qty": 12,
+       "unit": "packet",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"grapes\",\"qty\":2,\"unit\":null,\"action\":\"remove\"},{\"name\":\"peanuts\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "કાકા 10 નંગ લીંબુ, ૧ પેકેટ દૂધ અને સરસવનું તેલ 250મિલી આપી દેજો સાંજે",
+    "want": {
+     "items": [
+      {
+       "name": "lemon",
+       "qty": 10,
+       "unit": "piece",
+       "action": "add"
+      },
+      {
+       "name": "milk",
+       "qty": 1,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "mustard oil",
+       "qty": 250,
+       "unit": "ml",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"cucumber\",\"qty\":10,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"milk\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"mustard oil\",\"qty\":250,\"unit\":\"ml\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "suno, saabun kadhi nakho\ndaiper chhe paket\n50 gm raai\n1 packet panir\nmoong daal kadhi nakho\nsos 10 pkt lagega",
+    "want": {
+     "items": [
+      {
+       "name": "soap",
+       "qty": null,
+       "unit": null,
+       "action": "remove"
+      },
+      {
+       "name": "diaper",
+       "qty": 6,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "mustard seeds",
+       "qty": 50,
+       "unit": "g",
+       "action": "add"
+      },
+      {
+       "name": "paneer",
+       "qty": 1,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "moong dal",
+       "qty": null,
+       "unit": null,
+       "action": "remove"
+      },
+      {
+       "name": "ketchup",
+       "qty": 10,
+       "unit": "packet",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"soap\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"diaper\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"mustard seeds\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"paneer\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"moong dal\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"ketchup\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "sunday ko khula rahega?",
+    "want": {
+     "items": [],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"sunflower\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "sunday ko khula rahega?",
+    "want": {
+     "items": [],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"sunflower\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "રવિવારે ખુલ્લું છે?",
+    "want": {
+     "items": [],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"sooji\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "Ben ne kidhu 250 g adad dal levana chhe",
+    "want": {
+     "items": [
+      {
+       "name": "urad dal",
+       "qty": 250,
+       "unit": "g",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"cucumber\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"urad dal\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "કાકા સફરજન દસ કિલો રહેવા દો ત્રણ કિલો કરો, ૨ કિલો પાલક, હળદર સવા કિલો આપી દેજો સાંજે",
+    "want": {
+     "items": [
+      {
+       "name": "apple",
+       "qty": 3,
+       "unit": "kg",
+       "action": "add"
+      },
+      {
+       "name": "spinach",
+       "qty": 2,
+       "unit": "kg",
+       "action": "add"
+      },
+      {
+       "name": "turmeric",
+       "qty": 1.25,
+       "unit": "kg",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"cucumber\",\"qty\":3,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"spinach\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"turmeric\",\"qty\":1.25,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "paanch k.g. papeeta\naiskrim 6 piece\nपाव किलो शिमला मिर्च plz",
+    "want": {
+     "items": [
+      {
+       "name": "papaya",
+       "qty": 5,
+       "unit": "kg",
+       "action": "add"
+      },
+      {
+       "name": "ice cream",
+       "qty": 6,
+       "unit": "piece",
+       "action": "add"
+      },
+      {
+       "name": "capsicum",
+       "qty": 0.25,
+       "unit": "kg",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"papaya\",\"qty\":5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"asparagus\",\"qty\":6,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"capsicum\",\"qty\":0.25,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "સાંભળો, પા કિલો કાકડી\nકાકડી એક કિલો લાગશે",
+    "want": {
+     "items": [
+      {
+       "name": "cucumber",
+       "qty": 0.25,
+       "unit": "kg",
+       "action": "add"
+      },
+      {
+       "name": "cucumber",
+       "qty": 1,
+       "unit": "kg",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"cucumber\",\"qty\":0.25,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"cucumber\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "રવિવારે ખુલ્લું છે?",
+    "want": {
+     "items": [],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"sooji\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "six pcs badle 2 pcs pani ki bottle aur moong daal sava kgs home delivery",
+    "want": {
+     "items": [
+      {
+       "name": "water bottle",
+       "qty": 2,
+       "unit": "piece",
+       "action": "add"
+      },
+      {
+       "name": "moong dal",
+       "qty": 1.25,
+       "unit": "kg",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"bottle gourd\",\"qty\":6,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"water bottle\",\"qty\":2,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"moong dal\",\"qty\":1.25,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "કાકા chaar packet popcorn\nnoodles chhe packet\nદસ પેકેટ બિસ્કિટ આપી દેજો સાંજે",
+    "want": {
+     "items": [
+      {
+       "name": "popcorn",
+       "qty": 4,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "noodles",
+       "qty": 6,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "biscuit",
+       "qty": 10,
+       "unit": "packet",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"cucumber\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"noodles\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"biscuit\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "ben ne kidhu coriander powder 50 grams rehne do 250gm kar do + three paket mendo + joos char packet + do thanda levana chhe",
+    "want": {
+     "items": [
+      {
+       "name": "coriander powder",
+       "qty": 250,
+       "unit": "g",
+       "action": "add"
+      },
+      {
+       "name": "maida",
+       "qty": 3,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "juice",
+       "qty": 4,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "cold drink",
+       "qty": 2,
+       "unit": null,
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"coriander powder\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"maida\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"juice\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"green chilli\",\"qty\":2,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "suno, tran dozan kiwi lagega",
+    "want": {
+     "items": [
+      {
+       "name": "kiwi",
+       "qty": 3,
+       "unit": "dozen",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"banana\",\"qty\":3,\"unit\":\"dozen\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "આજે six paket badle 2 pkt cornflakes મળી જશે",
+    "want": {
+     "items": [
+      {
+       "name": "cornflakes",
+       "qty": 2,
+       "unit": "packet",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"almonds\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"cornflakes\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "ben ne kidhu 12 pc jam, 250 gram batetaa and one makkhan levana chhe",
+    "want": {
+     "items": [
+      {
+       "name": "jam",
+       "qty": 12,
+       "unit": "piece",
+       "action": "add"
+      },
+      {
+       "name": "potato",
+       "qty": 250,
+       "unit": "g",
+       "action": "add"
+      },
+      {
+       "name": "butter",
+       "qty": 1,
+       "unit": null,
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"cucumber\",\"qty\":12,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"potato\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"butter\",\"qty\":1,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "सुनो, बिस्किट पाँच पैकेट, broccoli barah piece, 3किग्रा नमक\nभिंडी ढाई किग्रा लगेगा",
+    "want": {
+     "items": [
+      {
+       "name": "biscuit",
+       "qty": 5,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "broccoli",
+       "qty": 12,
+       "unit": "piece",
+       "action": "add"
+      },
+      {
+       "name": "salt",
+       "qty": 3,
+       "unit": "kg",
+       "action": "add"
+      },
+      {
+       "name": "okra",
+       "qty": 2.5,
+       "unit": "kg",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"sooji\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"biscuit\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"broccoli\",\"qty\":12,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"salt\",\"qty\":3,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"okra\",\"qty\":2.5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "अंकल आम डेढ़ दर्जन, ५ पैकेट कॉफी दे देना शाम को",
+    "want": {
+     "items": [
+      {
+       "name": "mango",
+       "qty": 1.5,
+       "unit": "dozen",
+       "action": "add"
+      },
+      {
+       "name": "coffee",
+       "qty": 5,
+       "unit": "packet",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"egg\",\"qty\":1.5,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"coffee\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "aaj do packet saboodana ane mustard oil aadha liter ane 12 nang hand wash ane panch biskit mil jayega kya",
+    "want": {
+     "items": [
+      {
+       "name": "sabudana",
+       "qty": 2,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "mustard oil",
+       "qty": 0.5,
+       "unit": "l",
+       "action": "add"
+      },
+      {
+       "name": "hand wash",
+       "qty": 12,
+       "unit": "piece",
+       "action": "add"
+      },
+      {
+       "name": "biscuit",
+       "qty": 5,
+       "unit": null,
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"sabudana\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"mustard oil\",\"qty\":0.5,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"hand soap\",\"qty\":12,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"biscuit\",\"qty\":5,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "સાંભળો, 1 કિલો આદુ\nવટાણા 3પેકેટ લાગશે",
+    "want": {
+     "items": [
+      {
+       "name": "ginger",
+       "qty": 1,
+       "unit": "kg",
+       "action": "add"
+      },
+      {
+       "name": "peas",
+       "qty": 3,
+       "unit": "packet",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"orange\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"ginger\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"peas\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}"
+   }
+  ]
+ },
+ "hard": {
+  "exact_orders": 0.9,
+  "item_f1": 0.9418,
+  "valid_json": 0.9833,
+  "messages": 60,
+  "ms_per_message": 124.6,
+  "answers": [
+   "{\"items\":[{\"name\":\"atta\",\"qty\":5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"sugar\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"paneer\",\"qty\":0.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"curd\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"potato\",\"qty\":1.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"onion\",\"qty\":2.5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[],\"unclear\":[\"2-3 kilo tamatar\"]}",
+   "{\"items\":[{\"name\":\"milk\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"rice\",\"qty\":5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"egg\",\"qty\":1,\"unit\":\"dozen\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"okra\",\"qty\":0.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"chilli powder\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"noodles\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"parle g\",\"qty\":2,\"unit\":null,\"action\":\"add\"},{\"name\":\"chips\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"bread\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"turmeric\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"chilli powder\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"cumin\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"atta\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"papad\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"oil\",\"qty\":5,\"unit\":\"l\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"soap\",\"qty\":4,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"toothpaste\",\"qty\":1,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"banana\",\"qty\":1,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"apple\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"ghee\",\"qty\":0.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"butter\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"vermicelli\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"namkeen\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"milk\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"tea\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"moong dal\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"toor dal\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"chana dal\",\"qty\":0.5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"atta\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"quinoa\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"mushroom\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"broccoli\",\"qty\":1,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"egg\",\"qty\":1,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"egg\",\"qty\":2,\"unit\":\"dozen\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[],\"unclear\":[\"3 ya 4 kilo pyaaz\"]}",
+   "{\"items\":[{\"name\":\"lemon\",\"qty\":10,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"coriander leaves\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"cold drink\",\"qty\":2,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"cold drink\",\"qty\":1,\"unit\":\"bottle\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"atta\",\"qty\":10,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"sugar\",\"qty\":5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"salt\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"oil\",\"qty\":2,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"tea\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"incense sticks\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"matchbox\",\"qty\":1,\"unit\":\"dozen\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"potato\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"tomato\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"paneer\",\"qty\":0.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"curd\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"milk\",\"qty\":1.5,\"unit\":\"l\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":3,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"bread\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"egg\",\"qty\":1,\"unit\":\"dozen\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[],\"unclear\":[\"2-3 किलो प्याज\"]}",
+   "{\"items\":[],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"turmeric\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"cumin\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"salt\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"atta\",\"qty\":5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"rice\",\"qty\":2.5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"soap\",\"qty\":4,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"shampoo\",\"qty\":1,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"ghee\",\"qty\":0.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"besan\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"banana\",\"qty\":2,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"grapes\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"milk\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"noodles\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"okra\",\"qty\":0.25,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"potato\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"onion\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"paneer\",\"qty\":0.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"curd\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"tomato\",\"qty\":1.5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"sugar\",\"qty\":3,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"milk\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"buttermilk\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[],\"unclear\":[\"2-3 કિલો ચોખા\"]}",
+   "{\"items\":[{\"name\":\"oil\",\"qty\":5,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"ghee\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"turmeric\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"chilli powder\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"egg\",\"qty\":1,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"bread\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"onion\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"atta\",\"qty\":2.5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"lemon\",\"qty\":6,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"coriander leaves\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"ginger\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"tea\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"biscuit\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"atta\",\"qty\":5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"sugar\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}",
+   "{\"items\":[{\"name\":\"soap\",\"qty\":3,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"matchbox\",\"qty\":1,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}"
+  ],
+  "wrong": [
+   {
+    "text": "adho kilo bhinda ane 250 gram marcha lila",
+    "want": {
+     "items": [
+      {
+       "name": "okra",
+       "qty": 0.5,
+       "unit": "kg",
+       "action": "add"
+      },
+      {
+       "name": "green chilli",
+       "qty": 250,
+       "unit": "g",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"okra\",\"qty\":0.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"chilli powder\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "1 kilo aata. aur 2 kilo aata padosi ke liye",
+    "want": {
+     "items": [
+      {
+       "name": "atta",
+       "qty": 1,
+       "unit": "kg",
+       "action": "add"
+      },
+      {
+       "name": "atta",
+       "qty": 2,
+       "unit": "kg",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"atta\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"papad\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "oats 1 packet and quinoa 500 g",
+    "want": {
+     "items": [
+      {
+       "name": "oats",
+       "qty": 1,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "quinoa",
+       "qty": 500,
+       "unit": "g",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"atta\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"quinoa\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "ande 1 darjan nahi rehne do, 2 darjan",
+    "want": {
+     "items": [
+      {
+       "name": "egg",
+       "qty": 2,
+       "unit": "dozen",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"egg\",\"qty\":1,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"egg\",\"qty\":2,\"unit\":\"dozen\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "cold drink 2 litre wali 1 bottle",
+    "want": {
+     "items": [
+      {
+       "name": "cold drink",
+       "qty": 2,
+       "unit": "l",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"cold drink\",\"qty\":2,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"cold drink\",\"qty\":1,\"unit\":\"bottle\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "આજે દુકાન કેટલા વાગે બંધ થશે?",
+    "want": {
+     "items": [],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"onion\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}"
+   }
+  ]
+ }
+}

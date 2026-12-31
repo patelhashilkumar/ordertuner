@@ -1,0 +1,60 @@
+{"text": "bhai 5 kilo atta aur 1 kilo chini bhej dena shaam tak", "order": {"items": [{"name": "atta", "qty": 5, "unit": "kg", "action": "add"}, {"name": "sugar", "qty": 1, "unit": "kg", "action": "add"}], "unclear": []}}
+{"text": "aadha kilo paneer, dahi 500 gram", "order": {"items": [{"name": "paneer", "qty": 0.5, "unit": "kg", "action": "add"}, {"name": "curd", "qty": 500, "unit": "g", "action": "add"}], "unclear": []}}
+{"text": "dedh kilo aloo or dhai kilo pyaz", "order": {"items": [{"name": "potato", "qty": 1.5, "unit": "kg", "action": "add"}, {"name": "onion", "qty": 2.5, "unit": "kg", "action": "add"}], "unclear": []}}
+{"text": "2-3 kilo tamatar", "order": {"items": [], "unclear": ["2-3 kilo tamatar"]}}
+{"text": "doodh 2 packet nahi 3 packet kar do", "order": {"items": [{"name": "milk", "qty": 3, "unit": "packet", "action": "add"}], "unclear": []}}
+{"text": "chawal 5kg, oh and also 1 dozen eggs", "order": {"items": [{"name": "rice", "qty": 5, "unit": "kg", "action": "add"}, {"name": "egg", "qty": 1, "unit": "dozen", "action": "add"}], "unclear": []}}
+{"text": "adho kilo bhinda ane 250 gram marcha lila", "order": {"items": [{"name": "okra", "qty": 0.5, "unit": "kg", "action": "add"}, {"name": "green chilli", "qty": 250, "unit": "g", "action": "add"}], "unclear": []}}
+{"text": "maggi 4 packet, parle g 2, chips 3 packet", "order": {"items": [{"name": "noodles", "qty": 4, "unit": "packet", "action": "add"}, {"name": "parle g", "qty": 2, "unit": null, "action": "add"}, {"name": "chips", "qty": 3, "unit": "packet", "action": "add"}], "unclear": []}}
+{"text": "bread mat bhejna aaj", "order": {"items": [{"name": "bread", "qty": null, "unit": null, "action": "remove"}], "unclear": []}}
+{"text": "haldi 100gm mirchi powder 200gm jeera 100gm", "order": {"items": [{"name": "turmeric", "qty": 100, "unit": "g", "action": "add"}, {"name": "chilli powder", "qty": 200, "unit": "g", "action": "add"}, {"name": "cumin", "qty": 100, "unit": "g", "action": "add"}], "unclear": []}}
+{"text": "1 kilo aata. aur 2 kilo aata padosi ke liye", "order": {"items": [{"name": "atta", "qty": 1, "unit": "kg", "action": "add"}, {"name": "atta", "qty": 2, "unit": "kg", "action": "add"}], "unclear": []}}
+{"text": "kya aap ghar pe deliver karte ho?", "order": {"items": [], "unclear": []}}
+{"text": "tel ka dabba 5 litre wala ek", "order": {"items": [{"name": "oil", "qty": 5, "unit": "l", "action": "add"}], "unclear": []}}
+{"text": "sabun 4 piece colgate 1", "order": {"items": [{"name": "soap", "qty": 4, "unit": "piece", "action": "add"}, {"name": "toothpaste", "qty": 1, "unit": null, "action": "add"}], "unclear": []}}
+{"text": "kela ek dozen seb ek kilo", "order": {"items": [{"name": "banana", "qty": 1, "unit": "dozen", "action": "add"}, {"name": "apple", "qty": 1, "unit": "kg", "action": "add"}], "unclear": []}}
+{"text": "ghee half kg and butter 1 pack", "order": {"items": [{"name": "ghee", "qty": 0.5, "unit": "kg", "action": "add"}, {"name": "butter", "qty": 1, "unit": "packet", "action": "add"}], "unclear": []}}
+{"text": "sev 2 packet, farsan 500g", "order": {"items": [{"name": "vermicelli", "qty": 2, "unit": "packet", "action": "add"}, {"name": "namkeen", "qty": 500, "unit": "g", "action": "add"}], "unclear": []}}
+{"text": "pehle wale order me se doodh hata dena", "order": {"items": [{"name": "milk", "qty": null, "unit": null, "action": "remove"}], "unclear": []}}
+{"text": "bas chai patti 250 gram", "order": {"items": [{"name": "tea", "qty": 250, "unit": "g", "action": "add"}], "unclear": []}}
+{"text": "aaj kuch nahi chahiye", "order": {"items": [], "unclear": []}}
+{"text": "moong dal 1kg toor dal 2kg chana dal aadha kilo", "order": {"items": [{"name": "moong dal", "qty": 1, "unit": "kg", "action": "add"}, {"name": "toor dal", "qty": 2, "unit": "kg", "action": "add"}, {"name": "chana dal", "qty": 0.5, "unit": "kg", "action": "add"}], "unclear": []}}
+{"text": "oats 1 packet and quinoa 500 g", "order": {"items": [{"name": "oats", "qty": 1, "unit": "packet", "action": "add"}, {"name": "quinoa", "qty": 500, "unit": "g", "action": "add"}], "unclear": []}}
+{"text": "mushroom 2 packets, broccoli 1 piece", "order": {"items": [{"name": "mushroom", "qty": 2, "unit": "packet", "action": "add"}, {"name": "broccoli", "qty": 1, "unit": "piece", "action": "add"}], "unclear": []}}
+{"text": "ande 1 darjan nahi rehne do, 2 darjan", "order": {"items": [{"name": "egg", "qty": 2, "unit": "dozen", "action": "add"}], "unclear": []}}
+{"text": "3 ya 4 kilo pyaaz dekh lena", "order": {"items": [], "unclear": ["3 ya 4 kilo pyaaz"]}}
+{"text": "limbu 10 nang kothmir 100 gram", "order": {"items": [{"name": "lemon", "qty": 10, "unit": "piece", "action": "add"}, {"name": "coriander leaves", "qty": 100, "unit": "g", "action": "add"}], "unclear": []}}
+{"text": "cold drink 2 litre wali 1 bottle", "order": {"items": [{"name": "cold drink", "qty": 2, "unit": "l", "action": "add"}], "unclear": []}}
+{"text": "atta 10 kg, chini 5 kg, namak 1 packet, tel 2 litre, chai 500 g", "order": {"items": [{"name": "atta", "qty": 10, "unit": "kg", "action": "add"}, {"name": "sugar", "qty": 5, "unit": "kg", "action": "add"}, {"name": "salt", "qty": 1, "unit": "packet", "action": "add"}, {"name": "oil", "qty": 2, "unit": "l", "action": "add"}, {"name": "tea", "qty": 500, "unit": "g", "action": "add"}], "unclear": []}}
+{"text": "agarbatti 2 packet machis 1 dozen", "order": {"items": [{"name": "incense sticks", "qty": 2, "unit": "packet", "action": "add"}, {"name": "matchbox", "qty": 1, "unit": "dozen", "action": "add"}], "unclear": []}}
+{"text": "sorry galti se bheja", "order": {"items": [], "unclear": []}}
+{"text": "मुझे दो किलो आलू और एक किलो टमाटर चाहिए", "order": {"items": [{"name": "potato", "qty": 2, "unit": "kg", "action": "add"}, {"name": "tomato", "qty": 1, "unit": "kg", "action": "add"}], "unclear": []}}
+{"text": "आधा किलो पनीर, दही 2 पैकेट", "order": {"items": [{"name": "paneer", "qty": 0.5, "unit": "kg", "action": "add"}, {"name": "curd", "qty": 2, "unit": "packet", "action": "add"}], "unclear": []}}
+{"text": "डेढ़ लीटर दूध", "order": {"items": [{"name": "milk", "qty": 1.5, "unit": "l", "action": "add"}], "unclear": []}}
+{"text": "चीनी 2 किलो नहीं 3 किलो कर दो", "order": {"items": [{"name": "sugar", "qty": 3, "unit": "kg", "action": "add"}], "unclear": []}}
+{"text": "ब्रेड मत भेजना, अंडे एक दर्जन", "order": {"items": [{"name": "bread", "qty": null, "unit": null, "action": "remove"}, {"name": "egg", "qty": 1, "unit": "dozen", "action": "add"}], "unclear": []}}
+{"text": "2-3 किलो प्याज", "order": {"items": [], "unclear": ["2-3 किलो प्याज"]}}
+{"text": "कल दुकान खुली रहेगी?", "order": {"items": [], "unclear": []}}
+{"text": "हल्दी 200 ग्राम, जीरा 100 ग्राम, नमक एक पैकेट", "order": {"items": [{"name": "turmeric", "qty": 200, "unit": "g", "action": "add"}, {"name": "cumin", "qty": 100, "unit": "g", "action": "add"}, {"name": "salt", "qty": 1, "unit": "packet", "action": "add"}], "unclear": []}}
+{"text": "पाँच किलो आटा और ढाई किलो चावल", "order": {"items": [{"name": "atta", "qty": 5, "unit": "kg", "action": "add"}, {"name": "rice", "qty": 2.5, "unit": "kg", "action": "add"}], "unclear": []}}
+{"text": "साबुन चार पीस और शैम्पू एक", "order": {"items": [{"name": "soap", "qty": 4, "unit": "piece", "action": "add"}, {"name": "shampoo", "qty": 1, "unit": null, "action": "add"}], "unclear": []}}
+{"text": "घी आधा किलो, बेसन 1 kg", "order": {"items": [{"name": "ghee", "qty": 0.5, "unit": "kg", "action": "add"}, {"name": "besan", "qty": 1, "unit": "kg", "action": "add"}], "unclear": []}}
+{"text": "केले 2 दर्जन और अंगूर 500 ग्राम", "order": {"items": [{"name": "banana", "qty": 2, "unit": "dozen", "action": "add"}, {"name": "grapes", "qty": 500, "unit": "g", "action": "add"}], "unclear": []}}
+{"text": "बस इतना ही, धन्यवाद", "order": {"items": [], "unclear": []}}
+{"text": "दूध दो पैकेट, मैगी के पाँच पैकेट", "order": {"items": [{"name": "milk", "qty": 2, "unit": "packet", "action": "add"}, {"name": "noodles", "qty": 5, "unit": "packet", "action": "add"}], "unclear": []}}
+{"text": "भिंडी पाव किलो", "order": {"items": [{"name": "okra", "qty": 0.25, "unit": "kg", "action": "add"}], "unclear": []}}
+{"text": "બે કિલો બટાકા અને એક કિલો ડુંગળી", "order": {"items": [{"name": "potato", "qty": 2, "unit": "kg", "action": "add"}, {"name": "onion", "qty": 1, "unit": "kg", "action": "add"}], "unclear": []}}
+{"text": "અડધો કિલો પનીર, દહીં 500 ગ્રામ", "order": {"items": [{"name": "paneer", "qty": 0.5, "unit": "kg", "action": "add"}, {"name": "curd", "qty": 500, "unit": "g", "action": "add"}], "unclear": []}}
+{"text": "દોઢ કિલો ટામેટા", "order": {"items": [{"name": "tomato", "qty": 1.5, "unit": "kg", "action": "add"}], "unclear": []}}
+{"text": "ખાંડ 2 કિલો ના 3 કિલો કરી દો", "order": {"items": [{"name": "sugar", "qty": 3, "unit": "kg", "action": "add"}], "unclear": []}}
+{"text": "દૂધ ના મોકલતા, છાશ 2 પેકેટ", "order": {"items": [{"name": "milk", "qty": null, "unit": null, "action": "remove"}, {"name": "buttermilk", "qty": 2, "unit": "packet", "action": "add"}], "unclear": []}}
+{"text": "2-3 કિલો ચોખા", "order": {"items": [], "unclear": ["2-3 કિલો ચોખા"]}}
+{"text": "તેલ પાંચ લિટર અને ઘી એક કિલો", "order": {"items": [{"name": "oil", "qty": 5, "unit": "l", "action": "add"}, {"name": "ghee", "qty": 1, "unit": "kg", "action": "add"}], "unclear": []}}
+{"text": "હળદર 100 ગ્રામ મરચું 200 ગ્રામ", "order": {"items": [{"name": "turmeric", "qty": 100, "unit": "g", "action": "add"}, {"name": "chilli powder", "qty": 200, "unit": "g", "action": "add"}], "unclear": []}}
+{"text": "ઇંડા એક ડઝન, બ્રેડ એક પેકેટ", "order": {"items": [{"name": "egg", "qty": 1, "unit": "dozen", "action": "add"}, {"name": "bread", "qty": 1, "unit": "packet", "action": "add"}], "unclear": []}}
+{"text": "આજે દુકાન કેટલા વાગે બંધ થશે?", "order": {"items": [], "unclear": []}}
+{"text": "અઢી કિલો લોટ", "order": {"items": [{"name": "atta", "qty": 2.5, "unit": "kg", "action": "add"}], "unclear": []}}
+{"text": "લીંબુ 6 નંગ, કોથમીર 100 ગ્રામ, આદુ 200 ગ્રામ", "order": {"items": [{"name": "lemon", "qty": 6, "unit": "piece", "action": "add"}, {"name": "coriander leaves", "qty": 100, "unit": "g", "action": "add"}, {"name": "ginger", "qty": 200, "unit": "g", "action": "add"}], "unclear": []}}
+{"text": "ચા 250 ગ્રામ, biscuit 3 packet", "order": {"items": [{"name": "tea", "qty": 250, "unit": "g", "action": "add"}, {"name": "biscuit", "qty": 3, "unit": "packet", "action": "add"}], "unclear": []}}
+{"text": "મારે atta 5 kilo જોઈએ અને चीनी 1 किलो", "order": {"items": [{"name": "atta", "qty": 5, "unit": "kg", "action": "add"}, {"name": "sugar", "qty": 1, "unit": "kg", "action": "add"}], "unclear": []}}
+{"text": "સાબુ ત્રણ નંગ, માચીસ એક", "order": {"items": [{"name": "soap", "qty": 3, "unit": "piece", "action": "add"}, {"name": "matchbox", "qty": 1, "unit": null, "action": "add"}], "unclear": []}}

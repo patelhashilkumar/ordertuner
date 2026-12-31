@@ -1,0 +1,10 @@
+torch>=2.5
+transformers==4.57.6
+peft==0.17.1
+trl==0.23.1
+datasets>=4,<5
+onnx
+onnx-ir
+onnxruntime>=1.32
+onnxruntime-genai==0.20.0
+pytest

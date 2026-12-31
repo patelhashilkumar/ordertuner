@@ -1,0 +1,116 @@
+# name | spellings in English letters | Hindi | Gujarati | how it is sold: k kilos, l litres, p packets, c pieces, d dozens
+# A * marks a spelling that is kept out of training. Names with ! are kept out completely.
+atta|atta,aata,wheat flour,*ata,*aatta|आटा,गेहूं का आटा|આટો,ઘઉંનો લોટ,લોટ|kp
+rice|rice,chawal,chokha,*chaval,*chaawal|चावल|ચોખા|kp
+sugar|sugar,chini,khand,cheeni,*shakkar,*cheenee|चीनी,शक्कर|ખાંડ|kp
+salt|salt,namak,mithu,*meethu,*namk|नमक|મીઠું|kp
+tea|tea,chai patti,cha,chaipatti,*chay patti|चाय पत्ती,चायपत्ती|ચા,ચા પત્તી|kp
+coffee|coffee,cofee,*kofi|कॉफी|કોફી|p
+milk|milk,doodh,dudh,*dhudh,*doodhh|दूध|દૂધ|lp
+curd|curd,dahi,*dahee|दही|દહીં|kp
+buttermilk|buttermilk,chaas,chhas,*chhaas|छाछ|છાશ|lp
+paneer|paneer,panir,*pneer|पनीर|પનીર|kp
+butter|butter,makhan,*makkhan|मक्खन,बटर|માખણ,બટર|kp
+ghee|ghee,ghi,*gheee|घी|ઘી|kl
+cheese|cheese,chees,*cheez|चीज़|ચીઝ|pc
+egg|egg,eggs,anda,ande,inda,*eenda|अंडा,अंडे|ઈંડા,ઇંડા|cd
+bread|bread,bred,*double roti|ब्रेड|બ્રેડ|p
+pav|pav,pau,*paav bread|पाव रोटी|પાઉં|pd
+toor dal|toor dal,tur dal,tuver dal,arhar dal,*tuvar dal|तूर दाल,अरहर दाल|તુવેર દાળ|k
+moong dal|moong dal,mung dal,mag ni dal,*moong daal|मूंग दाल|મગની દાળ|k
+chana dal|chana dal,chanadal,*channa dal|चना दाल|ચણાની દાળ|k
+urad dal|urad dal,udad dal,adad dal,*urad daal|उड़द दाल|અડદની દાળ|k
+masoor dal|masoor dal,masur dal,*masoor daal|मसूर दाल|મસૂર દાળ|k
+rajma|rajma,razma,*rajmah|राजमा|રાજમા|k
+kabuli chana|kabuli chana,chole,safed chana,*chhole|काबुली चना,छोले|કાબુલી ચણા,છોલે|k
+moong|moong,mung,mag,*sabut moong|साबुत मूंग|મગ|k
+besan|besan,gram flour,chana no lot,*beson|बेसन|ચણાનો લોટ,બેસન|kp
+maida|maida,mendo,*maidaa|मैदा|મેંદો|kp
+sooji|sooji,suji,rava,ravo,*soojee|सूजी,रवा|રવો,સોજી|kp
+poha|poha,pohe,pauva,*powa|पोहा|પૌંઆ,પૌવા|kp
+sabudana|sabudana,sabudano,*saboodana|साबूदाना|સાબુદાણા|kp
+vermicelli|vermicelli,sev,sevai,*seviyan|सेवई|સેવ,સેવઈ|p
+oil|oil,tel,cooking oil,*tail|तेल,खाने का तेल|તેલ|lk
+groundnut oil|groundnut oil,mungfali tel,singtel,*moongfali tel|मूंगफली तेल|સિંગતેલ|l
+mustard oil|mustard oil,sarson ka tel,sarso tel,*sarson tel|सरसों का तेल|સરસવનું તેલ|l
+turmeric|turmeric,haldi,hardar,*haldee|हल्दी|હળદર|kp
+chilli powder|chilli powder,lal mirch,marchu,mirchi powder,*lal mirch powder|लाल मिर्च,मिर्च पाउडर|મરચું,લાલ મરચું|kp
+coriander powder|coriander powder,dhaniya powder,dhanajiru,*dhania powder|धनिया पाउडर|ધાણાજીરું|kp
+cumin|cumin,jeera,jiru,*zeera|जीरा|જીરું|kp
+mustard seeds|mustard seeds,rai,sarson,*raai|राई|રાઈ|kp
+garam masala|garam masala,garam masalo,*grm masala|गरम मसाला|ગરમ મસાલો|p
+hing|hing,heeng,*asafoetida|हींग|હિંગ|p
+black pepper|black pepper,kali mirch,mari,*kaali mirch|काली मिर्च|મરી,કાળા મરી|kp
+cardamom|cardamom,elaichi,ilaichi,*elachi|इलायची|ઇલાયચી,એલચી|kp
+clove|clove,laung,laving,*lavang|लौंग|લવિંગ|kp
+potato|potato,aloo,alu,batata,bataka,*aaloo,*batetaa|आलू|બટાકા,બટેટા|k
+onion|onion,pyaz,pyaaz,kanda,dungli,*piyaz,*dungari|प्याज,प्याज़|ડુંગળી,કાંદા|k
+tomato|tomato,tamatar,tameta,*tamater,*tomatoes|टमाटर|ટામેટા|k
+green chilli|green chilli,hari mirch,lila marcha,*hari mirchi|हरी मिर्च|લીલા મરચાં|k
+ginger|ginger,adrak,adu,*adrakh|अदरक|આદુ|k
+garlic|garlic,lehsun,lasan,*lahsun|लहसुन|લસણ|k
+lemon|lemon,nimbu,limbu,*neembu|नींबू|લીંબુ|kc
+coriander leaves|coriander leaves,hara dhaniya,kothmir,*dhaniya patta|हरा धनिया|કોથમીર|k
+cabbage|cabbage,patta gobhi,kobi,*pattagobi|पत्ता गोभी|કોબી,કોબીજ|kc
+cauliflower|cauliflower,phool gobhi,gobhi,fulevar,*ful gobi|फूल गोभी|ફુલાવર,ફ્લાવર|kc
+brinjal|brinjal,baingan,ringan,*began|बैंगन|રીંગણ|k
+okra|okra,bhindi,bhinda,*bhendi|भिंडी|ભીંડા|k
+bottle gourd|bottle gourd,lauki,dudhi,*loki|लौकी|દૂધી|kc
+spinach|spinach,palak,*paalak|पालक|પાલક|k
+carrot|carrot,gajar,*gaajar|गाजर|ગાજર|k
+peas|peas,matar,vatana,*mattar|मटर|વટાણા|kp
+cucumber|cucumber,kheera,kakdi,*khira|खीरा|કાકડી|k
+capsicum|capsicum,shimla mirch,*simla mirch|शिमला मिर्च|કેપ્સિકમ,શિમલા મરચા|k
+banana|banana,kela,kele,kelaa,*kelo|केला,केले|કેળા|kd
+apple|apple,seb,safarjan,*sev fal|सेब|સફરજન|k
+mango|mango,aam,keri,*kairi|आम|કેરી|kd
+orange|orange,santra,santara,*narangi|संतरा|સંતરા|kd
+grapes|grapes,angoor,draksh,*angur|अंगूर|દ્રાક્ષ|k
+papaya|papaya,papita,papaiyu,*papeeta|पपीता|પપૈયું|kc
+coconut|coconut,nariyal,nariyel,*naariyal|नारियल|નાળિયેર|c
+pomegranate|pomegranate,anar,dadam,*anaar|अनार|દાડમ|k
+biscuit|biscuit,biscuits,biskut,*biskit|बिस्कुट,बिस्किट|બિસ્કિટ|p
+parle g|parle g,parle-g,*parleg|पारले जी|પારલે જી|p
+namkeen|namkeen,farsan,*nmkeen|नमकीन|ફરસાણ,નમકીન|kp
+chips|chips,wafer,wafers,*chipps|चिप्स|વેફર,ચિપ્સ|p
+noodles|noodles,maggi,megi,*magi|नूडल्स,मैगी|નૂડલ્સ,મેગી|p
+pasta|pasta,*paasta|पास्ता|પાસ્તા|p
+ketchup|ketchup,tomato sauce,sauce,*sos|केचप,सॉस|કેચઅપ,સોસ|pc
+jam|jam,*jaam|जैम|જામ|cp
+pickle|pickle,achar,athanu,*aachar|अचार|અથાણું|kp
+papad|papad,paapad,*papadd|पापड़|પાપડ|p
+honey|honey,shahad,madh,*shehad|शहद|મધ|kp
+jaggery|jaggery,gud,gol,*gur|गुड़|ગોળ|k
+peanuts|peanuts,mungfali,sing,singdana,*moongphali|मूंगफली|સીંગ,સીંગદાણા|kp
+almonds|almonds,badam,*baadaam|बादाम|બદામ|k
+cashew|cashew,kaju,*kaaju|काजू|કાજુ|k
+raisins|raisins,kishmish,draksh suki,*kismis|किशमिश|કિસમિસ|k
+dates|dates,khajur,*khajoor|खजूर|ખજૂર|kp
+soap|soap,sabun,sabu,*saabun|साबुन|સાબુ|cp
+shampoo|shampoo,shampu,*shempoo|शैम्पू|શેમ્પૂ|pc
+toothpaste|toothpaste,tooth paste,colgate,*kolget|टूथपेस्ट,कोलगेट|ટૂથપેસ્ટ,કોલગેટ|cp
+toothbrush|toothbrush,brush,*tooth brush|टूथब्रश|ટૂથબ્રશ|c
+detergent|detergent,washing powder,surf,*sarf|डिटर्जेंट,वॉशिंग पाउडर|ડિટર્જન્ટ,વોશિંગ પાવડર|kp
+matchbox|matchbox,machis,maachis,*match box|माचिस|માચીસ,બાકસ|cd
+incense sticks|incense sticks,agarbatti,agarbati,*agarbathi|अगरबत्ती|અગરબત્તી|p
+candle|candle,mombatti,minbatti,*mombati|मोमबत्ती|મીણબત્તી|pc
+broom|broom,jhadu,savarni,*jhaadu|झाड़ू|સાવરણી|c
+water bottle|water bottle,pani ki bottle,bisleri,*paani bottle|पानी की बोतल|પાણીની બોટલ|cd
+cold drink|cold drink,thanda,coke,*coldrink|कोल्ड ड्रिंक|ઠંડુ,કોલ્ડ ડ્રિંક|lc
+juice|juice,jus,*joos|जूस|જ્યુસ|lp
+ice cream|ice cream,icecream,*aiskrim|आइसक्रीम|આઈસ્ક્રીમ|pc
+chocolate|chocolate,choclate,*chaklet|चॉकलेट|ચોકલેટ|c
+diaper|diaper,diapers,pampers,*daiper|डायपर|ડાયપર|p
+tissue|tissue,tissue paper,*tisu|टिशू पेपर|ટીશ્યુ પેપર|p
+!quinoa|quinoa|||kp
+!oats|oats|||kp
+!cornflakes|cornflakes|||p
+!mushroom|mushroom|||kp
+!broccoli|broccoli|||kc
+!kiwi|kiwi|||cd
+!vinegar|vinegar|||l
+!soya chunks|soya chunks|||kp
+!popcorn|popcorn|||p
+!green tea|green tea|||p
+!lentil soup|lentil soup|||p
+!hand wash|hand wash|||pc

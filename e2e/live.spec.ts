@@ -1,0 +1,38 @@
+import { expect, test } from "@playwright/test";
+
+test("shows recorded examples as an editable list, on a small phone and without a download", async ({
+	page,
+}) => {
+	const big: string[] = [];
+	page.on("request", (request) => /weights|onnx/.test(request.url()) && big.push(request.url()));
+	await page.goto("/");
+	const list = page.locator("#list .row");
+	await expect(list.first()).toBeVisible();
+	await expect(page.locator("#warning")).toContainText(/MB|WebGPU|saved/);
+	const buttons = page.locator("#tries button");
+	expect(await buttons.count()).toBeGreaterThan(4);
+	await buttons.nth(1).click();
+	await expect(page.locator("#json")).toHaveText(/^\{"items":/);
+	const name = list.first().getByLabel("Product");
+	await name.fill("something else");
+	await expect(name).toHaveValue("something else");
+	expect(big).toEqual([]);
+	const overflow = await page.evaluate(
+		() => document.documentElement.scrollWidth - document.documentElement.clientWidth,
+	);
+	expect(overflow).toBe(0);
+});
+
+test("shows the recorded examples when there is no WebGPU", async ({ page }) => {
+	await page.addInitScript(() => Object.defineProperty(navigator, "gpu", { value: undefined }));
+	await page.goto("/");
+	await expect(page.locator("#warning")).toContainText("cannot run the model");
+	await expect(page.getByRole("button", { name: "Download the model" })).toBeDisabled();
+	await expect(page.locator("#list .row").first()).toBeVisible();
+});
+
+test("the model file answers", async ({ request, baseURL }) => {
+	const facts = await (await request.get(`${baseURL}/model/parts.json`)).json();
+	const last = `${baseURL}/model/onnx/weights-${String(facts.parts - 1).padStart(2, "0")}.bin`;
+	expect((await request.head(last)).status()).toBe(200);
+});

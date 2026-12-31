@@ -1,0 +1,19 @@
+{
+ "adapter": "amd rdna-3",
+ "load_seconds": 4.825300000011921,
+ "first": {
+  "type": "done",
+  "id": 0.0950746889111318,
+  "text": "{\"items\":[{\"name\":\"paneer\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"aadha\",\"qty\":0.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"aal\",\"qty\":0,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":",
+  "ms": 6314.799999982119,
+  "tokens": 60
+ },
+ "second": {
+  "type": "done",
+  "id": 0.30280994291566987,
+  "text": "{\"items\":[{\"name\":\"paneer\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"aadha\",\"qty\":0.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"aal\",\"qty\":0,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":",
+  "ms": 3917.4000000059605,
+  "tokens": 60
+ },
+ "tokens_per_second": 15
+}

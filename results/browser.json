@@ -1,0 +1,1390 @@
+{
+ "model": "browser",
+ "note": "4-bit, in Chrome with WebGPU",
+ "device": "amd rdna-3",
+ "load_seconds": 4.0,
+ "test": {
+  "exact_orders": 0.47,
+  "item_f1": 0.8058,
+  "valid_json": 0.98,
+  "messages": 100,
+  "first_100_exact": 0.47,
+  "tokens_per_second": 22.3,
+  "seconds_per_message": 2.56,
+  "wrong": [
+   {
+    "text": "list likho aachar 750 grams ane one kg badle dodh k.g. simla mirch",
+    "want": {
+     "items": [
+      {
+       "name": "pickle",
+       "qty": 750,
+       "unit": "g",
+       "action": "add"
+      },
+      {
+       "name": "capsicum",
+       "qty": 1.5,
+       "unit": "kg",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"pickle\",\"qty\":750,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"bottle gourd\",\"qty\":1.5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "suno, 250 g rehne do 200 g kar do adrakh, sarson tel 250 ml and gud kadhi nakho lagega",
+    "want": {
+     "items": [
+      {
+       "name": "ginger",
+       "qty": 200,
+       "unit": "g",
+       "action": "add"
+      },
+      {
+       "name": "mustard oil",
+       "qty": 250,
+       "unit": "ml",
+       "action": "add"
+      },
+      {
+       "name": "jaggery",
+       "qty": null,
+       "unit": null,
+       "action": "remove"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"grapes\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"mustard oil\",\"qty\":250,\"unit\":\"ml\",\"action\":\"add\"},{\"name\":\"jaggery\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "Can you get me do packet tisu + 500 ml vinegar",
+    "want": {
+     "items": [
+      {
+       "name": "tissue",
+       "qty": 2,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "vinegar",
+       "qty": 500,
+       "unit": "ml",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"toothpaste\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"vinegar\",\"qty\":500,\"unit\":\"ml\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "uncle મેંદો aur hand wash kadhi nakho aur 200g rehne do 50 grams kar do lauki de dena shaam ko",
+    "want": {
+     "items": [
+      {
+       "name": "maida",
+       "qty": null,
+       "unit": null,
+       "action": "add"
+      },
+      {
+       "name": "hand wash",
+       "qty": null,
+       "unit": null,
+       "action": "remove"
+      },
+      {
+       "name": "bottle gourd",
+       "qty": 50,
+       "unit": "g",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"maida\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"cold drink\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"bottle gourd\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "can you get me soya chunks be packet aur 1 paket dahee aur chaklet kadhi nakho aur six paket soya chunks",
+    "want": {
+     "items": [
+      {
+       "name": "soya chunks",
+       "qty": 2,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "curd",
+       "qty": 1,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "chocolate",
+       "qty": null,
+       "unit": null,
+       "action": "remove"
+      },
+      {
+       "name": "soya chunks",
+       "qty": 6,
+       "unit": "packet",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"soya chunks\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"milk\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"chitali\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"soya chunks\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "આજે મરચું 200ગ્રામ, 10 pcs hand wash, પૌંઆ 200 ગ્રામ મળી જશે",
+    "want": {
+     "items": [
+      {
+       "name": "chilli powder",
+       "qty": 200,
+       "unit": "g",
+       "action": "add"
+      },
+      {
+       "name": "hand wash",
+       "qty": 10,
+       "unit": "piece",
+       "action": "add"
+      },
+      {
+       "name": "poha",
+       "qty": 200,
+       "unit": "g",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"chilli powder\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"hand soap\",\"qty\":10,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"poha\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "aaj five pack hand wash\ndas packet coriander powder mil jayega kya",
+    "want": {
+     "items": [
+      {
+       "name": "hand wash",
+       "qty": 5,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "coriander powder",
+       "qty": 10,
+       "unit": "packet",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"hand soap\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"coriander powder\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "सुनो, काजू\nदस पैकेट मटर लगेगा",
+    "want": {
+     "items": [
+      {
+       "name": "cashew",
+       "qty": null,
+       "unit": null,
+       "action": "add"
+      },
+      {
+       "name": "peas",
+       "qty": 10,
+       "unit": "packet",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"soap\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"cashew\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"peas\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "सुनो, नारियल हटा दो\nहरी मिर्च लगेगा",
+    "want": {
+     "items": [
+      {
+       "name": "coconut",
+       "qty": null,
+       "unit": null,
+       "action": "remove"
+      },
+      {
+       "name": "green chilli",
+       "qty": null,
+       "unit": null,
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"soap\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"coconut\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"green chilli\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "can you get me five packet moongphali, नमक हटा दो, moong daal ek k.g.",
+    "want": {
+     "items": [
+      {
+       "name": "peanuts",
+       "qty": 5,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "salt",
+       "qty": null,
+       "unit": null,
+       "action": "remove"
+      },
+      {
+       "name": "moong dal",
+       "qty": 1,
+       "unit": "kg",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"moong\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"salt\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"moong dal\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "કાકા ગરમ મસાલો 6 પેકેટ અને સફરજન કાઢી નાખો અને 500 મિલી સિંગતેલ અને 200 ग्राम नमकीन અને ગરમ મસાલો બાર પેકેટ આપી દેજો સાંજે",
+    "want": {
+     "items": [
+      {
+       "name": "garam masala",
+       "qty": 6,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "apple",
+       "qty": null,
+       "unit": null,
+       "action": "remove"
+      },
+      {
+       "name": "groundnut oil",
+       "qty": 500,
+       "unit": "ml",
+       "action": "add"
+      },
+      {
+       "name": "namkeen",
+       "qty": 200,
+       "unit": "g",
+       "action": "add"
+      },
+      {
+       "name": "garam masala",
+       "qty": 12,
+       "unit": "packet",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"cucumber\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"apple\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"groundnut oil\",\"qty\":500,\"unit\":\"ml\",\"action\":\"add\"},{\"name\":\"namkeen\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"garam masala\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "સાંભળો, ફુલાવર ૧\n1-2 કિલો શિમલા મરચા\nબે પીસ કેચઅપ\nછ ચા પત્તી લાગશે",
+    "want": {
+     "items": [
+      {
+       "name": "cauliflower",
+       "qty": 1,
+       "unit": null,
+       "action": "add"
+      },
+      {
+       "name": "ketchup",
+       "qty": 2,
+       "unit": "piece",
+       "action": "add"
+      },
+      {
+       "name": "tea",
+       "qty": 6,
+       "unit": null,
+       "action": "add"
+      }
+     ],
+     "unclear": [
+      "1-2 કિલો શિમલા મરચા"
+     ]
+    },
+    "got": "{\"items\":[{\"name\":\"okra\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"cauliflower\",\"qty\":1,\"unit\":null,\"action\":\"add\"},{\"name\":\"ketchup\",\"qty\":2,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"tea\",\"qty\":6,\"unit\":null,\"action\":\"add\"}],\"unclear\":[\"1-2 કિલો શિમલા મરચા\"]}"
+   },
+   {
+    "text": "suno, 12pkt no wait 1paket biskit dodh kilo saboodana lagega",
+    "want": {
+     "items": [
+      {
+       "name": "biscuit",
+       "qty": 1,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "sabudana",
+       "qty": 1.5,
+       "unit": "kg",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"biscuit\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"sabudana\",\"qty\":1.5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "ben ne kidhu six pack agarbati ane haldee levana chhe",
+    "want": {
+     "items": [
+      {
+       "name": "incense sticks",
+       "qty": 6,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "turmeric",
+       "qty": null,
+       "unit": null,
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"incense sticks\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"candle\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "કાકા 3-4 પેકેટ નૂડલ્સ આપી દેજો સાંજે",
+    "want": {
+     "items": [],
+     "unclear": [
+      "3-4 પેકેટ નૂડલ્સ"
+     ]
+    },
+    "got": "{\"items\":[{\"name\":\"cucumber\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[\"3-4 પેકેટ નૂડલ્સ\"]}"
+   },
+   {
+    "text": "સાંભળો, બેસન 200 ગ્રામ, 6 પેકેટ રહેવા દો ૧ પેકેટ કરો હિંગ, કાંદા 250 ગ્રામ લાગશે",
+    "want": {
+     "items": [
+      {
+       "name": "besan",
+       "qty": 200,
+       "unit": "g",
+       "action": "add"
+      },
+      {
+       "name": "hing",
+       "qty": 1,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "onion",
+       "qty": 250,
+       "unit": "g",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"okra\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"besan\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"hing\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"onion\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "સાંભળો, છ પીસ નાળિયેર અને ટૂથબ્રશ પાંચ નંગ અને આઈસ્ક્રીમ છ પેકેટ લાગશે",
+    "want": {
+     "items": [
+      {
+       "name": "coconut",
+       "qty": 6,
+       "unit": "piece",
+       "action": "add"
+      },
+      {
+       "name": "toothbrush",
+       "qty": 5,
+       "unit": "piece",
+       "action": "add"
+      },
+      {
+       "name": "ice cream",
+       "qty": 6,
+       "unit": "packet",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"okra\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"coconut\",\"qty\":6,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"toothbrush\",\"qty\":5,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"ice cream\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "सुनो, chhas 750 ml no wait 250ml, साढ़े तीन किलो पालक, lentil soup five pkt, कोल्ड ड्रिंक डेढ़ लीटर रहने दो २लीटर कर दो\nपानी की बोतल 12 नग लगेगा",
+    "want": {
+     "items": [
+      {
+       "name": "buttermilk",
+       "qty": 250,
+       "unit": "ml",
+       "action": "add"
+      },
+      {
+       "name": "spinach",
+       "qty": 3.5,
+       "unit": "kg",
+       "action": "add"
+      },
+      {
+       "name": "lentil soup",
+       "qty": 5,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "cold drink",
+       "qty": 2,
+       "unit": "l",
+       "action": "add"
+      },
+      {
+       "name": "water bottle",
+       "qty": 12,
+       "unit": "piece",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"salt\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"buttermilk\",\"qty\":250,\"unit\":\"ml\",\"action\":\"add\"},{\"name\":\"spinach\",\"qty\":3.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"lentil soup\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"cold drink\",\"qty\":2,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"water bottle\",\"qty\":12,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "suno, ek pack parle-g lagega",
+    "want": {
+     "items": [
+      {
+       "name": "parle g",
+       "qty": 1,
+       "unit": "packet",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"parle g\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "sabudano aur matar aur chaar pack laung aur double roti hata do home delivery",
+    "want": {
+     "items": [
+      {
+       "name": "sabudana",
+       "qty": null,
+       "unit": null,
+       "action": "add"
+      },
+      {
+       "name": "peas",
+       "qty": null,
+       "unit": null,
+       "action": "add"
+      },
+      {
+       "name": "clove",
+       "qty": 4,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "bread",
+       "qty": null,
+       "unit": null,
+       "action": "remove"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"sabudana\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"peas\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"clove\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"double roast\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "सुनो, नमकीन 1 किग्रा लगेगा",
+    "want": {
+     "items": [
+      {
+       "name": "namkeen",
+       "qty": 1,
+       "unit": "kg",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"soap\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"namkeen\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "सुनो, पांच राई और चीज़ 2 पीस और नमक 4पैकेट लगेगा",
+    "want": {
+     "items": [
+      {
+       "name": "mustard seeds",
+       "qty": 5,
+       "unit": null,
+       "action": "add"
+      },
+      {
+       "name": "cheese",
+       "qty": 2,
+       "unit": "piece",
+       "action": "add"
+      },
+      {
+       "name": "salt",
+       "qty": 4,
+       "unit": "packet",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"soap\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"mustard seeds\",\"qty\":5,\"unit\":null,\"action\":\"add\"},{\"name\":\"cheese\",\"qty\":2,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"salt\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "आज शक्कर हटा दो मिल जाएगा क्या",
+    "want": {
+     "items": [
+      {
+       "name": "sugar",
+       "qty": null,
+       "unit": null,
+       "action": "remove"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"sugar\",\"qty\":2,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "suno, 1 ya 2 pkt hing das k.g. quinoa lagega",
+    "want": {
+     "items": [
+      {
+       "name": "quinoa",
+       "qty": 10,
+       "unit": "kg",
+       "action": "add"
+      }
+     ],
+     "unclear": [
+      "1 ya 2 pkt hing"
+     ]
+    },
+    "got": "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"quinoa\",\"qty\":10,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[\"1 ya 2 pkt hing\"]}"
+   },
+   {
+    "text": "uncle दस पैकेट अचार de dena shaam ko",
+    "want": {
+     "items": [
+      {
+       "name": "pickle",
+       "qty": 10,
+       "unit": "packet",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"pickle\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"}],\"uncle\":true}"
+   },
+   {
+    "text": "કાકા 3 ke 4 kilo quinoa અને બાકસ દોઢ ડઝન અને 4पैकेट रहने दो पाँच पैकेट कर दो चीज़ અને teen pack cornflakes અને 200 ग्राम मूंग दाल આપી દેજો સાંજે",
+    "want": {
+     "items": [
+      {
+       "name": "matchbox",
+       "qty": 1.5,
+       "unit": "dozen",
+       "action": "add"
+      },
+      {
+       "name": "cheese",
+       "qty": 5,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "cornflakes",
+       "qty": 3,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "moong dal",
+       "qty": 200,
+       "unit": "g",
+       "action": "add"
+      }
+     ],
+     "unclear": [
+      "3 ke 4 kilo quinoa"
+     ]
+    },
+    "got": "{\"items\":[{\"name\":\"cucumber\",\"qty\":1.5,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"cheese\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"cornflakes\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"moong dal\",\"qty\":200,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[\"3 ke 4 kilo quinoa\"]}"
+   },
+   {
+    "text": "lavang char packet ane das kg rehne do tran kg kar do paalak ane oats 3paket no wait one pack plz",
+    "want": {
+     "items": [
+      {
+       "name": "clove",
+       "qty": 4,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "spinach",
+       "qty": 3,
+       "unit": "kg",
+       "action": "add"
+      },
+      {
+       "name": "oats",
+       "qty": 1,
+       "unit": "packet",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"clove\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"spinach\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"oats\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "das nang rehne do char piece kar do jhaadu barah pkt aata kadhi rakhjo",
+    "want": {
+     "items": [
+      {
+       "name": "broom",
+       "qty": 4,
+       "unit": "piece",
+       "action": "add"
+      },
+      {
+       "name": "atta",
+       "qty": 12,
+       "unit": "packet",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"mustard seeds\",\"qty\":2,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"atta\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "अंकल do pack lentil soup दे देना शाम को",
+    "want": {
+     "items": [
+      {
+       "name": "lentil soup",
+       "qty": 2,
+       "unit": "packet",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"anokheliom\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"lemon soup\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "કાકા અઢી લીટર તેલ\n500 ગ્રામ મસૂર દાળ આપી દેજો સાંજે",
+    "want": {
+     "items": [
+      {
+       "name": "oil",
+       "qty": 2.5,
+       "unit": "l",
+       "action": "add"
+      },
+      {
+       "name": "masoor dal",
+       "qty": 500,
+       "unit": "g",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"cucumber\",\"qty\":2.5,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"oil\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "સાંભળો, છ નંગ આઈસ્ક્રીમ\nમીણબત્તી કાઢી નાખો લાગશે",
+    "want": {
+     "items": [
+      {
+       "name": "ice cream",
+       "qty": 6,
+       "unit": "piece",
+       "action": "add"
+      },
+      {
+       "name": "candle",
+       "qty": null,
+       "unit": null,
+       "action": "remove"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"okra\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"ice cream\",\"qty\":6,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"candle\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "સાંભળો, ટૂથપેસ્ટ ચાર પીસ લાગશે",
+    "want": {
+     "items": [
+      {
+       "name": "toothpaste",
+       "qty": 4,
+       "unit": "piece",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"okra\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"toothpaste\",\"qty\":4,\"unit\":\"piece\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "अंकल छाछ हटा दो और मूंगफली बारह पैकेट दे देना शाम को",
+    "want": {
+     "items": [
+      {
+       "name": "buttermilk",
+       "qty": null,
+       "unit": null,
+       "action": "remove"
+      },
+      {
+       "name": "peanuts",
+       "qty": 12,
+       "unit": "packet",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"grapes\",\"qty\":2,\"unit\":null,\"action\":\"add\"},{\"name\":\"peanuts\",\"qty\":12,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "100 g gur, teen pc jhaadu, aachar ek packet\nmasoor daal hata do plz",
+    "want": {
+     "items": [
+      {
+       "name": "jaggery",
+       "qty": 100,
+       "unit": "g",
+       "action": "add"
+      },
+      {
+       "name": "broom",
+       "qty": 3,
+       "unit": "piece",
+       "action": "add"
+      },
+      {
+       "name": "pickle",
+       "qty": 1,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "masoor dal",
+       "qty": null,
+       "unit": null,
+       "action": "remove"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"gur\",\"qty\":100,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"broom\",\"qty\":3,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"pickle\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"masoor dal\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "કાકા 10 નંગ લીંબુ, ૧ પેકેટ દૂધ અને સરસવનું તેલ 250મિલી આપી દેજો સાંજે",
+    "want": {
+     "items": [
+      {
+       "name": "lemon",
+       "qty": 10,
+       "unit": "piece",
+       "action": "add"
+      },
+      {
+       "name": "milk",
+       "qty": 1,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "mustard oil",
+       "qty": 250,
+       "unit": "ml",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"cucumber\",\"qty\":10,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"milk\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"mustard oil\",\"qty\":250,\"unit\":\"ml\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "suno, saabun kadhi nakho\ndaiper chhe paket\n50 gm raai\n1 packet panir\nmoong daal kadhi nakho\nsos 10 pkt lagega",
+    "want": {
+     "items": [
+      {
+       "name": "soap",
+       "qty": null,
+       "unit": null,
+       "action": "remove"
+      },
+      {
+       "name": "diaper",
+       "qty": 6,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "mustard seeds",
+       "qty": 50,
+       "unit": "g",
+       "action": "add"
+      },
+      {
+       "name": "paneer",
+       "qty": 1,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "moong dal",
+       "qty": null,
+       "unit": null,
+       "action": "remove"
+      },
+      {
+       "name": "ketchup",
+       "qty": 10,
+       "unit": "packet",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"soap\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"diaper\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"mustard seeds\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"paneer\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"moong dal\",\"qty\":null,\"unit\":null,\"action\":\"remove\"},{\"name\":\"sugar\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "sunday ko khula rahega?",
+    "want": {
+     "items": [],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"onion\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "sunday ko khula rahega?",
+    "want": {
+     "items": [],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"onion\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "રવિવારે ખુલ્લું છે?",
+    "want": {
+     "items": [],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"sooji\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "કાકા સફરજન દસ કિલો રહેવા દો ત્રણ કિલો કરો, ૨ કિલો પાલક, હળદર સવા કિલો આપી દેજો સાંજે",
+    "want": {
+     "items": [
+      {
+       "name": "apple",
+       "qty": 3,
+       "unit": "kg",
+       "action": "add"
+      },
+      {
+       "name": "spinach",
+       "qty": 2,
+       "unit": "kg",
+       "action": "add"
+      },
+      {
+       "name": "turmeric",
+       "qty": 1.25,
+       "unit": "kg",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"cucumber\",\"qty\":3,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"spinach\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"turmeric\",\"qty\":1.25,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "paanch k.g. papeeta\naiskrim 6 piece\nपाव किलो शिमला मिर्च plz",
+    "want": {
+     "items": [
+      {
+       "name": "papaya",
+       "qty": 5,
+       "unit": "kg",
+       "action": "add"
+      },
+      {
+       "name": "ice cream",
+       "qty": 6,
+       "unit": "piece",
+       "action": "add"
+      },
+      {
+       "name": "capsicum",
+       "qty": 0.25,
+       "unit": "kg",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"papaya\",\"qty\":5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"asim\"\",\"qty\":6,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"capsicum\",\"qty\":0.25,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "સાંભળો, પા કિલો કાકડી\nકાકડી એક કિલો લાગશે",
+    "want": {
+     "items": [
+      {
+       "name": "cucumber",
+       "qty": 0.25,
+       "unit": "kg",
+       "action": "add"
+      },
+      {
+       "name": "cucumber",
+       "qty": 1,
+       "unit": "kg",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"okra\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"cucumber\",\"qty\":0.25,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"cucumber\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "રવિવારે ખુલ્લું છે?",
+    "want": {
+     "items": [],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"sooji\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "six pcs badle 2 pcs pani ki bottle aur moong daal sava kgs home delivery",
+    "want": {
+     "items": [
+      {
+       "name": "water bottle",
+       "qty": 2,
+       "unit": "piece",
+       "action": "add"
+      },
+      {
+       "name": "moong dal",
+       "qty": 1.25,
+       "unit": "kg",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"bottle gourd\",\"qty\":2,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"water bottle\",\"qty\":2,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"moong dal\",\"qty\":1.25,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "કાકા chaar packet popcorn\nnoodles chhe packet\nદસ પેકેટ બિસ્કિટ આપી દેજો સાંજે",
+    "want": {
+     "items": [
+      {
+       "name": "popcorn",
+       "qty": 4,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "noodles",
+       "qty": 6,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "biscuit",
+       "qty": 10,
+       "unit": "packet",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"cucumber\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"noodles\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"biscuit\",\"qty\":10,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "can you get me 2 ya 4 k.g. adu, tur dal 3 kgs rehne do 1 k.g. kar do, chini paanch kilo\nsava k.g. lal mirch powder",
+    "want": {
+     "items": [
+      {
+       "name": "toor dal",
+       "qty": 1,
+       "unit": "kg",
+       "action": "add"
+      },
+      {
+       "name": "sugar",
+       "qty": 5,
+       "unit": "kg",
+       "action": "add"
+      },
+      {
+       "name": "chilli powder",
+       "qty": 1.25,
+       "unit": "kg",
+       "action": "add"
+      }
+     ],
+     "unclear": [
+      "2 ya 4 k.g. adu"
+     ]
+    },
+    "got": "{\"items\":[{\"name\":\"toor dal\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"sugar\",\"qty\":5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"green chilli\",\"qty\":1.25,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[\"2 ya 4 k.g. adu\"]}"
+   },
+   {
+    "text": "ben ne kidhu coriander powder 50 grams rehne do 250gm kar do + three paket mendo + joos char packet + do thanda levana chhe",
+    "want": {
+     "items": [
+      {
+       "name": "coriander powder",
+       "qty": 250,
+       "unit": "g",
+       "action": "add"
+      },
+      {
+       "name": "maida",
+       "qty": 3,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "juice",
+       "qty": 4,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "cold drink",
+       "qty": 2,
+       "unit": null,
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"coriander powder\",\"qty\":50,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"maida\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"juice\",\"qty\":4,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"clove\",\"qty\":6,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "suno, tran dozan kiwi lagega",
+    "want": {
+     "items": [
+      {
+       "name": "kiwi",
+       "qty": 3,
+       "unit": "dozen",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"sugar\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"kiwi\",\"qty\":3,\"unit\":\"dozen\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "આજે six paket badle 2 pkt cornflakes મળી જશે",
+    "want": {
+     "items": [
+      {
+       "name": "cornflakes",
+       "qty": 2,
+       "unit": "packet",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"bottle gourd\",\"qty\":6,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"cornflakes\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "ben ne kidhu 12 pc jam, 250 gram batetaa and one makkhan levana chhe",
+    "want": {
+     "items": [
+      {
+       "name": "jam",
+       "qty": 12,
+       "unit": "piece",
+       "action": "add"
+      },
+      {
+       "name": "potato",
+       "qty": 250,
+       "unit": "g",
+       "action": "add"
+      },
+      {
+       "name": "butter",
+       "qty": 1,
+       "unit": null,
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"mango\",\"qty\":12,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"potato\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"},{\"name\":\"butter\",\"qty\":1,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "सुनो, बिस्किट पाँच पैकेट, broccoli barah piece, 3किग्रा नमक\nभिंडी ढाई किग्रा लगेगा",
+    "want": {
+     "items": [
+      {
+       "name": "biscuit",
+       "qty": 5,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "broccoli",
+       "qty": 12,
+       "unit": "piece",
+       "action": "add"
+      },
+      {
+       "name": "salt",
+       "qty": 3,
+       "unit": "kg",
+       "action": "add"
+      },
+      {
+       "name": "okra",
+       "qty": 2.5,
+       "unit": "kg",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"soap\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"biscuit\",\"qty\":5,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"broccoli\",\"qty\":12,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"salt\",\"qty\":3,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"okra\",\"qty\":2.5,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "aaj do packet saboodana ane mustard oil aadha liter ane 12 nang hand wash ane panch biskit mil jayega kya",
+    "want": {
+     "items": [
+      {
+       "name": "sabudana",
+       "qty": 2,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "mustard oil",
+       "qty": 0.5,
+       "unit": "l",
+       "action": "add"
+      },
+      {
+       "name": "hand wash",
+       "qty": 12,
+       "unit": "piece",
+       "action": "add"
+      },
+      {
+       "name": "biscuit",
+       "qty": 5,
+       "unit": null,
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"sabudana\",\"qty\":2,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"mustard oil\",\"qty\":0.5,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"hand soap\",\"qty\":12,\"unit\":\"piece\",\"action\":\"add\"},{\"name\":\"biscuit\",\"qty\":5,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "સાંભળો, 1 કિલો આદુ\nવટાણા 3પેકેટ લાગશે",
+    "want": {
+     "items": [
+      {
+       "name": "ginger",
+       "qty": 1,
+       "unit": "kg",
+       "action": "add"
+      },
+      {
+       "name": "peas",
+       "qty": 3,
+       "unit": "packet",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"okra\",\"qty\":null,\"unit\":null,\"action\":\"add\"},{\"name\":\"ginger\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"peas\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}"
+   }
+  ]
+ },
+ "hard": {
+  "exact_orders": 0.8667,
+  "item_f1": 0.9319,
+  "valid_json": 0.9833,
+  "messages": 60,
+  "first_100_exact": 0.8667,
+  "tokens_per_second": 21.9,
+  "seconds_per_message": 1.78,
+  "wrong": [
+   {
+    "text": "doodh 2 packet nahi 3 packet kar do",
+    "want": {
+     "items": [
+      {
+       "name": "milk",
+       "qty": 3,
+       "unit": "packet",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"bottle gourd\",\"qty\":3,\"unit\":\"packet\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "adho kilo bhinda ane 250 gram marcha lila",
+    "want": {
+     "items": [
+      {
+       "name": "okra",
+       "qty": 0.5,
+       "unit": "kg",
+       "action": "add"
+      },
+      {
+       "name": "green chilli",
+       "qty": 250,
+       "unit": "g",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"okra\",\"qty\":0.5,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"chilli powder\",\"qty\":250,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "1 kilo aata. aur 2 kilo aata padosi ke liye",
+    "want": {
+     "items": [
+      {
+       "name": "atta",
+       "qty": 1,
+       "unit": "kg",
+       "action": "add"
+      },
+      {
+       "name": "atta",
+       "qty": 2,
+       "unit": "kg",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"atta\",\"qty\":1,\"unit\":\"kg\",\"action\":\"add\"},{\"name\":\"papaya\",\"qty\":2,\"unit\":\"kg\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "oats 1 packet and quinoa 500 g",
+    "want": {
+     "items": [
+      {
+       "name": "oats",
+       "qty": 1,
+       "unit": "packet",
+       "action": "add"
+      },
+      {
+       "name": "quinoa",
+       "qty": 500,
+       "unit": "g",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"dates\",\"qty\":1,\"unit\":\"packet\",\"action\":\"add\"},{\"name\":\"quinoa\",\"qty\":500,\"unit\":\"g\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "ande 1 darjan nahi rehne do, 2 darjan",
+    "want": {
+     "items": [
+      {
+       "name": "egg",
+       "qty": 2,
+       "unit": "dozen",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"egg\",\"qty\":2,\"unit\":\"dozen\",\"action\":\"add\"},{\"name\":\"mango\",\"qty\":2,\"unit\":\"dozen\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "cold drink 2 litre wali 1 bottle",
+    "want": {
+     "items": [
+      {
+       "name": "cold drink",
+       "qty": 2,
+       "unit": "l",
+       "action": "add"
+      }
+     ],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"cold drink\",\"qty\":2,\"unit\":\"l\",\"action\":\"add\"},{\"name\":\"cold drink\",\"qty\":1,\"unit\":\"bottle\",\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "बस इतना ही, धन्यवाद",
+    "want": {
+     "items": [],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"coriander leaves\",\"qty\":null,\"unit\":null,\"action\":\"add\"}],\"unclear\":[]}"
+   },
+   {
+    "text": "આજે દુકાન કેટલા વાગે બંધ થશે?",
+    "want": {
+     "items": [],
+     "unclear": []
+    },
+    "got": "{\"items\":[{\"name\":\"onion\",\"qty\":null,\"unit\":null,\"action\":\"remove\"}],\"unclear\":[]}"
+   }
+  ]
+ }
+}

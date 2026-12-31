@@ -1,0 +1,20 @@
+{
+ "settings": {
+  "seed": 7,
+  "epochs": 1,
+  "batch": 16,
+  "learning_rate": 0.0003,
+  "rank": 16,
+  "warmup": 60
+ },
+ "validation": [
+  {
+   "step": 1000,
+   "minutes": 18.3,
+   "exact_orders": 0.765,
+   "item_f1": 0.902,
+   "valid_json": 1.0,
+   "messages": 400
+  }
+ ]
+}

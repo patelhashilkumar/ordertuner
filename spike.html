@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><title>spike</title><pre id="out"></pre>
+<script type="module">
+const out = document.getElementById("out"); const log = (t) => { out.textContent += t + "\n"; };
+const worker = new Worker(new URL("/web/src/worker.ts", import.meta.url), { type: "module" });
+window.ask = (text, raw, longest) => new Promise((done, fail) => { const id = Math.random(); worker.addEventListener("message", ({ data }) => { if (data.type === "done" && data.id === id) done(data); if (data.type === "failed") fail(new Error(data.message)); }); worker.postMessage({ type: "run", id, text, raw, longest }); });
+worker.addEventListener("message", ({ data }) => { if (data.type === "ready") { log("ready " + data.seconds.toFixed(1)); window.ready = data.seconds; } if (data.type === "failed") log("failed " + data.message); });
+worker.addEventListener("error", (e) => log("error " + e.message));
+worker.postMessage({ type: "load" });
+</script>
