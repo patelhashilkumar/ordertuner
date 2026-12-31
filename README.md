@@ -1,10 +1,26 @@
+<div align="center">
+
+<a href="https://ordertuner.your-people.workers.dev"><img src="docs/demo.gif" width="800" alt="Hanging packets swing while a mixed-language order is written into a red account book as a list"></a>
+
 # OrderTuner
 
-A small AI model that turns shop orders in mixed Hindi, Gujarati and English into a clean list, inside your browser.
+**A small AI model that turns shop orders in mixed Hindi, Gujarati and English into a clean list, inside your browser.**
 
-**Live:** https://ordertuner.your-people.workers.dev (no login, and your text is not sent anywhere)
+<a href="https://ordertuner.your-people.workers.dev"><img alt="Open the live site" src="https://img.shields.io/badge/live_site-open-b0151f?style=for-the-badge"></a>
 
-![A mixed-language order on the left, the clean list on the right](docs/screenshot.png)
+<a href="https://github.com/patelhashilkumar/ordertuner/actions/workflows/ci-deploy.yml"><img alt="Tests" src="https://github.com/patelhashilkumar/ordertuner/actions/workflows/ci-deploy.yml/badge.svg"></a>
+<img alt="model: Qwen3 0.6B + LoRA" src="https://img.shields.io/badge/model-Qwen3%200.6B%20%2B%20LoRA-b0151f">
+<img alt="runs in: the browser, WebGPU" src="https://img.shields.io/badge/runs%20in-the%20browser%2C%20WebGPU-b0151f">
+<img alt="tests: 24 + 7" src="https://img.shields.io/badge/tests-24%20%2B%207-b0151f">
+<img alt="Licence: MIT" src="https://img.shields.io/badge/licence-MIT-555">
+
+<a href="#can-a-tiny-model-match-a-large-one-on-a-narrow-job">Results</a> &nbsp;•&nbsp; <a href="#how-it-works">How it works</a> &nbsp;•&nbsp; <a href="#what-fails">What fails</a> &nbsp;•&nbsp; <a href="#run-it">Run it</a>
+
+</div>
+
+| **13% to 90%** | **357 MB** | **87%** |
+| :---: | :---: | :---: |
+| exact orders on 60 hand-written messages, after tuning | download for the browser version, which gets 87% | for plain rules with no AI, a serious rival |
 
 ```text
 bhaiya 5 kilo atta, aadha kilo પનીર aur दूध 2 packet nahi 3 packet bhej do
@@ -46,9 +62,15 @@ The test went from 37% to 51%, and messages with unknown products from 21% to 45
 
 ## How it works
 
-```text
-16,000 made-up messages > LoRA tuning on a 6 GB laptop > merge > ONNX, 4-bit > 14 files of 24 MB
-visitor types > model runs in the browser (Transformers.js, WebGPU) > JSON, checked > a list that can be edited
+```mermaid
+flowchart LR
+  subgraph Training, on a laptop with 6 GB of graphics memory
+    A[16,000 made-up messages] --> B[LoRA tuning] --> C[Merge] --> D[ONNX, 4-bit] --> E[14 files of 24 MB]
+  end
+  subgraph In the visitor's browser
+    F[Message] --> G[Model on WebGPU] --> H{Right shape?} -->|yes| I[List that can be edited]
+  end
+  E --> G
 ```
 
 - The scorer was written before any training. 1 kg equals 1000 g, order does not matter, and broken JSON scores 0.
@@ -76,13 +98,31 @@ The tuned LoRA weights are in [`model/adapter`](model/adapter).
 
 The other commands are in [AGENTS.md](AGENTS.md).
 
-## Changes from the plan
+## Where things are
+
+| Folder | What is in it |
+| --- | --- |
+| [`train/`](train) | Tuning, with LoRA and GRPO |
+| [`data/`](data) | How the messages were made |
+| [`eval/`](eval) | The scorer, written before any training |
+| [`baselines/`](baselines) | Plain rules and the large model |
+| [`web/`](web) | The page, and the model in the browser |
+| [`results/`](results) | Every number in this file |
+
+<details>
+<summary><b>Changes from the plan</b></summary>
 
 - Qwen3 0.6B in place of Qwen3.5 0.8B: it exports with standard tools. Smaller Gemma models need someone to accept their licence terms.
 - LoRA with plain PyTorch and PEFT in place of Unsloth. TRL is used for GRPO.
 - The model is served by Cloudflare with the page and not by Hugging Face, because that needs an account token.
 - 300 messages from real people are still to be collected.
 
+</details>
+
 ## Credits
 
-Model: [Qwen3 0.6B](https://huggingface.co/Qwen/Qwen3-0.6B) by the Qwen team, Apache 2.0. The tuned weights are shared under the same licence. Browser engine: [Transformers.js](https://github.com/huggingface/transformers.js) and ONNX Runtime. Code and data: MIT.
+Model: [Qwen3 0.6B](https://huggingface.co/Qwen/Qwen3-0.6B) by the Qwen team, Apache 2.0. The tuned weights are shared under the same licence. Browser engine: [Transformers.js](https://github.com/huggingface/transformers.js) and ONNX Runtime. Code and data: MIT. Fonts: Baloo 2, Baloo Bhai 2 by Ek Type and Kalam by Indian Type Foundry (OFL).
+
+---
+
+**More projects:** [FundFacts](https://github.com/patelhashilkumar/fundfacts) · [ModelGate](https://github.com/patelhashilkumar/modelgate) · [BolSeva](https://github.com/patelhashilkumar/bolseva) · [DemandOps](https://github.com/patelhashilkumar/demandops) · [InjectLab](https://github.com/patelhashilkumar/injectlab) · [SignBridge](https://github.com/patelhashilkumar/signbridge)

@@ -31,6 +31,13 @@ test("shows the recorded examples when there is no WebGPU", async ({ page }) => 
 	await expect(page.locator("#list .row").first()).toBeVisible();
 });
 
+test("the page may load its own fonts", async ({ page }) => {
+	await page.goto("/");
+	const isLoaded = () =>
+		page.evaluate(() => [...document.fonts].some((font) => font.status === "loaded"));
+	await expect.poll(isLoaded, { timeout: 15_000 }).toBe(true);
+});
+
 test("the model file answers", async ({ request, baseURL }) => {
 	const facts = await (await request.get(`${baseURL}/model/parts.json`)).json();
 	const last = `${baseURL}/model/onnx/weights-${String(facts.parts - 1).padStart(2, "0")}.bin`;

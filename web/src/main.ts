@@ -1,5 +1,10 @@
+import "@fontsource-variable/baloo-2";
+import "@fontsource-variable/baloo-bhai-2";
+import "@fontsource/kalam/400.css";
+import "@fontsource/kalam/700.css";
 import "./style.css";
 import { getFacts, isSaved } from "./download.ts";
+import { hangPackets } from "./packets.ts";
 import type { Item, Order } from "./order.ts";
 import { parseOrder, UNITS } from "./order.ts";
 import type { Ask, Tell } from "./worker.ts";
@@ -51,7 +56,9 @@ function showOrder(order: Order) {
 		className: "empty",
 		textContent: "Nothing was ordered in this message.",
 	});
-	$("list").replaceChildren(...(order.items.length ? order.items.map(line) : [empty]));
+	const rows = order.items.map(line);
+	for (const [i, row] of rows.entries()) row.style.setProperty("--i", String(i));
+	$("list").replaceChildren(...(rows.length ? rows : [empty]));
 	$("unclear").hidden = order.unclear.length === 0;
 	$("unclear")
 		.querySelector("ul")
@@ -142,6 +149,16 @@ async function hasGraphics(): Promise<boolean> {
 	return Boolean((await gpu?.requestAdapter().catch(() => null))?.features.has("shader-f16"));
 }
 
+const cover = document.querySelector(".cover");
+cover?.addEventListener("animationend", () => cover.remove());
+hangPackets($("strips"), (order) => {
+	const message = `${text.value.trim()}, ${order}`.replace(/^, /, "");
+	if (message.length > text.maxLength) return;
+	text.value = message;
+	note.textContent = isReady
+		? `Added “${order}”. Press “Make the list”.`
+		: `Added “${order}” to the message. Download the model to read it.`;
+});
 load.addEventListener("click", () => void start());
 go.addEventListener("click", run);
 text.addEventListener("keydown", (event) => {

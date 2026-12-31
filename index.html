@@ -5,20 +5,28 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OrderTuner: mixed-language shop orders into a clean list</title>
 <meta name="description" content="A small AI model that turns shop orders in mixed Hindi, Gujarati and English into a clean list. It runs inside your browser.">
+<meta name="theme-color" content="#ffc21c">
+<meta property="og:title" content="OrderTuner">
+<meta property="og:description" content="Write a shop order in any mix of Hindi, Gujarati and English. A small AI model in your browser makes the list.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='3' y='5' width='26' height='22' rx='2' fill='%23a01f1f'/><path d='M7 9h18M7 14h18M7 19h12' stroke='%23fff' stroke-width='2'/></svg>">
 </head>
 <body>
+<header class="top">
+	<a class="brand" href="/">OrderTuner</a>
+	<nav aria-label="Page"><a href="#scores">Scores</a><a href="#wrong">What fails</a><a href="https://github.com/patelhashilkumar/ordertuner">GitHub</a></nav>
+</header>
 <main>
-	<header>
-		<h1>Write the order any way you like</h1>
-		<p>Hindi, Gujarati and English mixed together, in any letters. A small AI model turns it into a clean list. It runs in this browser, so your text is not sent anywhere.</p>
-	</header>
+	<section class="shop">
+		<div id="strips" aria-label="Tap a packet to add it to the message"></div>
+		<div class="pitch">
+			<h1>Write the order any way you like</h1>
+			<p>Hindi, Gujarati and English mixed together, in any letters. A small AI model turns it into a clean list. It runs in this browser, so your text is not sent anywhere.</p>
+		</div>
+	</section>
 	<section class="book" aria-label="Order">
-		<div class="cover"></div>
 		<div class="page left">
 			<label for="text">The customer's message</label>
 			<textarea id="text" rows="5" maxlength="400" spellcheck="false">bhaiya 5 kilo atta, aadha kilo પનીર aur दूध 2 packet nahi 3 packet bhej do</textarea>
-			<div id="tries" class="tries" aria-label="Examples"></div>
 			<div id="get">
 				<button id="load" class="main">Download the model</button>
 				<p id="warning">It is <b><span id="size">357</span> MB</b>, so use Wi-Fi. Your browser keeps it for next time.</p>
@@ -26,20 +34,55 @@
 			<div id="loading" hidden><progress id="bar" max="1" value="0"></progress><p id="loaded"></p></div>
 			<button id="go" class="main" hidden>Make the list</button>
 			<p id="note" role="status"></p>
+			<h2>Or open a recorded example</h2>
+			<div id="tries" class="tries" aria-label="Examples"></div>
 		</div>
 		<div class="page right">
 			<h2 id="title">The list</h2>
 			<div id="list" aria-live="polite"></div>
 			<div id="unclear" hidden><h3>Ask the customer</h3><ul></ul></div>
-			<details><summary>The model's answer</summary><pre id="json"></pre></details>
 			<p id="speed"></p>
+			<details><summary>The model's answer</summary><pre id="json"></pre></details>
 		</div>
+		<div class="cover" aria-hidden="true"><span>खाता</span></div>
 	</section>
-	<footer>
-		<p>The model is Qwen3 0.6B, tuned on 16,000 made-up orders. It knows about 110 shop products. It makes mistakes, so check the list before you pack.</p>
-		<p><a href="https://github.com/patelhashilkumar/ordertuner">Code, scores and what fails</a></p>
-	</footer>
+
+	<section class="scores" id="scores">
+		<div>
+			<h2>Tuning took it from 13% to 90%</h2>
+			<p>Orders with every product, amount and unit right, out of 60 messages written by hand.</p>
+		</div>
+		<dl>
+			<div style="--v:13"><dt>Small model, before tuning</dt><dd>13%</dd></div>
+			<div style="--v:73"><dt>A model about 200 times its size</dt><dd>73%</dd></div>
+			<div style="--v:87"><dt>Plain rules, no AI</dt><dd>87%</dd></div>
+			<div style="--v:87" class="us"><dt>Tuned, shrunk to run on this page</dt><dd>87%</dd></div>
+			<div style="--v:90" class="us"><dt>Tuned, full size</dt><dd>90%</dd></div>
+		</dl>
+		<p class="but">On a harder test, with new wording and new products, nothing got past 51%. And all of these messages were made up: no real customer has tried it yet.</p>
+	</section>
+
+	<section class="wrong" id="wrong">
+		<h2>It makes mistakes, so check the list before you pack</h2>
+		<ul>
+			<li><b>“oats 1 packet”</b><span>became 1 packet of atta. It knows about 110 shop products, and turns some unknown ones into known ones.</span></li>
+			<li><b>“What time do you close?”</b><span>asked in Gujarati, became “do not send onions”.</span></li>
+			<li><b>“Cold drink 2 litre wali 1 bottle”</b><span>came back with a unit that is not on its list. The page refuses such an answer and tells you.</span></li>
+		</ul>
+	</section>
 </main>
+<footer>
+	<p>The model is Qwen3 0.6B, tuned on 16,000 made-up orders. <a href="https://github.com/patelhashilkumar/ordertuner">Code, scores and what fails</a></p>
+	<nav class="more" aria-label="More projects">
+		<span>More projects</span>
+		<a href="https://fundfacts.your-people.workers.dev">FundFacts</a>
+		<a href="https://modelgate.your-people.workers.dev">ModelGate</a>
+		<a href="https://bolseva.your-people.workers.dev">BolSeva</a>
+		<a href="https://demandops.your-people.workers.dev">DemandOps</a>
+		<a href="https://injectlab.your-people.workers.dev">InjectLab</a>
+		<a href="https://signbridge.your-people.workers.dev">SignBridge</a>
+	</nav>
+</footer>
 <script type="module" src="/web/src/main.ts"></script>
 </body>
 </html>
