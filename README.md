@@ -112,7 +112,7 @@ The other commands are in [AGENTS.md](AGENTS.md).
 
 ## Credits
 
-Model: [Qwen3 0.6B](https://huggingface.co/Qwen/Qwen3-0.6B) by the Qwen team, Apache 2.0. The tuned weights are shared under the same licence. Browser engine: [Transformers.js](https://github.com/huggingface/transformers.js) and ONNX Runtime. Code and data: MIT. Fonts: Shrikhand by Jonny Pinhorn, and Baloo 2 and Baloo Bhai 2 by Ek Type (OFL). The pictures on the page are made with [Blender](https://www.blender.org) by the script in [`scripts/scene/`](scripts/scene).
+Model: [Qwen3 0.6B](https://huggingface.co/Qwen/Qwen3-0.6B) by the Qwen team, Apache 2.0. The tuned weights are shared under the same licence. Browser engine: [Transformers.js](https://github.com/huggingface/transformers.js) and ONNX Runtime. Code and data: MIT. Fonts: Shrikhand by Jonny Pinhorn, and Baloo 2 and Baloo Bhai 2 by Ek Type (OFL). The pictures on the page are made with [Blender](https://www.blender.org) by the script in [`scripts/scene/`](scripts/scene). Movement: [Motion](https://motion.dev) and smooth scrolling by [Lenis](https://github.com/darkroomengineering/lenis) (both MIT).
 
 ---
 

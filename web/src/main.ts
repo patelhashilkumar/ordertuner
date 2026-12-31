@@ -4,6 +4,7 @@ import "@fontsource/shrikhand";
 import "./style.css";
 import { getFacts, isSaved } from "./download.ts";
 import { openFall } from "./fall.ts";
+import { startMotion } from "./motion.ts";
 import type { Item, Order } from "./order.ts";
 import { parseOrder, UNITS } from "./order.ts";
 import type { Ask, Tell } from "./worker.ts";
@@ -170,6 +171,7 @@ $("add").replaceChildren(
 		return button;
 	}),
 );
+startMotion();
 void openFall($("drop"), $<HTMLCanvasElement>("food")).catch((error) => {
 	console.warn("No pictures here", error);
 	$("drop").classList.add("bare"); // the page works without them

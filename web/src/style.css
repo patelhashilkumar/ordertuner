@@ -15,8 +15,12 @@
 [hidden] {
 	display: none !important;
 }
-html {
-	scroll-behavior: smooth;
+html.lenis,
+html.lenis body {
+	height: auto;
+}
+.piece {
+	display: inline-block;
 }
 body {
 	margin: 0;
@@ -102,6 +106,17 @@ a {
 	letter-spacing: -0.02em;
 	text-align: center;
 	scale: calc(1 + var(--part, 0) * 0.04);
+}
+.word span {
+	display: block;
+}
+.word b,
+.word i {
+	display: inline-block;
+	font: inherit;
+}
+.word i {
+	will-change: transform;
 }
 #food {
 	position: absolute;
@@ -286,15 +301,7 @@ progress {
 		conic-gradient(from -45deg at 50% 100%, #000 90deg, #0000 0) bottom / calc(var(--teeth) * 2)
 			var(--teeth) repeat-x;
 	transform-origin: top;
-	animation: print 1.2s steps(14) both;
-}
-@keyframes print {
-	from {
-		clip-path: inset(0 0 100% 0);
-	}
-	to {
-		clip-path: inset(0 0 -3rem 0);
-	}
+	clip-path: inset(0 0 calc((1 - var(--out, 1)) * 100% - 3rem) 0);
 }
 .receipt h2 {
 	color: var(--chilli);
@@ -427,7 +434,7 @@ pre {
 	position: absolute;
 	bottom: 0;
 	left: 0;
-	width: calc(var(--v) * 1%);
+	width: calc(var(--v) * 1% * var(--grown, 1));
 	height: 1rem;
 	border-radius: 0.5rem 99rem 99rem 0.5rem / 0.5rem 2rem 0.2rem 0.5rem;
 	background: linear-gradient(#5da83a, #2c6b1f);
@@ -441,6 +448,7 @@ pre {
 	font-size: 1.3rem;
 }
 .wrong {
+	overflow: clip;
 	padding: clamp(4rem, 9vw, 8rem) var(--pad);
 	background: var(--chilli);
 	color: #fff;
@@ -452,20 +460,78 @@ pre {
 }
 .wrong ul {
 	display: grid;
-	margin-top: 3rem;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: clamp(1.2rem, 3vw, 3rem);
+	margin-top: clamp(3rem, 6vw, 5rem);
 	list-style: none;
 }
 .wrong li {
-	display: grid;
-	grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
-	gap: 0.5rem 4vw;
-	padding: 1.5rem 0;
-	border-top: 2px solid #ffffff4d;
-	font-size: 1.2rem;
+	padding: 1.8rem 1.6rem 2.2rem;
+	background: linear-gradient(170deg, #fff3b8, #ffe173);
+	color: #3a1606;
+	box-shadow: 0 1.4rem 1.6rem -0.6rem #5a000db0;
+	font-size: 1.15rem;
+}
+.wrong li:nth-child(2) {
+	margin-top: 2.6rem;
+	background: linear-gradient(170deg, #e7f8c4, #c6e88a);
+	color: #14351c;
+}
+.wrong li:nth-child(3) {
+	background: linear-gradient(170deg, #d9e4ff, #a9c0ff);
+	color: #0f205c;
+}
+@media (hover: hover) and (pointer: fine) {
+	.wrong li {
+		cursor: grab;
+	}
+	.wrong .held {
+		z-index: 2;
+		cursor: grabbing;
+	}
 }
 .wrong b {
-	font-size: 1.5rem;
-	line-height: 1.25;
+	display: block;
+	margin-bottom: 0.7rem;
+	font-size: 1.55rem;
+	line-height: 1.2;
+}
+
+.ribbon {
+	position: relative;
+	z-index: 1;
+	display: grid;
+	overflow: clip;
+	padding: 5.5rem 0;
+	margin-bottom: -5rem;
+}
+.ribbon p {
+	grid-area: 1 / 1;
+	width: 106vw;
+	margin-left: -3vw;
+	overflow: hidden;
+	rotate: -3deg;
+	background: var(--chilli);
+	color: #ffe9b8;
+	font-size: clamp(1.6rem, 3.4vw, 3.4rem);
+	font-weight: 800;
+	line-height: 2;
+	white-space: nowrap;
+	box-shadow: 0 1rem 2rem -0.8rem #123d2266;
+}
+.ribbon i {
+	display: flex;
+	width: max-content;
+	font-style: normal;
+	will-change: transform;
+}
+.ribbon p + p {
+	rotate: 2.4deg;
+	background: #ffd83d;
+	color: var(--leaf);
+}
+.ribbon span {
+	padding: 0 1.1em;
 }
 footer {
 	padding: clamp(3rem, 6vw, 5rem) var(--pad) 2.4rem;
@@ -488,8 +554,11 @@ footer {
 
 @media (max-width: 60rem) {
 	.counter,
-	.wrong li {
+	.wrong ul {
 		grid-template-columns: minmax(0, 1fr);
+	}
+	.wrong li:nth-child(2) {
+		margin-top: 0;
 	}
 	.printer {
 		position: relative;
@@ -551,9 +620,6 @@ footer {
 	}
 }
 @media (prefers-reduced-motion: reduce) {
-	html {
-		scroll-behavior: auto;
-	}
 	.drop {
 		height: 100svh;
 	}
