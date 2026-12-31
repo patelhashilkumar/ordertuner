@@ -2,7 +2,7 @@ import { defineConfig } from "vite-plus";
 
 export default defineConfig({
 	appType: "mpa", // a missing file is an error, and never the home page
-	build: { target: "es2023", chunkSizeWarningLimit: 1500 },
+	build: { target: "es2023", chunkSizeWarningLimit: 1500, assetsInlineLimit: 0 },
 	worker: { format: "es" },
 	// The engine comes from jsDelivr: one of its files is over the free host's 25 MB limit.
 	resolve: {

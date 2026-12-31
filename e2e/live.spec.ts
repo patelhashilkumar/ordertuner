@@ -43,3 +43,13 @@ test("the model file answers", async ({ request, baseURL }) => {
 	const last = `${baseURL}/model/onnx/weights-${String(facts.parts - 1).padStart(2, "0")}.bin`;
 	expect((await request.head(last)).status()).toBe(200);
 });
+
+test("the security rules block nothing that the page needs", async ({ page }) => {
+	const blocked: string[] = [];
+	page.on("console", (message) => {
+		if (/Content.Security.Policy/i.test(message.text())) blocked.push(message.text());
+	});
+	await page.goto("/");
+	await page.waitForTimeout(2000);
+	expect(blocked).toEqual([]);
+});

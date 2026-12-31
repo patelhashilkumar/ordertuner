@@ -14,7 +14,7 @@
 	"dependencies": {
 		"@fontsource-variable/baloo-2": "6.0.2",
 		"@fontsource-variable/baloo-bhai-2": "6.0.2",
-		"@fontsource/kalam": "6.0.0",
+		"@fontsource/shrikhand": "6.0.0",
 		"@huggingface/transformers": "4.4.0"
 	},
 	"devDependencies": {

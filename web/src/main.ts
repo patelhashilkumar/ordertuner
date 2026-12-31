@@ -1,15 +1,17 @@
 import "@fontsource-variable/baloo-2";
 import "@fontsource-variable/baloo-bhai-2";
-import "@fontsource/kalam/400.css";
-import "@fontsource/kalam/700.css";
+import "@fontsource/shrikhand";
 import "./style.css";
 import { getFacts, isSaved } from "./download.ts";
-import { hangPackets } from "./packets.ts";
+import { openFall } from "./fall.ts";
 import type { Item, Order } from "./order.ts";
 import { parseOrder, UNITS } from "./order.ts";
 import type { Ask, Tell } from "./worker.ts";
 
 type Example = { text: string; answer: string };
+
+/** Things to add to the message with one tap, each in the way a customer might write it. */
+const ADD = ["haldi 1 packet", "250 ગ્રામ ચા", "एक किलो नमक", "2 પેકેટ બિસ્કિટ", "jeera 100 gram"];
 
 const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
 const text = $<HTMLTextAreaElement>("text");
@@ -103,7 +105,7 @@ function failed(message: string) {
 	$("loading").hidden = true;
 	$("get").hidden = false;
 	note.textContent =
-		"The model could not start here. You can still open the recorded examples above.";
+		"The model could not start here. You can still open the recorded examples below.";
 }
 
 function listen({ data }: MessageEvent<Tell>) {
@@ -149,15 +151,28 @@ async function hasGraphics(): Promise<boolean> {
 	return Boolean((await gpu?.requestAdapter().catch(() => null))?.features.has("shader-f16"));
 }
 
-const cover = document.querySelector(".cover");
-cover?.addEventListener("animationend", () => cover.remove());
-hangPackets($("strips"), (order) => {
+function add(order: string) {
 	const message = `${text.value.trim()}, ${order}`.replace(/^, /, "");
 	if (message.length > text.maxLength) return;
 	text.value = message;
 	note.textContent = isReady
 		? `Added “${order}”. Press “Make the list”.`
 		: `Added “${order}” to the message. Download the model to read it.`;
+}
+$("add").replaceChildren(
+	...ADD.map((order) => {
+		const button = Object.assign(document.createElement("button"), {
+			type: "button",
+			textContent: order,
+		});
+		button.setAttribute("aria-label", `Add “${order}” to the message`);
+		button.addEventListener("click", () => add(order));
+		return button;
+	}),
+);
+void openFall($("drop"), $<HTMLCanvasElement>("food")).catch((error) => {
+	console.warn("No pictures here", error);
+	$("drop").classList.add("bare"); // the page works without them
 });
 load.addEventListener("click", () => void start());
 go.addEventListener("click", run);
@@ -197,7 +212,7 @@ void hasGraphics().then(async (can) => {
 	if (!can) {
 		load.disabled = true;
 		$("warning").textContent =
-			"This browser cannot run the model, because it needs WebGPU with 16-bit numbers. Try Chrome or Edge on a computer. The recorded examples above work everywhere.";
+			"This browser cannot run the model, because it needs WebGPU with 16-bit numbers. Try Chrome or Edge on a computer. The recorded examples below work everywhere.";
 	} else if (await isSaved(await getFacts())) {
 		load.textContent = "Start the model";
 		$("warning").textContent = "It is already saved in this browser.";

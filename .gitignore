@@ -19,3 +19,5 @@ export/out/
 export/cache/
 train/runs/
 public/model/
+scripts/scene/out/
+scripts/scene/venv/

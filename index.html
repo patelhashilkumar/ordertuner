@@ -5,28 +5,27 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OrderTuner: mixed-language shop orders into a clean list</title>
 <meta name="description" content="A small AI model that turns shop orders in mixed Hindi, Gujarati and English into a clean list. It runs inside your browser.">
-<meta name="theme-color" content="#ffc21c">
+<meta name="theme-color" content="#d9ebab">
 <meta property="og:title" content="OrderTuner">
 <meta property="og:description" content="Write a shop order in any mix of Hindi, Gujarati and English. A small AI model in your browser makes the list.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='3' y='5' width='26' height='22' rx='2' fill='%23a01f1f'/><path d='M7 9h18M7 14h18M7 19h12' stroke='%23fff' stroke-width='2'/></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='3' y='5' width='26' height='22' rx='2' fill='%23c8102e'/><path d='M7 9h18M7 14h18M7 19h12' stroke='%23fff' stroke-width='2'/></svg>">
 </head>
 <body>
-<header class="top">
-	<a class="brand" href="/">OrderTuner</a>
-	<nav aria-label="Page"><a href="#scores">Scores</a><a href="#wrong">What fails</a><a href="https://github.com/patelhashilkumar/ordertuner">GitHub</a></nav>
-</header>
 <main>
-	<section class="shop">
-		<div id="strips" aria-label="Tap a packet to add it to the message"></div>
-		<div class="pitch">
+	<section class="drop" id="drop">
+		<div class="view">
+			<header class="top"><nav aria-label="Page"><a href="#scores">Scores</a><a href="#wrong">What fails</a><a href="https://github.com/patelhashilkumar/ordertuner">GitHub</a></nav></header>
+			<p class="word" aria-hidden="true">Order<br>Tuner</p>
+			<canvas id="food" aria-hidden="true"></canvas>
 			<h1>Write the order any way you like</h1>
-			<p>Hindi, Gujarati and English mixed together, in any letters. A small AI model turns it into a clean list. It runs in this browser, so your text is not sent anywhere.</p>
+			<p class="lead">Hindi, Gujarati and English mixed together, in any letters. A small AI model turns it into a clean list. It runs in this browser, so your text is not sent anywhere.</p>
 		</div>
 	</section>
-	<section class="book" aria-label="Order">
-		<div class="page left">
+	<section class="counter" aria-label="Order">
+		<div class="message">
 			<label for="text">The customer's message</label>
-			<textarea id="text" rows="5" maxlength="400" spellcheck="false">bhaiya 5 kilo atta, aadha kilo પનીર aur दूध 2 packet nahi 3 packet bhej do</textarea>
+			<div class="bubble"><textarea id="text" rows="5" maxlength="400" spellcheck="false">bhaiya 5 kilo atta, aadha kilo પનીર aur दूध 2 packet nahi 3 packet bhej do</textarea></div>
+			<div id="add" class="adds" role="group" aria-label="Add to the message"></div>
 			<div id="get">
 				<button id="load" class="main">Download the model</button>
 				<p id="warning">It is <b><span id="size">357</span> MB</b>, so use Wi-Fi. Your browser keeps it for next time.</p>
@@ -37,14 +36,15 @@
 			<h2>Or open a recorded example</h2>
 			<div id="tries" class="tries" aria-label="Examples"></div>
 		</div>
-		<div class="page right">
-			<h2 id="title">The list</h2>
-			<div id="list" aria-live="polite"></div>
-			<div id="unclear" hidden><h3>Ask the customer</h3><ul></ul></div>
-			<p id="speed"></p>
-			<details><summary>The model's answer</summary><pre id="json"></pre></details>
+		<div class="printer">
+			<div class="receipt">
+				<h2 id="title">The list</h2>
+				<div id="list" aria-live="polite"></div>
+				<div id="unclear" hidden><h3>Ask the customer</h3><ul></ul></div>
+				<p id="speed"></p>
+				<details><summary>The model's answer</summary><pre id="json"></pre></details>
+			</div>
 		</div>
-		<div class="cover" aria-hidden="true"><span>खाता</span></div>
 	</section>
 
 	<section class="scores" id="scores">
