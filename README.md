@@ -52,7 +52,7 @@ visitor types > model runs in the browser (Transformers.js, WebGPU) > JSON, chec
 ```
 
 - The scorer was written before any training. 1 kg equals 1000 g, order does not matter, and broken JSON scores 0.
-- **Reinforcement learning (GRPO) did not help, so it is not used.** After 60 steps, validation went from 76.5% to 75.5% ([`grpo-experiment.json`](results/grpo-experiment.json)). The reason is in the log: the tuned model already earned about 98% of the possible reward on training messages, so there was almost nothing to learn from. The reward was tested against cheating first (empty lists, repeats, guessing every amount).
+- **Reinforcement learning (GRPO) did not help, so it is not used.** After 60 steps, validation went from 76.5% to 75.5% ([`grpo-experiment.json`](results/grpo-experiment.json)). The reason is in the log: the tuned model already earned about 99% of the possible reward on training messages, so there was almost nothing to learn from. The reward was tested against cheating first (empty lists, repeats, guessing every amount).
 - The page checks the shape of every answer. A wrong shape is never shown as a list.
 
 ## What fails
