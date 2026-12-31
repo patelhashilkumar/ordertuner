@@ -20,6 +20,7 @@ bhaiya 5 kilo atta, aadha kilo પનીર aur दूध 2 packet nahi 3 packet
 | Small model, not tuned (Qwen3 0.6B) | 6% | 13% | 0.15 | 1.5 GB | 0.7 s (laptop GPU) |
 | Large model (gpt-oss-120b) | 51% | 73% | 0.81 |  | 0.3 s (Workers AI) |
 | **Small model, tuned** | 50% | 90% | 0.94 | 1.5 GB | 0.1 s (laptop GPU) |
+| Small model, tuned + GRPO | 50% | 88% | 0.93 | 1.5 GB | 0.1 s (laptop GPU) |
 | **Tuned, 4-bit, in the browser** | 47% | 87% | 0.93 | 357 MB | 1.8 s (laptop's built-in graphics) |
 | Real customers' messages | not collected yet | | | | |
 <!-- /table -->
@@ -51,6 +52,7 @@ visitor types > model runs in the browser (Transformers.js, WebGPU) > JSON, chec
 ```
 
 - The scorer was written before any training. 1 kg equals 1000 g, order does not matter, and broken JSON scores 0.
+- **Reinforcement learning (GRPO) did not help, so it is not used.** After 60 steps, validation went from 76.5% to 75.5% ([`grpo-experiment.json`](results/grpo-experiment.json)). The reason is in the log: the tuned model already earned about 98% of the possible reward on training messages, so there was almost nothing to learn from. The reward was tested against cheating first (empty lists, repeats, guessing every amount).
 - The page checks the shape of every answer. A wrong shape is never shown as a list.
 
 ## What fails

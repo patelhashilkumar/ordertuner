@@ -31,9 +31,10 @@ def check(model, tokenizer) -> dict:
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--steps", type=int, default=250)
+    parser.add_argument("--steps", type=int, default=60)
     args = parser.parse_args()
     set_seed(7)
+    torch.cuda.set_per_process_memory_fraction(0.9)  # fail loudly in place of a silent, tenfold slowdown
     tokenizer = AutoTokenizer.from_pretrained(MODEL)
     tokenizer.padding_side = "left"
     base = AutoModelForCausalLM.from_pretrained(MODEL, torch_dtype=torch.bfloat16, attn_implementation="sdpa").to("cuda")
@@ -47,8 +48,8 @@ def main() -> None:
     def judge(completions, want, **_):
         return [reward(c.strip(), json.loads(w)) for c, w in zip(completions, want, strict=True)]
 
-    settings = GRPOConfig(output_dir=str(RUN / "trainer"), max_steps=args.steps, per_device_train_batch_size=16, num_generations=4,
-                          learning_rate=2e-5, max_completion_length=260, temperature=0.9, bf16=True, logging_steps=10, save_strategy="no",
+    settings = GRPOConfig(output_dir=str(RUN / "trainer"), max_steps=args.steps, per_device_train_batch_size=4, gradient_accumulation_steps=4, num_generations=4,
+                          learning_rate=2e-5, max_completion_length=260, temperature=0.9, bf16=True, logging_steps=2, save_strategy="no",
                           report_to=[], beta=0.0, seed=7, max_grad_norm=0.5, disable_tqdm=True)
     trainer = GRPOTrainer(model=model, processing_class=tokenizer, reward_funcs=judge, args=settings, train_dataset=data)
     trainer.train()
