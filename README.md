@@ -62,16 +62,7 @@ The test went from 37% to 51%, and messages with unknown products from 21% to 45
 
 ## How it works
 
-```mermaid
-flowchart LR
-  subgraph Training, on a laptop with 6 GB of graphics memory
-    A[16,000 made-up messages] --> B[LoRA tuning] --> C[Merge] --> D[ONNX, 4-bit] --> E[14 files of 24 MB]
-  end
-  subgraph In the visitor's browser
-    F[Message] --> G[Model on WebGPU] --> H{Right shape?} -->|yes| I[List that can be edited]
-  end
-  E --> G
-```
+<img src="docs/how.svg" alt="Made-up messages tune a small model, which is made smaller and split into files. The browser loads it and turns a message into a list.">
 
 - The scorer was written before any training. 1 kg equals 1000 g, order does not matter, and broken JSON scores 0.
 - **Reinforcement learning (GRPO) did not help, so it is not used.** After 60 steps, validation went from 76.5% to 75.5% ([`grpo-experiment.json`](results/grpo-experiment.json)). The reason is in the log: the tuned model already earned about 99% of the possible reward on training messages, so there was almost nothing to learn from. The reward was tested against cheating first (empty lists, repeats, guessing every amount).
