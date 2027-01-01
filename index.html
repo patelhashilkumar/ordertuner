@@ -5,72 +5,80 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OrderTuner: mixed-language shop orders into a clean list</title>
 <meta name="description" content="A small AI model that turns shop orders in mixed Hindi, Gujarati and English into a clean list. It runs inside your browser.">
-<meta name="theme-color" content="#d9ebab">
+<meta name="theme-color" content="#ffc23d">
 <meta property="og:title" content="OrderTuner">
 <meta property="og:description" content="Write a shop order in any mix of Hindi, Gujarati and English. A small AI model in your browser makes the list.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='3' y='5' width='26' height='22' rx='2' fill='%23c8102e'/><path d='M7 9h18M7 14h18M7 19h12' stroke='%23fff' stroke-width='2'/></svg>">
 </head>
 <body>
+<header class="top">
+	<a class="brand" href="/">OrderTuner</a>
+	<nav aria-label="Page"><a href="#try">Try it</a><a href="#scores">Scores</a><a href="#wrong">What fails</a><a href="https://github.com/patelhashilkumar/ordertuner">GitHub</a></nav>
+</header>
 <main>
-	<section class="drop" id="drop">
-		<div class="view">
-			<header class="top"><nav aria-label="Page"><a href="#scores">Scores</a><a href="#wrong">What fails</a><a href="https://github.com/patelhashilkumar/ordertuner">GitHub</a></nav></header>
-			<p class="word" aria-hidden="true"><span><b><i>O</i></b><b><i>r</i></b><b><i>d</i></b><b><i>e</i></b><b><i>r</i></b></span><span><b><i>T</i></b><b><i>u</i></b><b><i>n</i></b><b><i>e</i></b><b><i>r</i></b></span></p>
-			<canvas id="food" aria-hidden="true"></canvas>
+	<section class="hero">
+		<div class="pitch">
 			<h1>Write the order any way you like</h1>
-			<p class="lead">Hindi, Gujarati and English mixed together, in any letters. A small AI model turns it into a clean list. It runs in this browser, so your text is not sent anywhere.</p>
+			<p>A small AI model turns a mixed Hindi, Gujarati and English message into a clean list. It runs in this browser, so your text is not sent anywhere.</p>
 		</div>
+		<div class="reading">
+			<p id="said" class="said"></p>
+			<ul id="meant" class="meant" aria-label="What it understood"></ul>
+		</div>
+		<div class="which"><div id="which" role="group" aria-label="Examples of messages"><button type="button">All three languages</button><button type="button" lang="hi">हिन्दी</button><button type="button" lang="gu">ગુજરાતી</button></div><a href="#try">Write your own</a></div>
 	</section>
-	<section class="counter" aria-label="Order">
-		<div class="message">
-			<label for="text">The customer's message</label>
-			<div class="bubble"><textarea id="text" rows="5" maxlength="400" spellcheck="false">bhaiya 5 kilo atta, aadha kilo પનીર aur दूध 2 packet nahi 3 packet bhej do</textarea></div>
-			<div id="add" class="adds" role="group" aria-label="Add to the message"></div>
-			<div id="get">
-				<button id="load" class="main">Download the model</button>
-				<p id="warning">It is <b><span id="size">357</span> MB</b>, so use Wi-Fi. Your browser keeps it for next time.</p>
+
+	<section class="try" id="try" aria-labelledby="try-title">
+		<h2 id="try-title" data-rise>Try it with your own words</h2>
+		<div class="desk" data-rise>
+			<div class="message">
+				<label for="text">The customer's message</label>
+				<textarea id="text" rows="4" maxlength="400" spellcheck="false">bhaiya 5 kilo atta, aadha kilo પનીર aur दूध 2 packet nahi 3 packet bhej do</textarea>
+				<div id="add" class="adds" role="group" aria-label="Add to the message"></div>
+				<div id="get">
+					<button id="load" class="main">Download the model</button>
+					<p id="warning">It is <b><span id="size">357</span> MB</b>, so use Wi-Fi. Your browser keeps it for next time.</p>
+				</div>
+				<div id="loading" hidden><progress id="bar" max="1" value="0"></progress><p id="loaded"></p></div>
+				<button id="go" class="main" hidden>Make the list</button>
+				<p id="note" role="status"></p>
 			</div>
-			<div id="loading" hidden><progress id="bar" max="1" value="0"></progress><p id="loaded"></p></div>
-			<button id="go" class="main" hidden>Make the list</button>
-			<p id="note" role="status"></p>
-			<h2>Or open a recorded example</h2>
-			<div id="tries" class="tries" aria-label="Examples"></div>
-		</div>
-		<div class="printer">
-			<div class="receipt">
-				<h2 id="title">The list</h2>
+			<div class="list">
+				<h3 id="title">The list</h3>
 				<div id="list" aria-live="polite"></div>
-				<div id="unclear" hidden><h3>Ask the customer</h3><ul></ul></div>
+				<div id="unclear" hidden><h4>Ask the customer</h4><ul></ul></div>
 				<p id="speed"></p>
 				<details><summary>The model's answer</summary><pre id="json"></pre></details>
 			</div>
+			<div class="recorded">
+				<h3>No download? Open a recorded example</h3>
+				<div id="tries" class="tries" aria-label="Examples"></div>
+			</div>
 		</div>
 	</section>
 
-	<div class="ribbon" aria-hidden="true"><p><i><span>aadha kilo પનીર</span><span>मुझे दो किलो आलू चाहिए</span><span>250 ગ્રામ ચા</span><span>ek dozen kela</span><span>haldi 1 packet</span><span>aadha kilo પનીર</span><span>मुझे दो किलो आलू चाहिए</span><span>250 ગ્રામ ચા</span><span>ek dozen kela</span><span>haldi 1 packet</span><span>aadha kilo પનીર</span><span>मुझे दो किलो आलू चाहिए</span><span>250 ગ્રામ ચા</span><span>ek dozen kela</span><span>haldi 1 packet</span><span>aadha kilo પનીર</span><span>मुझे दो किलो आलू चाहिए</span><span>250 ગ્રામ ચા</span><span>ek dozen kela</span><span>haldi 1 packet</span></i></p><p><i><span>paneer 0.5 kg</span><span>potato 2 kg</span><span>tea 250 g</span><span>banana 1 dozen</span><span>turmeric 1 packet</span><span>paneer 0.5 kg</span><span>potato 2 kg</span><span>tea 250 g</span><span>banana 1 dozen</span><span>turmeric 1 packet</span><span>paneer 0.5 kg</span><span>potato 2 kg</span><span>tea 250 g</span><span>banana 1 dozen</span><span>turmeric 1 packet</span><span>paneer 0.5 kg</span><span>potato 2 kg</span><span>tea 250 g</span><span>banana 1 dozen</span><span>turmeric 1 packet</span></i></p></div>
-
-	<section class="scores" id="scores">
-		<div>
-			<h2>Tuning took it from 13% to 90%</h2>
-			<p>Orders with every product, amount and unit right, out of 60 messages written by hand.</p>
+	<section class="scores" id="scores" aria-labelledby="scores-title">
+		<div class="intro" data-rise>
+			<h2 id="scores-title">Training took it from 13% to 90%</h2>
+			<p>Each square is one of 60 messages written by hand. It is filled when every product, amount and unit came out right.</p>
 		</div>
-		<dl>
-			<div style="--v:13"><dt>Small model, before tuning</dt><dd>13%</dd></div>
-			<div style="--v:73"><dt>A model about 200 times its size</dt><dd>73%</dd></div>
-			<div style="--v:87"><dt>Plain rules, no AI</dt><dd>87%</dd></div>
-			<div style="--v:87" class="us"><dt>Tuned, shrunk to run on this page</dt><dd>87%</dd></div>
-			<div style="--v:90" class="us"><dt>Tuned, full size</dt><dd>90%</dd></div>
-		</dl>
-		<p class="but">On a harder test, with new wording and new products, nothing got past 51%. And all of these messages were made up: no real customer has tried it yet.</p>
+		<ol class="sixty">
+			<li><p>The small model, before training</p><b>13%</b><div class="row-of-60" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></li>
+			<li><p>A model about 200 times its size</p><b>73%</b><div class="row-of-60" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></li>
+			<li><p>Plain rules, with no AI</p><b>87%</b><div class="row-of-60" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></li>
+			<li class="us"><p>Trained, and shrunk to run on this page</p><b>87%</b><div class="row-of-60" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></li>
+			<li class="us"><p>Trained, full size</p><b>90%</b><div class="row-of-60" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></div></li>
+		</ol>
+		<p class="but" data-rise>On a harder test, with new wording and new products, nothing got past 51%. And all of these messages were made up: no real customer has tried it yet.</p>
 	</section>
 
-	<section class="wrong" id="wrong">
-		<h2>It makes mistakes, so check the list before you pack</h2>
-		<ul>
-			<li><b>“oats 1 packet”</b><span>became 1 packet of atta. It knows about 110 shop products, and turns some unknown ones into known ones.</span></li>
-			<li><b>“What time do you close?”</b><span>asked in Gujarati, became “do not send onions”.</span></li>
-			<li><b>“Cold drink 2 litre wali 1 bottle”</b><span>came back with a unit that is not on its list. The page refuses such an answer and tells you.</span></li>
-		</ul>
+	<section class="wrong" id="wrong" aria-labelledby="wrong-title">
+		<h2 id="wrong-title" data-rise>It makes mistakes, so check the list before you pack</h2>
+		<div class="pairs">
+			<article data-rise><p class="heard">oats 1 packet</p><p class="made">atta, 1 packet</p><p>It knows about 110 shop products, and turns some unknown ones into known ones.</p></article>
+			<article data-rise><p class="heard">What time do you close?</p><p class="made">onions, do not send</p><p>Asked in Gujarati. It can make up an order where there is none.</p></article>
+			<article data-rise><p class="heard">Cold drink 2 litre wali 1 bottle</p><p class="made">no list</p><p>It used a unit that is not allowed. The page refuses such an answer, and tells you.</p></article>
+		</div>
 	</section>
 </main>
 <footer>

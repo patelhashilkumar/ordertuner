@@ -1,12 +1,12 @@
-import "@fontsource-variable/baloo-2";
-import "@fontsource-variable/baloo-bhai-2";
-import "@fontsource/shrikhand";
+import "@fontsource-variable/anek-latin/wdth.css";
+import "@fontsource-variable/anek-gujarati/wdth.css";
+import "@fontsource-variable/anek-devanagari/wdth.css";
 import "./style.css";
 import { getFacts, isSaved } from "./download.ts";
-import { openFall } from "./fall.ts";
-import { startMotion } from "./motion.ts";
+import { readOut, startMotion } from "./motion.ts";
 import type { Item, Order } from "./order.ts";
 import { parseOrder, UNITS } from "./order.ts";
+import { openReading } from "./reading.ts";
 import type { Ask, Tell } from "./worker.ts";
 
 type Example = { text: string; answer: string };
@@ -171,11 +171,8 @@ $("add").replaceChildren(
 		return button;
 	}),
 );
+openReading($("said"), $("meant"), $("which"), readOut);
 startMotion();
-void openFall($("drop"), $<HTMLCanvasElement>("food")).catch((error) => {
-	console.warn("No pictures here", error);
-	$("drop").classList.add("bare"); // the page works without them
-});
 load.addEventListener("click", () => void start());
 go.addEventListener("click", run);
 text.addEventListener("keydown", (event) => {

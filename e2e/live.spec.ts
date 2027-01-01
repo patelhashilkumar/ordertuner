@@ -84,3 +84,12 @@ test("every heading can be read after scrolling to it, and nothing breaks on the
 	}
 	expect(errors).toEqual([]);
 });
+
+test("the big example shows what each part of a message became", async ({ page }) => {
+	await page.goto("/");
+	await expect(page.locator("#said mark")).toHaveCount(3);
+	await expect(page.locator("#meant li")).toHaveCount(3);
+	await page.getByRole("button", { name: "हिन्दी" }).click();
+	await expect(page.locator("#said")).toContainText("मुझे दो किलो आलू चाहिए");
+	await expect(page.locator("#meant")).toContainText("do not send");
+});
