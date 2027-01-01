@@ -47,7 +47,12 @@ function line(item: Item): HTMLElement {
 		textContent: "×",
 	});
 	cross.setAttribute("aria-label", `Take ${item.name} off the list`);
-	cross.addEventListener("click", () => row.remove());
+	cross.addEventListener("click", () => {
+		const next = row.nextElementSibling ?? row.previousElementSibling;
+		row.remove();
+		if (!next) $("list").textContent = "The list is empty.";
+		(next?.querySelector("button") ?? text).focus({ preventScroll: true });
+	});
 	row.append(field(item, "name"), field(item, "qty"), unit, cross);
 	if (item.action === "remove")
 		row.append(Object.assign(document.createElement("small"), { textContent: "Do not send this" }));
@@ -103,6 +108,7 @@ function failed(message: string) {
 	worker = undefined;
 	isReady = false;
 	go.hidden = true;
+	go.disabled = false;
 	$("loading").hidden = true;
 	$("get").hidden = false;
 	note.textContent =
@@ -154,7 +160,10 @@ async function hasGraphics(): Promise<boolean> {
 
 function add(order: string) {
 	const message = `${text.value.trim()}, ${order}`.replace(/^, /, "");
-	if (message.length > text.maxLength) return;
+	if (message.length > text.maxLength) {
+		note.textContent = `There is no room for “${order}”. A message can have ${text.maxLength} letters.`;
+		return;
+	}
 	text.value = message;
 	note.textContent = isReady
 		? `Added “${order}”. Press “Make the list”.`
@@ -182,7 +191,10 @@ text.addEventListener("keydown", (event) => {
 	}
 });
 
-void examples.then((list) => {
+void examples.then(showExamples, () => {
+	$("tries").textContent = "The recorded examples could not be loaded. Please reload the page.";
+});
+function showExamples(list: Example[]) {
 	$("tries").replaceChildren(
 		...list.map((example) => {
 			const button = Object.assign(document.createElement("button"), {
@@ -206,7 +218,7 @@ void examples.then((list) => {
 		showAnswer(first.answer);
 		$("speed").textContent = "A recorded answer from the same model.";
 	}
-});
+}
 void hasGraphics().then(async (can) => {
 	if (!can) {
 		load.disabled = true;

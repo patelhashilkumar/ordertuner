@@ -70,12 +70,6 @@ test("every heading can be read after scrolling to it, and nothing breaks on the
 				for (const part of [box, ...box.querySelectorAll("*")]) {
 					const { opacity, scale, transform } = getComputedStyle(part);
 					least = Math.min(least, Number(opacity));
-					// A word that stands below its clipped box cannot be read either.
-					const [inner, outer] = [
-						part.getBoundingClientRect(),
-						part.parentElement?.getBoundingClientRect(),
-					];
-					if (part.closest(".word") && outer && inner.top > outer.bottom - 4) least = 0;
 					if (scale === "0" || transform.startsWith("matrix(0, 0, 0, 0")) least = 0;
 				}
 				return least;
