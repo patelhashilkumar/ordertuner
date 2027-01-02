@@ -124,3 +124,15 @@ test("a question that is not an order leaves the shelf empty", async ({ page }) 
 	await expect(page.locator("#list")).toContainText("Nothing was ordered");
 	await expect(page.locator("#packed li")).toHaveCount(0);
 });
+
+test("on a short laptop screen the shelf covers nothing", async ({ page }) => {
+	await page.setViewportSize({ width: 1366, height: 672 });
+	await page.goto("/");
+	await expect(page.locator("#meant li")).toHaveCount(3);
+	const room = await page.evaluate(() => {
+		const button = document.querySelector(".pitch .main")?.getBoundingClientRect();
+		const shelf = document.querySelector("#meant small")?.getBoundingClientRect();
+		return button && shelf ? shelf.top - button.bottom : -1;
+	});
+	expect(room).toBeGreaterThan(8);
+});

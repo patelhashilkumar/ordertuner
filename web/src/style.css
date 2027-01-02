@@ -362,11 +362,12 @@ main > section {
 	background: var(--wall);
 }
 h1 {
-	font-size: clamp(3.3rem, 6.6vw, 6.6rem);
+	font-size: clamp(3.3rem, min(6.6vw, 11.5svh), 6.6rem);
 	line-height: 0.9;
 }
 .pitch {
 	align-self: center;
+	padding-bottom: 7rem; /* stays above the shelf */
 }
 .pitch p {
 	max-width: 29rem;
@@ -875,6 +876,9 @@ footer {
 	.hero {
 		max-height: none;
 		padding-top: 5.2rem;
+	}
+	.pitch {
+		padding-bottom: 0;
 	}
 	.pairs {
 		max-width: 30rem;
