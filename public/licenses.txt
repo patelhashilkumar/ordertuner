@@ -544,3 +544,8 @@ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
 DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
+
+=== Chubbo and Switzer (fonts), https://www.fontshare.com
+
+By Indian Type Foundry, used under the ITF Free Font License: https://www.fontshare.com/licenses/itf-ffl
+The files may not be passed on. Get your own free copy from Fontshare.

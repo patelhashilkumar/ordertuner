@@ -19,3 +19,5 @@ export/out/
 export/cache/
 train/runs/
 public/model/
+# Fontshare fonts may be used but not passed on. scripts/fonts.mjs fetches them.
+public/fonts/

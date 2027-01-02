@@ -1,4 +1,8 @@
-/** The big example at the top: a message, and which part of it became which item. */
+/** The big example at the top: a message, and which part of it became which goods on the shelf. */
+import type { Item, Unit } from "./order.ts";
+import { UNITS } from "./order.ts";
+import { drawPack } from "./packs.ts";
+
 export type Part = { text: string; item?: number };
 export type Reading = {
 	parts: Part[];
@@ -46,6 +50,15 @@ export const READINGS: Reading[] = [
 /** The text of the parts put together is the message that the model was given. */
 export const messageOf = ({ parts }: Reading) => parts.map(({ text }) => text).join("");
 
+/** "3 packets" is 3 and "packet". */
+function toItem({ name, amount }: { name: string; amount: string }): Item {
+	const [qty, word = ""] = amount.split(" ");
+	const unit = UNITS.find((one): one is Unit => one === word || `${one}s` === word) ?? null;
+	return unit
+		? { name, qty: Number(qty), unit, action: "add" }
+		: { name, qty: null, unit: null, action: "remove" };
+}
+
 export function openReading(
 	message: HTMLElement,
 	list: HTMLElement,
@@ -68,15 +81,13 @@ export function openReading(
 			}),
 		);
 		list.replaceChildren(
-			...reading.items.map(({ name, amount, why }, i) => {
+			...reading.items.map((item, i) => {
 				const row = document.createElement("li");
 				row.dataset.item = String(i);
-				for (const [tag, text] of [
-					["b", name],
-					["strong", amount],
-					["small", why],
-				] as const)
-					row.append(Object.assign(document.createElement(tag), { textContent: text }));
+				row.append(
+					drawPack(toItem(item), i),
+					Object.assign(document.createElement("small"), { textContent: item.why }),
+				);
 				return row;
 			}),
 		);

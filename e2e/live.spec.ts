@@ -87,3 +87,40 @@ test("the big example shows what each part of a message became", async ({ page }
 	await expect(page.locator("#said")).toContainText("मुझे दो किलो आलू चाहिए");
 	await expect(page.locator("#meant")).toContainText("do not send");
 });
+
+test("an order is packed on the shelf, and follows what is typed into the list", async ({
+	page,
+}) => {
+	await page.goto("/");
+	const shelf = page.getByRole("list", { name: "The order, packed" });
+	await expect(shelf.getByRole("listitem")).toHaveCount(3);
+	await expect(shelf).toContainText("3 packets");
+	const first = page.locator("#list .row").first();
+	await first.getByLabel("Product").fill("jaggery");
+	await first.getByLabel("Unit").selectOption("dozen");
+	await first.getByLabel("Amount").fill("2");
+	await expect(shelf.getByRole("listitem").first()).toContainText("jaggery");
+	await expect(shelf.getByRole("listitem").first()).toContainText("2 dozen");
+	await first.getByRole("button").click();
+	await expect(shelf.getByRole("listitem")).toHaveCount(2);
+	await expect(shelf).not.toContainText("jaggery");
+});
+
+test("a product name is shown as text, never as markup", async ({ page }) => {
+	await page.goto("/");
+	const shelf = page.getByRole("list", { name: "The order, packed" });
+	await page
+		.locator("#list .row")
+		.first()
+		.getByLabel("Product")
+		.fill("<img src=x onerror=alert(1)>");
+	await expect(shelf).toContainText("<img src=x");
+	expect(await shelf.locator("img").count()).toBe(0);
+});
+
+test("a question that is not an order leaves the shelf empty", async ({ page }) => {
+	await page.goto("/");
+	await page.getByRole("button", { name: "dukan kitne baje khulegi?" }).click();
+	await expect(page.locator("#list")).toContainText("Nothing was ordered");
+	await expect(page.locator("#packed li")).toHaveCount(0);
+});

@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://ordertuner.your-people.workers.dev"><img src="docs/demo.gif" width="800" alt="A message in three languages, with each part marked in the colour of the item it became"></a>
+<a href="https://ordertuner.your-people.workers.dev"><img src="docs/demo.gif" width="800" alt="A message in three languages, with each part marked in the colour of the goods it became on a shop shelf"></a>
 
 # OrderTuner
 
@@ -11,7 +11,7 @@
 <a href="https://github.com/patelhashilkumar/ordertuner/actions/workflows/ci-deploy.yml"><img alt="Tests" src="https://github.com/patelhashilkumar/ordertuner/actions/workflows/ci-deploy.yml/badge.svg"></a>
 <img alt="model: Qwen3 0.6B + LoRA" src="https://img.shields.io/badge/model-Qwen3%200.6B%20%2B%20LoRA-d98200">
 <img alt="runs in: the browser, WebGPU" src="https://img.shields.io/badge/runs%20in-the%20browser%2C%20WebGPU-d98200">
-<img alt="tests: 24 + 9" src="https://img.shields.io/badge/tests-24%20%2B%209-d98200">
+<img alt="tests: 24 + 13" src="https://img.shields.io/badge/tests-24%20%2B%2013-d98200">
 <img alt="Licence: MIT" src="https://img.shields.io/badge/licence-MIT-555">
 
 <a href="#can-a-tiny-model-match-a-large-one-on-a-narrow-job">Results</a> &nbsp;•&nbsp; <a href="#how-it-works">How it works</a> &nbsp;•&nbsp; <a href="#what-fails">What fails</a> &nbsp;•&nbsp; <a href="#run-it">Run it</a>
@@ -112,7 +112,7 @@ The other commands are in [AGENTS.md](AGENTS.md).
 
 ## Credits
 
-Model: [Qwen3 0.6B](https://huggingface.co/Qwen/Qwen3-0.6B) by the Qwen team, Apache 2.0. The tuned weights are shared under the same licence. Browser engine: [Transformers.js](https://github.com/huggingface/transformers.js) and ONNX Runtime. Code and data: MIT. Font: Anek by Ek Type (OFL). Movement: [Motion](https://motion.dev) and smooth scrolling by [Lenis](https://github.com/darkroomengineering/lenis) (both MIT).
+Model: [Qwen3 0.6B](https://huggingface.co/Qwen/Qwen3-0.6B) by the Qwen team, Apache 2.0. The tuned weights are shared under the same licence. Browser engine: [Transformers.js](https://github.com/huggingface/transformers.js) and ONNX Runtime. Code and data: MIT. Fonts: Chubbo and Switzer by Indian Type Foundry, from [Fontshare](https://www.fontshare.com) (free, but not to be passed on, so `npm run fonts` fetches them), and Anek by Ek Type (OFL) for messages in three scripts. Movement: [Motion](https://motion.dev) and smooth scrolling by [Lenis](https://github.com/darkroomengineering/lenis) (both MIT).
 
 ---
 

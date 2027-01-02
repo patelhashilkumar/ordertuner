@@ -3,9 +3,11 @@ import "@fontsource-variable/anek-gujarati/wdth.css";
 import "@fontsource-variable/anek-devanagari/wdth.css";
 import "./style.css";
 import { getFacts, isSaved } from "./download.ts";
-import { readOut, startMotion } from "./motion.ts";
+import { dropIn, readOut, startMotion } from "./motion.ts";
+import { startNav } from "./nav.ts";
 import type { Item, Order } from "./order.ts";
 import { parseOrder, UNITS } from "./order.ts";
+import { drawName, drawPack, drawShelf } from "./packs.ts";
 import { openReading } from "./reading.ts";
 import type { Ask, Tell } from "./worker.ts";
 
@@ -26,6 +28,22 @@ let isReady = false;
 let turn = 0;
 const examples = fetch("/examples.json").then((answer) => answer.json() as Promise<Example[]>);
 
+/** What the list says now, with the changes that were typed into it. */
+function listed(): Item[] {
+	return [...document.querySelectorAll<HTMLElement>("#list .row")].map((row) => {
+		const value = (name: string) =>
+			row.querySelector<HTMLInputElement | HTMLSelectElement>(`[data-field=${name}]`)?.value ?? "";
+		const qty = Number.parseFloat(value("qty"));
+		return {
+			name: value("name"),
+			qty: qty > 0 ? qty : null,
+			unit: UNITS.find((unit) => unit === value("unit")) ?? null,
+			action: row.classList.contains("remove") ? "remove" : "add",
+		};
+	});
+}
+const restock = () => drawShelf($("packed"), listed());
+
 function field(item: Item, name: "name" | "qty"): HTMLInputElement {
 	const input = document.createElement("input");
 	input.dataset.field = name;
@@ -39,6 +57,7 @@ function line(item: Item): HTMLElement {
 	const row = document.createElement("div");
 	row.className = `row ${item.action}`;
 	const unit = document.createElement("select");
+	unit.dataset.field = "unit";
 	unit.setAttribute("aria-label", "Unit");
 	unit.append(new Option("", ""), ...UNITS.map((one) => new Option(one, one)));
 	unit.value = item.unit ?? "";
@@ -51,6 +70,7 @@ function line(item: Item): HTMLElement {
 		const next = row.nextElementSibling ?? row.previousElementSibling;
 		row.remove();
 		if (!next) $("list").textContent = "The list is empty.";
+		restock();
 		(next?.querySelector("button") ?? text).focus({ preventScroll: true });
 	});
 	row.append(field(item, "name"), field(item, "qty"), unit, cross);
@@ -67,6 +87,8 @@ function showOrder(order: Order) {
 	const rows = order.items.map(line);
 	for (const [i, row] of rows.entries()) row.style.setProperty("--i", String(i));
 	$("list").replaceChildren(...(rows.length ? rows : [empty]));
+	restock();
+	dropIn($("packed"));
 	$("unclear").hidden = order.unclear.length === 0;
 	$("unclear")
 		.querySelector("ul")
@@ -82,6 +104,7 @@ function showAnswer(answer: string) {
 	const order = parseOrder(answer);
 	if (order) showOrder(order);
 	else {
+		$("packed").replaceChildren();
 		$("unclear").hidden = true;
 		$("list").replaceChildren(
 			Object.assign(document.createElement("p"), {
@@ -180,6 +203,21 @@ $("add").replaceChildren(
 		return button;
 	}),
 );
+$("list").addEventListener("input", restock);
+drawName($("name"), "OrderTuner");
+for (const box of document.querySelectorAll<HTMLElement>("[data-pack]"))
+	box.append(
+		drawPack(
+			{
+				name: box.dataset.pack ?? "",
+				qty: Number(box.dataset.qty ?? 1),
+				unit: UNITS.find((unit) => unit === box.dataset.unit) ?? null,
+				action: box.dataset.unit === "no" ? "remove" : "add",
+			},
+			Number(box.dataset.tone),
+		),
+	);
+startNav();
 openReading($("said"), $("meant"), $("which"), readOut);
 startMotion();
 load.addEventListener("click", () => void start());
