@@ -22,7 +22,7 @@ export const READINGS: Reading[] = [
 		],
 		items: [
 			{ name: "atta", amount: "5 kg", why: "Hindi in English letters" },
-			{ name: "paneer", amount: "0.5 kg", why: "“aadha” is half, and the product is in Gujarati" },
+			{ name: "paneer", amount: "0.5 kg", why: "“aadha” is half, પનીર is Gujarati" },
 			{ name: "milk", amount: "3 packets", why: "“not 2, 3”: it takes the correction" },
 		],
 	},
